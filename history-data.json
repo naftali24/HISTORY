@@ -131,6 +131,13 @@
       "ready": true,
       "startStation": "printing-01",
       "sections": []
+    },
+    {
+      "he": "עידן התגליות",
+      "en": "The Age of Exploration",
+      "ready": true,
+      "startStation": "exploration-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -5245,6 +5252,258 @@
         "imageAlt": "Title page of the Relation, 1609"
       },
       "image": "images/printing-10.webp"
+    },
+    {
+      "id": "exploration-01",
+      "time": {
+        "he": "1405–1433",
+        "en": "1405–1433 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "לפני האירופים: האוקיינוס ההודי כבר היה מחובר",
+        "text": "עוד לפני שהפורטוגלים הקיפו את אפריקה, סוחרים הפליגו בין מזרח אפריקה, הודו, דרום־מזרח אסיה וסין. בתחילת המאה ה־15 הוביל האדמירל הסיני ג׳נג חה שבע משלחות ימיות, שהגיעו בין היתר להודו ולמזרח אפריקה. לכן ״עידן התגליות״ מתאר בעיקר את מה שהשתנה מנקודת מבט אירופית.",
+        "glossary": "נתיב מסחר — דרך קבועה יחסית להובלת סחורות.",
+        "imageAlt": "מפת ניווט סינית הקשורה למסעות ג׳נג חה"
+      },
+      "en": {
+        "title": "Before the Europeans: a connected Indian Ocean",
+        "text": "Long before Portuguese ships rounded Africa, merchants sailed between East Africa, India, Southeast Asia and China. In the early fifteenth century, the Chinese admiral Zheng He led seven naval expeditions that reached India, East Africa and other regions. The term “Age of Exploration” therefore describes primarily what changed from a European perspective.",
+        "glossary": "Trade route — a regularly used path for moving goods.",
+        "imageAlt": "A Chinese navigational chart associated with Zheng He’s voyages"
+      },
+      "image": "images/exploration-01.webp"
+    },
+    {
+      "id": "exploration-02",
+      "time": {
+        "he": "המאה ה־15",
+        "en": "15th century"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "איך ניווטו בלי לראות את החוף?",
+        "text": "המצפן הראה כיוון, ומכשירים למדידת גובה השמש או הכוכבים עזרו להעריך את קו הרוחב. מפות ויומני מסע צברו ידע על חופים, רוחות וזרמים. קביעת קו האורך הייתה קשה הרבה יותר, ולכן גם מסע מתוכנן היטב נשאר מסוכן.",
+        "glossary": "קו רוחב — מדד למרחק הזוויתי מצפון או מדרום לקו המשווה.",
+        "imageAlt": "אצטרולב ימי למדידת גובה השמש או הכוכבים"
+      },
+      "en": {
+        "title": "How did sailors navigate out of sight of land?",
+        "text": "A compass indicated direction, and instruments for measuring the height of the Sun or stars helped estimate latitude. Charts and logbooks accumulated knowledge about coasts, winds and currents. Longitude was much harder to determine, so even a well-planned voyage remained risky.",
+        "glossary": "Latitude — angular distance north or south of the equator.",
+        "imageAlt": "Mariner’s astrolabe for measuring the altitude of the Sun or stars"
+      },
+      "image": "images/exploration-02.webp"
+    },
+    {
+      "id": "exploration-03",
+      "time": {
+        "he": "1488",
+        "en": "1488 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "ברטולומיאו דיאש מקיף את דרום אפריקה",
+        "text": "פורטוגל חיפשה נתיב ימי שיביא אותה ישירות לשווקים באסיה. דיאש הפליג סביב דרום אפריקה, מעבר לאזור שנקרא לימים כף התקווה הטובה. הוא לא הגיע להודו, אבל מסעו הראה לפורטוגלים שאפשר להמשיך מן האוקיינוס האטלנטי אל האוקיינוס ההודי.",
+        "glossary": "כף — לשון יבשה הבולטת לתוך הים.",
+        "imageAlt": "מצבת צלב לזכר דיאש בכף התקווה הטובה"
+      },
+      "en": {
+        "title": "Bartolomeu Dias rounds southern Africa",
+        "text": "Portugal sought a direct sea route to Asian markets. Dias sailed around southern Africa, past the area later known as the Cape of Good Hope. He did not reach India, but his voyage showed the Portuguese that they could sail from the Atlantic into the Indian Ocean.",
+        "glossary": "Cape — a point of land projecting into the sea.",
+        "imageAlt": "A cross monument commemorating Dias at the Cape of Good Hope"
+      },
+      "image": "images/exploration-03.webp"
+    },
+    {
+      "id": "exploration-04",
+      "time": {
+        "he": "1492",
+        "en": "1492 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "קולומבוס מגיע לקריביים ופוגש את הטאינו",
+        "text": "קולומבוס הפליג מערבה בחסות מלכי ספרד וחיפש דרך לאסיה. באוקטובר 1492 הגיע לאי גואנהאני ופגש את תושבי האזור, הטאינו. הוא לא הגיע ליבשת ריקה ולא היה האירופי הראשון שהגיע לאמריקה; חשיבות המסע הייתה בכך שפתח תקופה של קשר מתמשך, כיבוש והתיישבות מעבר לאוקיינוס.",
+        "glossary": "טאינו — שם לעמים ילידיים שחיו בחלקים מן האיים הקריביים.",
+        "imageAlt": "חיתוך עץ במהדורה מודפסת של מכתב קולומבוס, 1493"
+      },
+      "en": {
+        "title": "Columbus reaches the Caribbean and encounters the Taíno",
+        "text": "Sailing west under the Spanish monarchs, Columbus sought a route to Asia. In October 1492 he reached Guanahani and encountered Taíno people. The Americas were not empty, and he was not the first European to reach them. What distinguished the voyage was the sustained transatlantic contact, conquest and settlement that followed.",
+        "glossary": "Taíno — Indigenous peoples of parts of the Caribbean.",
+        "imageAlt": "Woodcut in a printed edition of Columbus’s letter, 1493"
+      },
+      "image": "images/exploration-04.webp"
+    },
+    {
+      "id": "exploration-05",
+      "time": {
+        "he": "1494",
+        "en": "1494 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "ספרד ופורטוגל משרטטות קו על המפה",
+        "text": "בחוזה טורדסיאס קבעו ספרד ופורטוגל קו דמיוני באוקיינוס האטלנטי וחילקו ביניהן תביעות על ארצות שמעבר לים. מיקום הקו עזר לימים לבסס את התביעה הפורטוגלית על ברזיל. העמים שחיו בארצות האלה לא היו צד להסכם, והקו לא קבע מי ישלוט בפועל.",
+        "glossary": "חוזה — הסכם רשמי בין צדדים, למשל בין מדינות.",
+        "imageAlt": "הנוסח הפורטוגלי של חוזה טורדסיאס"
+      },
+      "en": {
+        "title": "Spain and Portugal draw a line on the map",
+        "text": "The Treaty of Tordesillas drew an imaginary line in the Atlantic and divided overseas claims between Spain and Portugal. The line’s position later helped underpin Portugal’s claim to Brazil. The peoples living in the lands affected were not parties to the treaty, and the line did not determine who would actually rule.",
+        "glossary": "Treaty — a formal agreement between parties such as states.",
+        "imageAlt": "Portuguese version of the Treaty of Tordesillas"
+      },
+      "image": "images/exploration-05.webp"
+    },
+    {
+      "id": "exploration-06",
+      "time": {
+        "he": "1498",
+        "en": "1498 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "ואסקו דה גאמה מגיע לקליקוט",
+        "text": "ואסקו דה גאמה הגיע לקליקוט, קוז׳יקוד של ימינו בדרום־מערב הודו, לאחר שהקיף את אפריקה. הוא לא גילה את הודו: הוא הגיע לנמל ותיק שפעל ברשת מסחר פעילה. הנתיב החדש נתן לפורטוגל גישה ישירה יותר לתבלינים, ובהמשך היא ניסתה לשלוט בחלק מהמסחר.",
+        "glossary": "קליקוט — נמל בחוף מַלַבָּר שבדרום־מערב הודו.",
+        "imageAlt": "תיאור אמנותי מאוחר של הגעת ואסקו דה גאמה לקליקוט"
+      },
+      "en": {
+        "title": "Vasco da Gama reaches Calicut",
+        "text": "Vasco da Gama reached Calicut, now Kozhikode in southwestern India, after sailing around Africa. He did not discover India: he reached a long-established port in a thriving trading network. The route gave Portugal more direct access to spices, and it later sought to control parts of the trade.",
+        "glossary": "Calicut — a port on the Malabar Coast of southwestern India.",
+        "imageAlt": "Later artistic depiction of Vasco da Gama’s arrival in Calicut"
+      },
+      "image": "images/exploration-06.webp"
+    },
+    {
+      "id": "exploration-07",
+      "time": {
+        "he": "1507",
+        "en": "1507 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "השם אמריקה מופיע על המפה",
+        "text": "במפת ולדזמילר מ־1507 הופיע השם ״אמריקה״ על חלק מדרום אמריקה, על שם אמריגו וספוצ׳י. המפה הציגה את היבשה שמעבר לאטלנטי בנפרד מאסיה. היא מראה איך השתנה הידע של קרטוגרפים באירופה, אבל לא את שמות הארצות בפי תושביהן.",
+        "glossary": "קרטוגרפיה — הכנה ולימוד של מפות.",
+        "imageAlt": "מפת ולדזמילר משנת 1507 שבה מופיע השם אמריקה"
+      },
+      "en": {
+        "title": "The name America appears on a map",
+        "text": "On Waldseemüller’s 1507 map, the name “America,” after Amerigo Vespucci, appeared on part of South America. The map showed land across the Atlantic as separate from Asia. It records a change in European mapmakers’ knowledge, not what the inhabitants called their lands.",
+        "glossary": "Cartography — the making and study of maps.",
+        "imageAlt": "Waldseemüller’s 1507 map, which includes the name America"
+      },
+      "image": "images/exploration-07.webp"
+    },
+    {
+      "id": "exploration-08",
+      "time": {
+        "he": "1519–1522",
+        "en": "1519–1522 CE"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "מגלן יצא, אלקנו השלים את ההקפה",
+        "text": "משלחת מגלן חיפשה דרך מערבה לאיי התבלינים וחצתה את האוקיינוס השקט. מגלן נהרג במקטאן שבפיליפינים לאחר שהתערב בעימות מקומי. חואן סבסטיאן אלקנו ואנשי צוותו חזרו לספרד בספינה ״ויקטוריה״, והשלימו את ההקפה הימית הראשונה המתועדת של כדור הארץ.",
+        "glossary": "הקפת העולם — מסע סביב כדור הארץ וחזרה לאזור המוצא.",
+        "imageAlt": "מפת האוקיינוס השקט של אורטליוס, 1589, ובה הספינה ויקטוריה"
+      },
+      "en": {
+        "title": "Magellan set out; Elcano completed the circumnavigation",
+        "text": "Magellan’s expedition sought a western route to the Spice Islands and crossed the Pacific. Magellan died at Mactan in the Philippines after intervening in a local conflict. Juan Sebastián Elcano and his crew returned to Spain aboard Victoria, completing the first documented circumnavigation of Earth.",
+        "glossary": "Circumnavigation — a journey around Earth returning to its starting region.",
+        "imageAlt": "Ortelius’s 1589 map of the Pacific, showing the ship Victoria"
+      },
+      "image": "images/exploration-08.webp"
+    },
+    {
+      "id": "exploration-09",
+      "time": {
+        "he": "1521–שנות ה־1530",
+        "en": "1521–1530s"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "ממסחר לכיבוש: מקסיקו והאנדים",
+        "text": "טנוצ׳טיטלאן, בירת האצטקים, נפלה ב־1521 לידי כוחות ספרדיים ובעלי ברית מקומיים. באנדים תפסו פיסארו ואנשיו את שליט האינקה אטוואלפה ב־1532. לבריתות מקומיות, למחלות ולמשברים פוליטיים היה תפקיד חשוב. כיבוש הבירות לא ביטל את ההתנגדות ולא העלים את תרבויות המקום.",
+        "glossary": "בעל ברית — צד שמשתף פעולה כדי לקדם מטרה משותפת.",
+        "imageAlt": "מפת טנוצ׳טיטלאן שנדפסה בנירנברג ב־1524"
+      },
+      "en": {
+        "title": "From contact to conquest: Mexico and the Andes",
+        "text": "Tenochtitlan, the Aztec capital, fell in 1521 to Spanish forces and Indigenous allies. In the Andes, Pizarro and his men captured the Inka ruler Atahualpa in 1532. Local alliances, disease and political crises mattered. The loss of capitals did not end resistance or erase Indigenous cultures.",
+        "glossary": "Ally — a party that cooperates to pursue a shared aim.",
+        "imageAlt": "Map of Tenochtitlan printed in Nuremberg in 1524"
+      },
+      "image": "images/exploration-09.webp"
+    },
+    {
+      "id": "exploration-10",
+      "time": {
+        "he": "מסוף המאה ה־15",
+        "en": "From the late 15th century"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "תירס, סוסים ומחלות חוצים אוקיינוס",
+        "text": "תירס, תפוחי אדמה ופלפל חריף שמקורם באמריקה התפשטו ליבשות אחרות. בכיוון ההפוך הובאו לאמריקה בין היתר סוסים, בקר וחיטה. גם מחלות עברו בעקבות המסעות; מגפות כמו אבעבועות שחורות פגעו קשות באוכלוסיות הילידיות. המעבר לא היה שוויוני בתוצאותיו.",
+        "glossary": "החילופים הקולומביאניים — מעבר צמחים, בעלי חיים ומחלות לאחר יצירת הקשר המתמשך בין היבשות.",
+        "imageAlt": "איור של אחסון תירס מתוך הקודקס הפלורנטיני"
+      },
+      "en": {
+        "title": "Maize, horses and diseases cross the ocean",
+        "text": "Maize, potatoes and chili peppers from the Americas spread to other continents. Horses, cattle, wheat and other species were brought to the Americas in the other direction. Diseases traveled as well; epidemics such as smallpox devastated Indigenous populations. The consequences were highly unequal.",
+        "glossary": "Columbian Exchange — the movement of plants, animals and diseases after sustained contact between the continents.",
+        "imageAlt": "Maize storage illustrated in the Florentine Codex"
+      },
+      "image": "images/exploration-10.webp"
+    },
+    {
+      "id": "exploration-11",
+      "time": {
+        "he": "מהמאה ה־16",
+        "en": "From the 16th century"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "עבדות וסחר כפוי מעבר לאטלנטי",
+        "text": "כבר במאה ה־16 הועברו בכפייה אפריקאים משועבדים למושבות באמריקה. עם התרחבות המטעים גדל הסחר הזה. אנשים נקרעו ממשפחותיהם וקהילותיהם, ובכל זאת שמרו מסורות, הקימו קהילות והתנגדו לשעבוד. התרשים המוצג מאוחר יותר וממחיש את תנאי ההובלה, לא מסע מן המאה ה־16.",
+        "glossary": "מטע — משק חקלאי גדול המתמחה לרוב בגידול אחד.",
+        "imageAlt": "תרשים מאוחר של אוניית העבדים ברוקס, מסוף המאה ה־18"
+      },
+      "en": {
+        "title": "Slavery and forced transportation across the Atlantic",
+        "text": "By the sixteenth century, enslaved Africans were being forcibly transported to colonies in the Americas. The trade grew as plantations expanded. People were torn from families and communities, yet preserved traditions, built new communities and resisted enslavement. The later diagram illustrates transport conditions, not a sixteenth-century voyage.",
+        "glossary": "Plantation — a large agricultural estate often specializing in one crop.",
+        "imageAlt": "Later diagram of the slave ship Brookes, from the late eighteenth century"
+      },
+      "image": "images/exploration-11.webp"
+    },
+    {
+      "id": "exploration-12",
+      "time": {
+        "he": "מ־1565 ואילך",
+        "en": "1565 onward"
+      },
+      "timeGroup": 28,
+      "he": {
+        "title": "ממנילה למקסיקו: מסחר חוצה אוקיינוסים",
+        "text": "מן המחצית השנייה של המאה ה־16 חיברו ספינות מסחר את הפיליפינים לחופי מקסיקו. כסף מאמריקה הגיע לשווקים באסיה, ומשי וחרסינה מאסיה הגיעו לאמריקה. כך נקשרו נתיבים באוקיינוס השקט ובאוקיינוס האטלנטי. המסחר יצר הזדמנויות חדשות, אך הסתמך גם על אימפריות וניצול עובדים.",
+        "glossary": "גליאון — ספינת מפרש גדולה ששימשה למסחר ולמלחמה.",
+        "imageAlt": "דמות אציל טגלוגי מתוך כתב יד מאזור מנילה, בערך 1590"
+      },
+      "en": {
+        "title": "From Manila to Mexico: trade across oceans",
+        "text": "From the second half of the sixteenth century, trading ships linked the Philippines with the coast of Mexico. American silver reached Asian markets, and Asian silk and porcelain reached the Americas. The Pacific and Atlantic routes thus became connected. The trade created opportunities but also depended on empire and exploitation of labor.",
+        "glossary": "Galleon — a large sailing ship used for trade and war.",
+        "imageAlt": "A Tagalog noble in a manuscript from the Manila region, c. 1590"
+      },
+      "image": "images/exploration-12.webp"
     }
   ]
 }
