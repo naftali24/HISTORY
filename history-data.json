@@ -110,6 +110,13 @@
       "ready": true,
       "startStation": "islam-01",
       "sections": []
+    },
+    {
+      "he": "אירופה בימי הביניים",
+      "en": "Medieval Europe",
+      "ready": true,
+      "startStation": "medieval-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -4444,6 +4451,291 @@
         "glossary": "Mamluk Cairo became an important center; a symbolic Abbasid caliphate was established there in 1261."
       },
       "image": "images/islam-15.webp"
+    },
+    {
+      "id": "medieval-01",
+      "time": {
+        "he": "476 לספירה",
+        "en": "476 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "נפילת רומא",
+        "text": "אודואקר הדיח את הקיסר רומולוס אוגוסטולוס. במערב התבססו ממלכות חדשות, ואילו האימפריה במזרח המשיכה להתקיים.",
+        "glossary": "אודואקר — מנהיג צבאי ושליט איטליה."
+      },
+      "en": {
+        "title": "The fall of Rome",
+        "text": "Odoacer deposed Romulus Augustulus. New kingdoms consolidated in the West while the Eastern Empire survived.",
+        "glossary": "Odoacer — military leader and ruler of Italy."
+      },
+      "image": "images/medieval-01.webp"
+    },
+    {
+      "id": "medieval-02",
+      "time": {
+        "he": "500–700 לספירה",
+        "en": "500–700 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הנצרות והמנזרים",
+        "text": "מנזרים הפכו למרכזי תפילה, לימוד והעתקת כתבי יד. הנצרות התפשטה בקרב עמי אירופה.",
+        "glossary": "מנזר — קהילה דתית החיה לפי כללים משותפים."
+      },
+      "en": {
+        "title": "Christianity and monasteries",
+        "text": "Monasteries became centers of prayer, learning and manuscript copying. Christianity spread among European peoples.",
+        "glossary": "Monastery — a religious community living under shared rules."
+      },
+      "image": "images/medieval-02.webp"
+    },
+    {
+      "id": "medieval-03",
+      "time": {
+        "he": "800 לספירה",
+        "en": "800 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "קרל הגדול",
+        "text": "האפיפיור הכתיר את קרל הגדול לקיסר ברומא. ממלכתו כללה חלקים נרחבים ממערב אירופה.",
+        "glossary": "הקרולינגים — שושלת מלכים פרנקית."
+      },
+      "en": {
+        "title": "Charlemagne",
+        "text": "The pope crowned Charlemagne emperor in Rome. His realm covered large parts of Western Europe.",
+        "glossary": "Carolingians — a Frankish royal dynasty."
+      },
+      "image": "images/medieval-03.webp"
+    },
+    {
+      "id": "medieval-04",
+      "time": {
+        "he": "793–1066 לספירה",
+        "en": "793–1066 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הוויקינגים",
+        "text": "יורדי ים סקנדינבים עסקו במסחר, פשיטות והתיישבות. הם הגיעו גם לאיסלנד, גרינלנד וצפון אמריקה.",
+        "glossary": "ויקינגים — יורדי ים מסקנדינביה."
+      },
+      "en": {
+        "title": "The Vikings",
+        "text": "Scandinavian seafarers traded, raided and settled abroad, reaching Iceland, Greenland and North America.",
+        "glossary": "Vikings — seafarers from Scandinavia."
+      },
+      "image": "images/medieval-04.webp"
+    },
+    {
+      "id": "medieval-05",
+      "time": {
+        "he": "900–1200 לספירה",
+        "en": "900–1200 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "השיטה הפיאודלית",
+        "text": "במקומות רבים קשרו יחסי נאמנות ושירות צבאי בין אצילים לשליטים, לעיתים בתמורה לזכויות בקרקע. השיטה השתנתה מאזור לאזור.",
+        "glossary": "וסאל — אדם המחויב בנאמנות לאדון."
+      },
+      "en": {
+        "title": "Feudal society",
+        "text": "In many regions, loyalty and military service linked nobles and rulers, often in exchange for land rights. Arrangements varied by region.",
+        "glossary": "Vassal — a person bound by loyalty to a lord."
+      },
+      "image": "images/medieval-05.webp"
+    },
+    {
+      "id": "medieval-06",
+      "time": {
+        "he": "900–1300 לספירה",
+        "en": "900–1300 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "חיי האיכרים והצמיתים",
+        "text": "רוב האוכלוסייה חיה בכפרים והתפרנסה מחקלאות. צמיתים רבים היו כפופים לאדון ולחובות עבודה ולא יכלו לעזוב בחופשיות.",
+        "glossary": "צמית — איכר שמעמדו המשפטי מגביל את חירותו."
+      },
+      "en": {
+        "title": "Peasants and serfs",
+        "text": "Most people lived in villages and farmed. Many serfs owed labor to a lord and could not freely leave.",
+        "glossary": "Serf — a peasant whose legal status restricts freedom."
+      },
+      "image": "images/medieval-06.webp"
+    },
+    {
+      "id": "medieval-07",
+      "time": {
+        "he": "1066 לספירה",
+        "en": "1066 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הכיבוש הנורמני",
+        "text": "ויליאם מנורמנדיה ניצח בקרב הייסטינגס והפך למלך אנגליה. הכיבוש שינה את האצולה ואת השפה והמנהל.",
+        "glossary": "נורמנים — תושבי נורמנדיה שמוצאם בחלקו סקנדינבי."
+      },
+      "en": {
+        "title": "The Norman conquest",
+        "text": "William of Normandy won the Battle of Hastings and became king of England. The conquest transformed the nobility, language and administration.",
+        "glossary": "Normans — inhabitants of Normandy, partly of Scandinavian ancestry."
+      },
+      "image": "images/medieval-07.webp"
+    },
+    {
+      "id": "medieval-08",
+      "time": {
+        "he": "1096–1291 לספירה",
+        "en": "1096–1291 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "מסעי הצלב",
+        "text": "צבאות ממערב אירופה יצאו למסעות מלחמה במזרח הים התיכון והקימו ממלכות צלבניות. המסעות השפיעו על המסחר ועל היחסים בין הדתות.",
+        "glossary": "צלבנים — משתתפים במסעות מלחמה שקיבלו אישור דתי מהכנסייה."
+      },
+      "en": {
+        "title": "The Crusades",
+        "text": "Western European armies campaigned in the eastern Mediterranean and founded Crusader states. The campaigns affected trade and interreligious relations.",
+        "glossary": "Crusaders — participants in military campaigns sanctioned by the Church."
+      },
+      "image": "images/medieval-08.webp"
+    },
+    {
+      "id": "medieval-09",
+      "time": {
+        "he": "1100–1300 לספירה",
+        "en": "1100–1300 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הערים והמסחר",
+        "text": "ערים גדלו, ירידים משכו סוחרים וגילדות ארגנו בעלי מלאכה. המסחר חיבר אזורים רחוקים והרחיב את השימוש בכסף.",
+        "glossary": "גילדה — אגודה של בעלי מקצוע או סוחרים."
+      },
+      "en": {
+        "title": "Towns and trade",
+        "text": "Towns grew, fairs attracted merchants and guilds organized artisans. Trade linked distant regions and expanded the use of money.",
+        "glossary": "Guild — an association of artisans or merchants."
+      },
+      "image": "images/medieval-09.webp"
+    },
+    {
+      "id": "medieval-10",
+      "time": {
+        "he": "1088–1300 לספירה",
+        "en": "1088–1300 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "האוניברסיטאות הראשונות",
+        "text": "מרכזי לימוד בבולוניה, פריז ואוקספורד התפתחו לאוניברסיטאות. תלמידים למדו משפטים, רפואה, תאולוגיה ואמנויות חופשיות.",
+        "glossary": "סכולסטיקה — שיטת לימוד המבוססת על דיון לוגי בטקסטים."
+      },
+      "en": {
+        "title": "Early universities",
+        "text": "Centers of learning in Bologna, Paris and Oxford developed into universities. Students studied law, medicine, theology and liberal arts.",
+        "glossary": "Scholasticism — a method of learning based on logical discussion of texts."
+      },
+      "image": "images/medieval-10.webp"
+    },
+    {
+      "id": "medieval-11",
+      "time": {
+        "he": "1215 לספירה",
+        "en": "1215 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "המגנה כרטה",
+        "text": "אצילים אילצו את המלך ג'ון להסכים למסמך שהגביל חלק מסמכויותיו. לימים הפך המסמך לסמל של שלטון הכפוף לחוק.",
+        "glossary": "מגנה כרטה — כתב הזכויות הגדול."
+      },
+      "en": {
+        "title": "Magna Carta",
+        "text": "Barons forced King John to accept a charter limiting some royal powers. It later became a symbol of government under law.",
+        "glossary": "Magna Carta — the Great Charter."
+      },
+      "image": "images/medieval-11.webp"
+    },
+    {
+      "id": "medieval-12",
+      "time": {
+        "he": "1140–1500 לספירה",
+        "en": "1140–1500 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הקתדרלות הגותיות",
+        "text": "קשתות מחודדות ותמיכות חיצוניות אפשרו בניית כנסיות גבוהות עם חלונות גדולים. הבנייה נמשכה לעיתים דורות.",
+        "glossary": "תמיכה דואה — קשת חיצונית המעבירה עומס מהקיר."
+      },
+      "en": {
+        "title": "Gothic cathedrals",
+        "text": "Pointed arches and external supports enabled tall churches with large windows. Construction sometimes lasted generations.",
+        "glossary": "Flying buttress — an external arch transferring load from a wall."
+      },
+      "image": "images/medieval-12.webp"
+    },
+    {
+      "id": "medieval-13",
+      "time": {
+        "he": "1337–1453 לספירה",
+        "en": "1337–1453 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "מלחמת מאה השנים",
+        "text": "מלכי אנגליה וצרפת נאבקו על השלטון והטריטוריות בצרפת. המלחמה התנהלה בגלים והסתיימה בהישגים צרפתיים מכריעים.",
+        "glossary": "ז'אן ד'ארק — דמות מרכזית בהתאוששות הצרפתית."
+      },
+      "en": {
+        "title": "The Hundred Years' War",
+        "text": "English and French kings fought over rule and territories in France. The war occurred in phases and ended in decisive French gains.",
+        "glossary": "Joan of Arc — a central figure in the French recovery."
+      },
+      "image": "images/medieval-13.webp"
+    },
+    {
+      "id": "medieval-14",
+      "time": {
+        "he": "1347–1353 לספירה",
+        "en": "1347–1353 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "המגפה השחורה",
+        "text": "מגפת דבר קטלנית התפשטה באירופה וגרמה לאובדן חלק גדול מהאוכלוסייה. המחסור בעובדים שינה את יחסי העבודה באזורים רבים.",
+        "glossary": "דבר — מחלה הנגרמת מחיידק ירסיניה פסטיס."
+      },
+      "en": {
+        "title": "The Black Death",
+        "text": "A deadly plague spread across Europe and killed a large share of its population. Labor shortages changed working relations in many regions.",
+        "glossary": "Plague — disease caused by the bacterium Yersinia pestis."
+      },
+      "image": "images/medieval-14.webp"
+    },
+    {
+      "id": "medieval-15",
+      "time": {
+        "he": "1450–1500 לספירה",
+        "en": "1450–1500 CE"
+      },
+      "timeGroup": 25,
+      "he": {
+        "title": "הדפוס וראשית העת החדשה",
+        "text": "גוטנברג פיתח באירופה שיטת דפוס באותיות מתכת ניידות. הפצת ספרים התרחבה לצד הרנסנס ושינויים פוליטיים וכלכליים.",
+        "glossary": "דפוס באותיות ניידות — שימוש חוזר באותיות נפרדות להרכבת טקסט."
+      },
+      "en": {
+        "title": "Printing and the early modern era",
+        "text": "Gutenberg developed a European printing system using movable metal type. Book circulation expanded alongside the Renaissance and political and economic changes.",
+        "glossary": "Movable type — reusable individual characters arranged to print text."
+      },
+      "image": "images/medieval-15.webp"
     }
   ]
 }
