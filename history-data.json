@@ -180,6 +180,13 @@
       "ready": true,
       "startStation": "napoleonic-era-01",
       "sections": []
+    },
+    {
+      "he": "המהפכה התעשייתית",
+      "en": "The Industrial Revolution",
+      "ready": true,
+      "startStation": "industrial-revolution-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -7058,6 +7065,258 @@
         "imageAlt": "Delegates to the Congress of Vienna as depicted by Jean-Baptiste Isabey"
       },
       "image": "images/napoleonic-era-12.webp"
+    },
+    {
+      "id": "industrial-revolution-01",
+      "time": {
+        "he": "אמצע המאה ה־18",
+        "en": "Mid-18th century"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "למה התיעוש התחיל בבריטניה?",
+        "text": "לבריטניה היו מרבצי פחם, נמלים, שווקים רחבים והון להשקעה. בעלי מלאכה ומהנדסים ידעו לבנות ולשפר מכונות, וסוחרים קישרו את המפעלים לשווקים ולאספקת חומרי גלם, גם דרך האימפריה. היסטוריונים מתווכחים על המשקל של כל גורם: המהפכה לא נולדה מהמצאה אחת.",
+        "glossary": "תיעוש — מעבר לייצור בהיקף גדול בעזרת מכונות ומקורות אנרגיה.",
+        "imageAlt": "מפעלי קואלברוקדייל בלילה, בציור של פיליפ ג׳יימס דה לותרבורג"
+      },
+      "en": {
+        "title": "Why did industrialization begin in Britain?",
+        "text": "Britain had coal deposits, ports, large markets and capital to invest. Artisans and engineers built and improved machines; merchants linked manufacturers to markets and sources of raw materials, including through the empire. Historians debate how much weight to give each factor: the Revolution did not come from a single invention.",
+        "glossary": "Industrialization — a shift toward large-scale production using machinery and sources of power.",
+        "imageAlt": "Coalbrookdale ironworks at night, painted by Philip James de Loutherbourg"
+      },
+      "image": "images/industrial-revolution-01.webp"
+    },
+    {
+      "id": "industrial-revolution-02",
+      "time": {
+        "he": "1761 ואילך",
+        "en": "1761 onward"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "התעלות מוזילות את הובלת הפחם",
+        "text": "תעלת ברידג׳ווטר חיברה את מכרות הפחם של וורסלי למנצ׳סטר. דרך המים, סירה אחת נשאה מטען כבד בהרבה מעגלה בדרך יבשתית. תעלות נוספות קישרו מכרות, ערים ומפעלים. הרבה לפני רשת הרכבות הן כבר הורידו עלויות תובלה והרחיבו את השווקים.",
+        "glossary": "תעלת שיט — נתיב מים שנבנה כדי להעביר אנשים ומטענים.",
+        "imageAlt": "אמת המים בבארטון, שהעבירה מעל נהר את תעלת ברידג׳ווטר"
+      },
+      "en": {
+        "title": "Canals make coal cheaper to move",
+        "text": "The Bridgewater Canal connected coal mines at Worsley to Manchester. On water a boat could carry much more than a wagon on the road. More canals linked mines, towns and mills. Well before the railway network, canals were lowering transport costs and widening markets.",
+        "glossary": "Navigation canal — a built waterway used to carry people and goods.",
+        "imageAlt": "Barton Aqueduct, which carried the Bridgewater Canal across a river"
+      },
+      "image": "images/industrial-revolution-02.webp"
+    },
+    {
+      "id": "industrial-revolution-03",
+      "time": {
+        "he": "שנות ה־1760–1770",
+        "en": "1760s–1770s"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "הטוויה נעשית מהירה יותר",
+        "text": "כדי לייצר בד צריך תחילה לטוות סיבים לחוט ואחר כך לארוג את החוטים. הג׳ני של ג׳יימס הארגריבס איפשרה לטוות כמה חוטים בבת אחת, ומכונת הטוויה של ריצ׳רד ארקרייט הונעה בכוח המים. כשנוצר יותר חוט, גבר הלחץ להאיץ גם את האריגה. שיפור בשלב אחד שינה את כל תהליך הייצור.",
+        "glossary": "טוויה — הפיכת סיבים לחוט; אריגה — חיבור החוטים לבד.",
+        "imageAlt": "תרשים של מכונת הטוויה ספינינג ג׳ני"
+      },
+      "en": {
+        "title": "Spinning becomes faster",
+        "text": "Cloth production starts by spinning fibers into yarn and then weaving the threads. James Hargreaves’s spinning jenny spun several threads at once, and Richard Arkwright’s spinning frame used water power. As yarn became plentiful, pressure grew to speed up weaving as well. An improvement in one stage changed the whole production process.",
+        "glossary": "Spinning — turning fibers into yarn; weaving — interlacing threads to make cloth.",
+        "imageAlt": "Diagram of a spinning jenny"
+      },
+      "image": "images/industrial-revolution-03.webp"
+    },
+    {
+      "id": "industrial-revolution-04",
+      "time": {
+        "he": "1769 ואילך",
+        "en": "1769 onward"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "ואט משפר את מנוע הקיטור",
+        "text": "מנועי קיטור שימשו לשאיבת מים ממכרות עוד לפני ג׳יימס ואט. ואט הציע לעבות את הקיטור בכלי נפרד, כך שהגליל הראשי יישאר חם ולא יבזבז אנרגיה בחימום חוזר. מנועים יעילים יותר יכלו להניע מכונות במקומות שלא היו תלויים בזרם של נהר.",
+        "glossary": "מעבה — רכיב שמקרר אדים והופך אותם לנוזל.",
+        "imageAlt": "תרשים של מנוע קיטור של בולטון וּואט"
+      },
+      "en": {
+        "title": "Watt improves the steam engine",
+        "text": "Steam engines already pumped water out of mines before James Watt. Watt proposed condensing steam in a separate chamber, keeping the main cylinder hot instead of wasting energy reheating it. More efficient engines could drive machinery in places not tied to a flowing river.",
+        "glossary": "Condenser — a component that cools vapor and turns it into liquid.",
+        "imageAlt": "Diagram of a Boulton and Watt steam engine"
+      },
+      "image": "images/industrial-revolution-04.webp"
+    },
+    {
+      "id": "industrial-revolution-05",
+      "time": {
+        "he": "מ־1771",
+        "en": "From 1771"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "מהבית אל המפעל: מי קובע את קצב העבודה?",
+        "text": "בקרומפורד ריכז ארקרייט מכונות ועובדים במפעל טוויה שהונע תחילה בכוח המים. ייצור ביתי ומלאכה עצמאית לא נעלמו מיד, אבל במפעל עובדים רבים נדרשו להגיע בשעה קבועה ולעבוד לפי קצב המכונות. הבעלים שלטו כעת לא רק בציוד אלא גם בשעות העבודה.",
+        "glossary": "שיטת המפעל — ריכוז של מכונות ועובדים באתר ייצור אחד תחת ניהול משותף.",
+        "imageAlt": "המפעל הראשון בקרומפורד, שהוקם בידי ריצ׳רד ארקרייט"
+      },
+      "en": {
+        "title": "From home to factory: who sets the pace of work?",
+        "text": "At Cromford, Arkwright brought machines and workers together in a spinning mill initially driven by water. Home production and independent crafts did not immediately disappear, but factory workers had to arrive at regular hours and follow the pace of machines. Owners now controlled not just the equipment but the working day.",
+        "glossary": "Factory system — concentrating machinery and workers in one production site under common management.",
+        "imageAlt": "Richard Arkwright’s first mill at Cromford"
+      },
+      "image": "images/industrial-revolution-05.webp"
+    },
+    {
+      "id": "industrial-revolution-06",
+      "time": {
+        "he": "מסוף המאה ה־18",
+        "en": "From the late 18th century"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "כותנה: המפעל הבריטי והמטע מעבר לים",
+        "text": "מפעלי הטקסטיל בבריטניה נזקקו לכמויות גדלות של כותנה גולמית. חלק ניכר ממנה הגיע ממטעים שבהם עבדו אנשים משועבדים, ובמאה ה־19 במיוחד מדרום ארצות הברית. ספינות הביאו כותנה לליברפול ומשם היא הגיעה למפעלי מנצ׳סטר. כך נקשר ייצור ממוכן באירופה לעבודה כפויה מעבר לאוקיינוס.",
+        "glossary": "שרשרת אספקה — השלבים המחברים בין מקור חומר הגלם, היצרן והלקוח.",
+        "imageAlt": "איור היסטורי של קטיף כותנה בידי אנשים משועבדים בארצות הברית"
+      },
+      "en": {
+        "title": "Cotton: the British mill and the overseas plantation",
+        "text": "British textile mills needed growing quantities of raw cotton. Much of it came from plantations using enslaved labor, especially the U.S. South in the nineteenth century. Ships carried cotton to Liverpool, whence it reached Manchester’s mills. Mechanized production in Europe was thus tied to forced labor across the Atlantic.",
+        "glossary": "Supply chain — the stages linking raw-material sources, producers and customers.",
+        "imageAlt": "Historical illustration of cotton picking by enslaved people in the United States"
+      },
+      "image": "images/industrial-revolution-06.webp"
+    },
+    {
+      "id": "industrial-revolution-07",
+      "time": {
+        "he": "1825–1830",
+        "en": "1825–1830 CE"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "הרכבת מחברת את הנמל למפעל",
+        "text": "מסילות מוקדמות פעלו לפני 1830, אבל הקו בין ליברפול למנצ׳סטר הדגים איך רכבות קיטור יכולות לשרת בקביעות שתי ערים גדולות. הוא קיצר את הדרך גם לנוסעים וגם למטענים כמו כותנה ובדים. ככל שהרשת התרחבה, היה צריך לתאם לוחות זמנים בין מקומות שקבעו את השעה לפי השמש המקומית.",
+        "glossary": "מסילת ברזל — דרך מסילות שעליה נעות רכבות נוסעים ומשא.",
+        "imageAlt": "רכבות בקו ליברפול–מנצ׳סטר בראשית שנות ה־1830"
+      },
+      "en": {
+        "title": "Railways connect the port and the mill",
+        "text": "Earlier railways existed before 1830, but the Liverpool and Manchester line showed how steam trains could connect two large cities on a regular basis. It shortened journeys for passengers and for freight such as cotton and cloth. As the network grew, schedules had to be coordinated between places still using local solar time.",
+        "glossary": "Railway — a system of tracks for passenger and freight trains.",
+        "imageAlt": "Trains on the Liverpool and Manchester Railway around 1830"
+      },
+      "image": "images/industrial-revolution-07.webp"
+    },
+    {
+      "id": "industrial-revolution-08",
+      "time": {
+        "he": "1833 ואילך",
+        "en": "1833 onward"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "חוק המפעלים: האם המדינה צריכה להתערב?",
+        "text": "ילדים עבדו במפעלי טקסטיל שעות ארוכות, לעיתים לצד מכונות מסוכנות. חוק המפעלים הבריטי מ־1833 אסר בדרך כלל להעסיק ילדים מתחת לגיל תשע במפעלי הטקסטיל שהחוק כיסה, הגביל את שעות העבודה של צעירים והקים מערך פיקוח. הוא לא סיים את עבודת הילדים, אך נתן למדינה דרך לאכוף חלק מן ההגבלות.",
+        "glossary": "פיקוח עבודה — בדיקה ממשלתית שהמעסיקים עומדים בכללים שנקבעו לעבודה.",
+        "imageAlt": "איור מהמאה ה־19 לרומן על חיי ילדים במפעלי הטקסטיל"
+      },
+      "en": {
+        "title": "The Factory Act: should the state intervene?",
+        "text": "Children worked long hours in textile mills, sometimes around dangerous machinery. Britain’s 1833 Factory Act generally barred children under nine from the textile factories it covered, limited young workers’ hours and created a system of inspection. It did not end child labor, but gave the state a way to enforce some limits.",
+        "glossary": "Factory inspection — government checks that employers are following workplace rules.",
+        "imageAlt": "Nineteenth-century illustration for a novel about children in textile mills"
+      },
+      "image": "images/industrial-revolution-08.webp"
+    },
+    {
+      "id": "industrial-revolution-09",
+      "time": {
+        "he": "המחצית הראשונה של המאה ה־19",
+        "en": "First half of the 19th century"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "מנצ׳סטר גדלה, אבל התשתיות לא הדביקו אותה",
+        "text": "ב־1819 כבר חיו במנצ׳סטר כ־130 אלף תושבים לפי אומדן שמביא הארכיון הלאומי הבריטי. מפעלים משכו עובדים לעיר, ושכונות רבות הצטופפו לפני שנבנו בהן תשתיות למים נקיים ולביוב. חוק בריאות הציבור של 1848 נתן לרשויות כלים להתחיל לטפל בבעיות האלה, אבל השיפור לא הגיע בבת אחת.",
+        "glossary": "עיור — גידול הערים ועליית חלקה של האוכלוסייה שחיה בהן.",
+        "imageAlt": "מראה מנצ׳סטר מגבעת קרסל בציור של ויליאם ויילד"
+      },
+      "en": {
+        "title": "Manchester grew, but infrastructure lagged",
+        "text": "By 1819 Manchester already had around 130,000 residents, according to an estimate cited by the UK National Archives. Mills drew workers to the city, and many neighborhoods became overcrowded before adequate clean-water and drainage systems were built. The 1848 Public Health Act gave authorities tools to begin addressing these problems, but improvement was gradual.",
+        "glossary": "Urbanization — the growth of cities and of the population share living in them.",
+        "imageAlt": "Manchester viewed from Kersal Moor, painted by William Wyld"
+      },
+      "image": "images/industrial-revolution-09.webp"
+    },
+    {
+      "id": "industrial-revolution-10",
+      "time": {
+        "he": "1856 ואילך",
+        "en": "1856 onward"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "פלדה בכמויות גדולות",
+        "text": "הנרי בסמר הציג שיטה שהוזילה במידה ניכרת את ייצור הפלדה. היא התאימה רק לסוגים מסוימים של ברזל, ושיפורים נוספים הרחיבו את השימוש בה. כשהפלדה נעשתה זמינה וזולה יותר, היה אפשר להשתמש בה בהיקף גדול למסילות, לגשרים ולמבנים.",
+        "glossary": "פלדה — סגסוגת שמבוססת בעיקר על ברזל ומכילה כמות מבוקרת של פחמן.",
+        "imageAlt": "כלי ניסויי מוקדם מתהליך בסמר לייצור פלדה"
+      },
+      "en": {
+        "title": "Making steel in large quantities",
+        "text": "Henry Bessemer introduced a process that substantially lowered the cost of making steel. It worked with only some types of iron, and later improvements expanded its use. As steel became cheaper and more available, it could be used on a large scale for rails, bridges and buildings.",
+        "glossary": "Steel — an alloy based primarily on iron, with a controlled amount of carbon.",
+        "imageAlt": "Early experimental vessel for the Bessemer steelmaking process"
+      },
+      "image": "images/industrial-revolution-10.webp"
+    },
+    {
+      "id": "industrial-revolution-11",
+      "time": {
+        "he": "1872",
+        "en": "1872 CE"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "התיעוש ביפן: לומדים ומפתחים בדרך מקומית",
+        "text": "המפעל לטוויית משי בטומיוקה נפתח ב־1872 ביוזמת ממשלת יפן ובהשתתפות מהנדסים צרפתים. עובדים, ובהם נשים רבות, למדו להפעיל את המכונות, והידע התפשט למפעלי משי נוספים. זו דוגמה לתיעוש שלא פשוט חזר על המסלול הבריטי: המדינה הובילה את המיזם, והייצור נשען על מסורת משי מקומית.",
+        "glossary": "העברת טכנולוגיה — אימוץ והתאמה של ידע וכלים ממקום אחר.",
+        "imageAlt": "מפעל המשי ההיסטורי בטומיוקה, יפן"
+      },
+      "en": {
+        "title": "Industrialization in Japan: adapting imported technology",
+        "text": "The Tomioka Silk Mill opened in 1872 on the Japanese government’s initiative, with help from French specialists. Workers, many of them women, learned to operate the machines and knowledge spread to other mills. Industrialization did not simply repeat Britain’s path: the state led the venture, building on an existing Japanese silk tradition.",
+        "glossary": "Technology transfer — adopting and adapting knowledge and tools from elsewhere.",
+        "imageAlt": "Historic Tomioka Silk Mill, Japan"
+      },
+      "image": "images/industrial-revolution-11.webp"
+    },
+    {
+      "id": "industrial-revolution-12",
+      "time": {
+        "he": "1882 ואילך",
+        "en": "1882 onward"
+      },
+      "timeGroup": 35,
+      "he": {
+        "title": "ממנועי קיטור לרשת חשמל",
+        "text": "ב־1882 החלה תחנת הכוח ברחוב פרל בניו יורק לספק חשמל ללקוחות באזור מצומצם. החידוש לא היה רק נורה, אלא מערכת של ייצור, כבלים, מונים ולקוחות. רשתות גדולות יותר איפשרו בהמשך להפעיל גם מנועים במפעלים. לצד פלדה וכימיה תעשייתית, החשמל סימן שלב חדש בתיעוש.",
+        "glossary": "רשת חשמל — מערכת שמעבירה חשמל ממקורות הייצור לצרכנים.",
+        "imageAlt": "הנחת קווי חשמל בניו יורק בתקופת הקמת רשת רחוב פרל"
+      },
+      "en": {
+        "title": "From steam engines to electricity networks",
+        "text": "In 1882 the Pearl Street station in New York began supplying electricity to customers within a small area. The innovation was not just a bulb but a system of generation, cables, meters and customers. Larger networks later powered factory motors as well. Alongside steel and industrial chemistry, electricity marked a new phase of industrialization.",
+        "glossary": "Electrical grid — a system delivering electricity from generators to users.",
+        "imageAlt": "Laying electrical lines in New York during the creation of the Pearl Street network"
+      },
+      "image": "images/industrial-revolution-12.webp"
     }
   ]
 }
