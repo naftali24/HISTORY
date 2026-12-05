@@ -159,6 +159,13 @@
       "ready": true,
       "startStation": "enlightenment-01",
       "sections": []
+    },
+    {
+      "he": "המהפכה האמריקאית",
+      "en": "The American Revolution",
+      "ready": true,
+      "startStation": "american-revolution-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -6281,6 +6288,258 @@
         "imageAlt": "Title page of Mary Wollstonecraft’s A Vindication of the Rights of Woman"
       },
       "image": "images/enlightenment-12.webp"
+    },
+    {
+      "id": "american-revolution-01",
+      "time": {
+        "he": "1763",
+        "en": "1763 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "אחרי המלחמה: מי משלם ומי קובע את הגבול?",
+        "text": "בריטניה יצאה ממלחמת שבע השנים עם שטחים חדשים בצפון אמריקה ועם חוב גדול. היא ביקשה שהמושבות ישתתפו בהוצאות והגבילה התיישבות ממערב להרי האפלצ׳ים. מתיישבים רבים התנגדו להגבלות; לעמים הילידיים באזורים האלה הייתה שאלה אחרת לגמרי: מי מגן על האדמות שכבר חיו בהן?",
+        "glossary": "מושבה — שטח הנשלט בידי מדינה שמרכזה נמצא במקום אחר.",
+        "imageAlt": "מפה של צפון אמריקה אחרי הסכם השלום של 1763"
+      },
+      "en": {
+        "title": "After the war: who pays, and who sets the boundary?",
+        "text": "Britain emerged from the Seven Years’ War with new territories in North America and a large debt. It wanted the colonies to share the costs and restricted settlement west of the Appalachian Mountains. Many settlers opposed the restrictions; Indigenous nations in those regions faced a different question: who would protect the lands they already lived on?",
+        "glossary": "Colony — a territory governed by a state based elsewhere.",
+        "imageAlt": "Map of North America after the 1763 peace settlement"
+      },
+      "image": "images/american-revolution-01.webp"
+    },
+    {
+      "id": "american-revolution-02",
+      "time": {
+        "he": "1765–1766",
+        "en": "1765–1766 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "חוק הבולים: אין מיסוי בלי ייצוג",
+        "text": "הפרלמנט הבריטי הטיל מס על מסמכים משפטיים, עיתונים ודברי דפוס נוספים במושבות. המתנגדים שאלו מי מוסמך להטיל עליהם מס כשאין להם נציגים שבחרו בפרלמנט בלונדון. חרמות ומחאות תרמו לביטול החוק, אבל הפרלמנט לא ויתר על טענתו שיש לו סמכות לחוקק למושבות.",
+        "glossary": "ייצוג פוליטי — השתתפות בקבלת החלטות באמצעות נציגים.",
+        "imageAlt": "מודעת עיתון ממחאת חוק הבולים"
+      },
+      "en": {
+        "title": "The Stamp Act: no taxation without representation",
+        "text": "The British Parliament taxed legal documents, newspapers and other printed materials in the colonies. Opponents asked who had authority to tax them when they had no elected representatives in Parliament. Boycotts and protests helped secure repeal, but Parliament did not abandon its claim to legislate for the colonies.",
+        "glossary": "Political representation — participation in decision-making through representatives.",
+        "imageAlt": "Newspaper announcement protesting the Stamp Act"
+      },
+      "image": "images/american-revolution-02.webp"
+    },
+    {
+      "id": "american-revolution-03",
+      "time": {
+        "he": "1773",
+        "en": "1773 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "מסיבת התה של בוסטון",
+        "text": "חוק התה העניק לחברת הודו המזרחית הבריטית יתרון במכירת תה למושבות, בלי לבטל את המס הקיים. מפגינים בבוסטון השליכו משלוחי תה לנמל. המחלוקת לא הייתה רק על המחיר: מתנגדי החוק חששו שקניית התה תתפרש כהסכמה לסמכות הפרלמנט להטיל את המס.",
+        "glossary": "חרם כלכלי — הימנעות מאורגנת מקנייה או ממסחר כאמצעי מחאה.",
+        "imageAlt": "תחריט מאוחר המתאר את מסיבת התה של בוסטון"
+      },
+      "en": {
+        "title": "The Boston Tea Party",
+        "text": "The Tea Act gave the British East India Company an advantage in selling tea to the colonies without removing the existing tax. Boston protesters dumped shipments of tea into the harbor. The argument was not just about price: opponents feared that buying the tea would imply acceptance of Parliament’s authority to tax it.",
+        "glossary": "Boycott — an organized refusal to buy or trade as a form of protest.",
+        "imageAlt": "Later engraving depicting the Boston Tea Party"
+      },
+      "image": "images/american-revolution-03.webp"
+    },
+    {
+      "id": "american-revolution-04",
+      "time": {
+        "he": "1774",
+        "en": "1774 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "המושבות מתחילות לפעול יחד",
+        "text": "בריטניה הגיבה למחאת התה בחוקים שפגעו בנמל בוסטון ובשלטון העצמי במסצ׳וסטס. נציגים משתים־עשרה מושבות התכנסו בפילדלפיה לקונגרס הקונטיננטלי הראשון ותיאמו חרם ודרישות לממשלה. בשלב זה הם ביקשו בעיקר להגן על זכויותיהם במסגרת האימפריה, לא הכריזו על עצמאות.",
+        "glossary": "קונגרס קונטיננטלי — אספה של נציגים מן המושבות בצפון אמריקה.",
+        "imageAlt": "תיאור אמנותי של הקונגרס הקונטיננטלי הראשון ב־1774"
+      },
+      "en": {
+        "title": "The colonies begin to act together",
+        "text": "Britain answered the tea protest with laws restricting Boston’s port and self-government in Massachusetts. Delegates from twelve colonies met in Philadelphia at the First Continental Congress and coordinated a boycott and petitions. At this stage they chiefly sought to defend rights within the empire; they did not declare independence.",
+        "glossary": "Continental Congress — an assembly of delegates from the North American colonies.",
+        "imageAlt": "Artistic depiction of the First Continental Congress of 1774"
+      },
+      "image": "images/american-revolution-04.webp"
+    },
+    {
+      "id": "american-revolution-05",
+      "time": {
+        "he": "1775",
+        "en": "1775 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "ממחאה למלחמת עצמאות",
+        "text": "עימותים בלקסינגטון ובקונקורד סימנו את תחילת המלחמה. הקונגרס השני הקים צבא משותף ומינה את ג׳ורג׳ וושינגטון למפקדו. החברה במושבות לא דיברה בקול אחד: היו שתמכו במרד, אחרים נשארו נאמנים לבריטניה, ורבים ניסו להימנע מבחירה או לשמור על משפחותיהם.",
+        "glossary": "לויאליסטים — תושבי המושבות שנשארו נאמנים לשלטון הבריטי.",
+        "imageAlt": "תחריט של העיירה קונקורד מאת עמוס דוליטל"
+      },
+      "en": {
+        "title": "From protest to a war for independence",
+        "text": "Clashes at Lexington and Concord marked the start of the war. The Second Continental Congress created a common army and appointed George Washington to lead it. Colonial society was divided: some supported rebellion, others remained loyal to Britain, and many tried to stay out of the conflict or protect their families.",
+        "glossary": "Loyalists — colonial inhabitants who remained loyal to British rule.",
+        "imageAlt": "Engraving of the town of Concord by Amos Doolittle"
+      },
+      "image": "images/american-revolution-05.webp"
+    },
+    {
+      "id": "american-revolution-06",
+      "time": {
+        "he": "1775–1776",
+        "en": "1775–1776 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "מי עוד תבע חירות?",
+        "text": "המושל הבריטי של וירג׳יניה, לורד דאנמור, הבטיח חירות לאנשים ששועבדו בידי מורדים ושיוכלו להצטרף לכוחותיו. הוא לא ביטל את העבדות, אבל אנשים משועבדים השתמשו בהזדמנות כדי להיחלץ ממנה. באותה תקופה כתבה אביגייל אדמס לבעלה ג׳ון וביקשה שהחוקים החדשים לא ישכחו את הנשים.",
+        "glossary": "שחרור מעבדות — סיום מעמדו המשפטי של אדם כרכוש של אחר.",
+        "imageAlt": "הכרזת לורד דאנמור משנת 1775"
+      },
+      "en": {
+        "title": "Who else claimed liberty?",
+        "text": "Virginia’s royal governor, Lord Dunmore, offered freedom to people enslaved by rebels who could join his forces. He did not abolish slavery, but enslaved people used the opportunity to seek freedom. Around the same time Abigail Adams wrote to her husband John urging him not to leave women out when making new laws.",
+        "glossary": "Emancipation — ending a person’s legal status as someone else’s property.",
+        "imageAlt": "Lord Dunmore’s proclamation of 1775"
+      },
+      "image": "images/american-revolution-06.webp"
+    },
+    {
+      "id": "american-revolution-07",
+      "time": {
+        "he": "1776",
+        "en": "1776 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "מתומס פיין להכרזת העצמאות",
+        "text": "בחוברת ״השכל הישר״ טען תומס פיין שאין הצדקה שמלוכה העוברת בירושה תשלוט במושבות מעבר לים. הקונגרס אימץ ב־4 ביולי את הכרזת העצמאות, שניסחה את זכותן להיפרד ואת העיקרון ששלטון זקוק להסכמת הנשלטים. ההכרזה קבעה יעד פוליטי והצדיקה אותו, אבל לא סיימה את המלחמה.",
+        "glossary": "עצמאות — יכולת של ישות פוליטית לשלטון עצמי בלי כפיפות למדינה אחרת.",
+        "imageAlt": "שער ״השכל הישר״ מאת תומס פיין"
+      },
+      "en": {
+        "title": "From Thomas Paine to the Declaration of Independence",
+        "text": "In Common Sense, Thomas Paine argued against an inherited monarchy ruling colonies across the ocean. On July 4 Congress adopted the Declaration of Independence, stating the colonies’ right to separate and the principle that government requires the consent of the governed. The Declaration set and defended a political goal; it did not end the war.",
+        "glossary": "Independence — the ability of a political community to govern itself without subordination to another state.",
+        "imageAlt": "Title page of Thomas Paine’s Common Sense"
+      },
+      "image": "images/american-revolution-07.webp"
+    },
+    {
+      "id": "american-revolution-08",
+      "time": {
+        "he": "1778–1781",
+        "en": "1778–1781 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "צרפת מצטרפת והמלחמה משנה כיוון",
+        "text": "צרפת חתמה על ברית עם ארצות הברית ב־1778, אחרי שהניצחון האמריקאי בסרטוגה חיזק את הסיכוי שהמרד יצליח. הברית העניקה הכרה וסיוע צבאי וכלכלי. הניצחון האמריקאי־צרפתי ביורקטאון ב־1781 חיזק את המעבר למשא ומתן, אבל הסכם השלום נחתם רק כעבור שנתיים.",
+        "glossary": "ברית מדינית — הסכם בין מדינות לשיתוף פעולה מול אינטרסים או איומים משותפים.",
+        "imageAlt": "מסמך הברית בין צרפת לארצות הברית משנת 1778"
+      },
+      "en": {
+        "title": "France joins and the war turns",
+        "text": "France signed an alliance with the United States in 1778 after the American victory at Saratoga made success more plausible. The alliance brought recognition and military and financial support. The American–French victory at Yorktown in 1781 helped shift the conflict toward negotiations, but peace was signed two years later.",
+        "glossary": "Alliance — an agreement between states to cooperate over shared interests or threats.",
+        "imageAlt": "Document of the 1778 alliance between France and the United States"
+      },
+      "image": "images/american-revolution-08.webp"
+    },
+    {
+      "id": "american-revolution-09",
+      "time": {
+        "he": "1783",
+        "en": "1783 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "חוזה פריז: עצמאות וגבולות חדשים",
+        "text": "בריטניה הכירה בעצמאות ארצות הברית, והחוזה קבע למדינה גבולות שהגיעו במערב עד נהר המיסיסיפי. העמים הילידיים שחיו בחלק מן השטחים האלה לא היו צד להסכם. הכרה בין ממשלות לא הכריעה את שאלת הבעלות על הקרקע ולא הסתיימה בה ההתרחבות מערבה.",
+        "glossary": "הכרה מדינית — קבלה רשמית של מדינה כישות עצמאית בידי מדינה אחרת.",
+        "imageAlt": "ציור לא גמור של המשלחת האמריקאית למשא ומתן בפריז"
+      },
+      "en": {
+        "title": "The Treaty of Paris: independence and new boundaries",
+        "text": "Britain recognized the independence of the United States, and the treaty defined borders that extended west to the Mississippi River. Indigenous nations living in parts of this territory were not parties to the agreement. Recognition between governments did not settle ownership of the land or end westward expansion.",
+        "glossary": "Diplomatic recognition — formal acceptance of a state as independent by another state.",
+        "imageAlt": "Unfinished painting of the American delegation to the Paris peace talks"
+      },
+      "image": "images/american-revolution-09.webp"
+    },
+    {
+      "id": "american-revolution-10",
+      "time": {
+        "he": "1781–1787",
+        "en": "1781–1787 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "מברית רופפת לחוקה פדרלית",
+        "text": "הסדר הקונפדרציה נתן לקונגרס סמכויות מוגבלות, ובהן לא הייתה סמכות לגבות מסים ישירות. ב־1787 נוסחה בפילדלפיה חוקה שחיזקה את הממשל המרכזי וחילקה את סמכויותיו לרשויות. היא כללה גם פשרות ששימרו את העבדות ונתנו למדינות המשעבדות משקל גדול יותר בייצוג, בלי להעניק זכויות פוליטיות למשועבדים.",
+        "glossary": "פדרציה — מדינה שבה סמכויות מתחלקות בין ממשל מרכזי למדינות המרכיבות אותה.",
+        "imageAlt": "עמוד ראשון של חוקת ארצות הברית"
+      },
+      "en": {
+        "title": "From a loose confederation to a federal constitution",
+        "text": "Under the Articles of Confederation, Congress had limited powers and could not tax directly. In 1787 delegates in Philadelphia drafted a constitution that strengthened the central government and divided its powers among branches. Its compromises also preserved slavery and increased slaveholding states’ representation without giving enslaved people political rights.",
+        "glossary": "Federation — a state in which powers are shared by a central government and constituent states.",
+        "imageAlt": "First page of the United States Constitution"
+      },
+      "image": "images/american-revolution-10.webp"
+    },
+    {
+      "id": "american-revolution-11",
+      "time": {
+        "he": "1787–1788",
+        "en": "1787–1788 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "הוויכוח על החוקה: מי יפקח על הממשל?",
+        "text": "תומכי החוקה טענו שממשל מרכזי יעיל יכול לפעול בלי להפוך לרודני אם הרשויות יבלמו זו את זו. מתנגדים חששו שרשות רחוקה וחזקה תתעלם מן הציבור ודרשו הגנות מפורשות על זכויות. החוקה אושררה ב־1788, אבל רבים מן הוויכוחים נמשכו והובילו להוספת תיקונים.",
+        "glossary": "אשרור — אישור רשמי של מסמך שכבר נוסח או נחתם.",
+        "imageAlt": "עמוד השער של קובץ מאמרי הפדרליסט משנת 1788"
+      },
+      "en": {
+        "title": "The ratification debate: who will check the government?",
+        "text": "Supporters argued that an effective central government need not become tyrannical if its branches could check one another. Opponents feared that a powerful, distant government would ignore the public and demanded explicit protections of rights. The Constitution was ratified in 1788, but the debate continued and led to amendments.",
+        "glossary": "Ratification — formal approval of a document already drafted or signed.",
+        "imageAlt": "Title page of the 1788 collection of The Federalist essays"
+      },
+      "image": "images/american-revolution-11.webp"
+    },
+    {
+      "id": "american-revolution-12",
+      "time": {
+        "he": "1791",
+        "en": "1791 CE"
+      },
+      "timeGroup": 32,
+      "he": {
+        "title": "מגילת הזכויות ומה שהיא לא פתרה",
+        "text": "עשרה תיקונים לחוקה נכנסו לתוקף ונודעו כמגילת הזכויות. הם הגבילו את כוחו של הממשל הפדרלי וכללו הגנות על חופש הביטוי, הדת והעיתונות ועל הליך פלילי הוגן. הם לא ביטלו את העבדות, לא נתנו לנשים זכות בחירה שווה ולא הבטיחו את זכויות העמים הילידיים. המחלוקת מי נכלל ב״אנחנו, העם״ נשארה פתוחה.",
+        "glossary": "תיקון לחוקה — שינוי רשמי בנוסח החוקתי או תוספת לו.",
+        "imageAlt": "המסמך שבו הוצעו התיקונים שנעשו למגילת הזכויות"
+      },
+      "en": {
+        "title": "The Bill of Rights and what it did not resolve",
+        "text": "Ten constitutional amendments took effect and became known as the Bill of Rights. They limited federal power and included protections for speech, religion, the press and fair criminal procedure. They did not abolish slavery, give women equal voting rights or ensure the rights of Indigenous nations. Who was included in “We the People” remained contested.",
+        "glossary": "Constitutional amendment — a formal addition or change to a constitution.",
+        "imageAlt": "The document proposing the amendments that became the Bill of Rights"
+      },
+      "image": "images/american-revolution-12.webp"
     }
   ]
 }
