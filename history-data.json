@@ -208,6 +208,20 @@
       "ready": true,
       "startStation": "new-imperialism-01",
       "sections": []
+    },
+    {
+      "he": "מלחמת העולם הראשונה א׳: פרוץ המלחמה",
+      "en": "The First World War, Part 1: The outbreak",
+      "ready": true,
+      "startStation": "wwi-01",
+      "sections": []
+    },
+    {
+      "he": "מלחמת העולם הראשונה ב׳: המפנה והשלום",
+      "en": "The First World War, Part 2: The turning point and peace",
+      "ready": true,
+      "startStation": "wwi-13",
+      "sections": []
     }
   ],
   "stations": [
@@ -8094,6 +8108,510 @@
         "imageAlt": "Map showing the division of Africa among foreign powers around 1914"
       },
       "image": "images/new-imperialism-12.webp"
+    },
+    {
+      "id": "wwi-01",
+      "time": {
+        "he": "1890–1914",
+        "en": "1890–1914"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "אירופה לפני המלחמה",
+        "text": "גרמניה, אוסטרו־הונגריה ואיטליה היו קשורות בברית המשולשת. צרפת, רוסיה ובריטניה התקרבו זו לזו במסגרת ההסכמה המשולשת. לא כל ההסכמים חייבו את החברות להגיב באותה צורה: איטליה, למשל, נשארה ניטרלית בתחילת המלחמה. הבריתות מסבירות חלק מההסלמה, אבל לא הפכו מלחמה לבלתי נמנעת.",
+        "glossary": "ההסכמה המשולשת — מערך הבנות בין בריטניה, צרפת ורוסיה",
+        "imageAlt": "מפת הבריתות באירופה ב־1914"
+      },
+      "en": {
+        "title": "Europe before the war",
+        "text": "Germany, Austria-Hungary and Italy were linked by the Triple Alliance. France, Russia and Britain drew closer through the Triple Entente. Not every agreement imposed the same obligations: Italy, for example, remained neutral at the start of the war. Alliances help explain the escalation, but did not make war inevitable.",
+        "glossary": "Triple Entente — understandings linking Britain, France and Russia",
+        "imageAlt": "A map of European alliances in 1914"
+      },
+      "image": "images/wwi-01.webp"
+    },
+    {
+      "id": "wwi-02",
+      "time": {
+        "he": "1914",
+        "en": "1914"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "סרייבו ומשבר יולי",
+        "text": "רצח יורש העצר האוסטרו־הונגרי פרנץ פרדיננד ואשתו סופי בסרייבו חולל משבר בין אוסטרו־הונגריה לסרביה. אוסטרו־הונגריה הגישה לסרביה אולטימטום, וסרביה הסכימה לחלק גדול מן הדרישות אך לא לכולן. התכתובות הדיפלומטיות מלמדות אילו החלטות קיבלו המנהיגים; השאלה מה היה יכול למנוע את המלחמה נותרת פתוחה.",
+        "glossary": "אולטימטום — דרישה סופית שמלווה באיום",
+        "imageAlt": "מראה היסטורי של העיר סרייבו"
+      },
+      "en": {
+        "title": "Sarajevo and the July Crisis",
+        "text": "The assassination of Austro-Hungarian heir Franz Ferdinand and his wife Sophie in Sarajevo sparked a crisis between Austria-Hungary and Serbia. Austria-Hungary issued an ultimatum, and Serbia accepted many but not all of its demands. Diplomatic correspondence records leaders’ decisions; what might have prevented the war remains an open question.",
+        "glossary": "Ultimatum — a final demand backed by a threat",
+        "imageAlt": "Historical view of the city of Sarajevo"
+      },
+      "image": "images/wwi-02.webp"
+    },
+    {
+      "id": "wwi-03",
+      "time": {
+        "he": "יולי–אוגוסט 1914",
+        "en": "July–August 1914"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "ממשבר אזורי למלחמה באירופה",
+        "text": "אוסטרו־הונגריה הכריזה מלחמה על סרביה. בתוך ימים הצטרפו למלחמה רוסיה, גרמניה, צרפת ובריטניה. הפרת הניטרליות של בלגיה בידי גרמניה הייתה גורם מרכזי בהחלטת בריטניה להצטרף. תמונת העיתון מראה איך החדשות הגיעו לציבור, לא מה נאמר בחדרי הממשלה.",
+        "glossary": "ניטרליות — מעמד של מדינה שאינה צד לוחם",
+        "imageAlt": "עמוד עיתון בריטי המבשר על הצטרפות בריטניה למלחמה"
+      },
+      "en": {
+        "title": "From a regional crisis to a European war",
+        "text": "Austria-Hungary declared war on Serbia. Within days, Russia, Germany, France and Britain were at war. Germany's violation of Belgian neutrality was a major factor in Britain's decision to join. The newspaper shows how the news reached the public, not what was said behind government doors.",
+        "glossary": "Neutrality — the status of a state that is not a belligerent",
+        "imageAlt": "British newspaper front page announcing Britain’s entry into the war"
+      },
+      "image": "images/wwi-03.webp"
+    },
+    {
+      "id": "wwi-04",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "החיים בחזית המערבית",
+        "text": "בחלקים גדולים של בלגיה וצפון צרפת התקבעה החזית לאורך זמן. החיים בחפירות כללו בוץ, קור, עייפות והמתנה ממושכת. מכתבים ויומנים מאפשרים לשמוע קולות של חיילים, אם כי מכתבים הביתה לא תמיד תיארו את מלוא מה שעבר עליהם.",
+        "glossary": "חזית — אזור שבו נפגשים כוחות יריבים",
+        "imageAlt": "יצירה מתקופת המלחמה המתארת תצפיתן בחזית המערבית"
+      },
+      "en": {
+        "title": "Life on the Western Front",
+        "text": "Across much of Belgium and northern France, the front remained relatively static for long periods. Life in the trenches meant mud, cold, exhaustion and long stretches of waiting. Letters and diaries preserve soldiers’ voices, though letters home did not always describe everything they experienced.",
+        "glossary": "Front — an area where opposing forces are engaged",
+        "imageAlt": "Wartime artwork depicting an observer on the Western Front"
+      },
+      "image": "images/wwi-04.webp"
+    },
+    {
+      "id": "wwi-05",
+      "time": {
+        "he": "1914–1917",
+        "en": "1914–1917"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "חזית אחרת במזרח אירופה",
+        "text": "בחזית המזרחית נלחמה האימפריה הרוסית בגרמניה ובאוסטרו־הונגריה. החזית השתרעה על פני מרחקים גדולים והשתנתה יותר מן החזית המערבית. באזור שבו נמצאת כיום פולין נפגשו אז שטחים משלוש אימפריות, ולכן מפה מודרנית עלולה להטעות לגבי מה שהיה שם בזמן המלחמה.",
+        "glossary": "אימפריה רוסית — המדינה שהייתה בשלטון הצאר עד 1917",
+        "imageAlt": "מפה המציגה את מרחב החזית המזרחית באירופה"
+      },
+      "en": {
+        "title": "A different front in Eastern Europe",
+        "text": "On the Eastern Front, imperial Russia fought Germany and Austria-Hungary. Fighting extended across vast distances, and the front shifted more than in the West. What is now Poland contained territory divided among three empires, so a modern map can mislead readers about wartime borders.",
+        "glossary": "Russian Empire — the state ruled by the tsar until 1917",
+        "imageAlt": "Map showing the area of the Eastern Front in Europe"
+      },
+      "image": "images/wwi-05.webp"
+    },
+    {
+      "id": "wwi-06",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "מדוע זו הייתה מלחמת עולם?",
+        "text": "המלחמה התפשטה מעבר לאירופה אל המזרח התיכון, אפריקה, מזרח אסיה והאוקיינוס השקט. האימפריות גייסו או העסיקו גם אנשים מהשטחים שבשליטתן. חיילים מהודו הבריטית שירתו בין השאר בצרפת ובמזרח התיכון, ועובדים מגויסים ביצעו עבודות חיוניות הרחק מבתיהם.",
+        "glossary": "אימפריה — מדינה השולטת בעמים ובשטחים רבים",
+        "imageAlt": "חייל הודי מבשל בצרפת בתקופת מלחמת העולם הראשונה"
+      },
+      "en": {
+        "title": "Why was it a world war?",
+        "text": "The war reached beyond Europe into the Middle East, Africa, East Asia and the Pacific. Empires recruited or employed people from territories under their control. Soldiers from British India served in France and the Middle East, among other places, and recruited workers carried out essential jobs far from home.",
+        "glossary": "Empire — a state ruling multiple peoples and territories",
+        "imageAlt": "Indian soldier cooking in France during the First World War"
+      },
+      "image": "images/wwi-06.webp"
+    },
+    {
+      "id": "wwi-07",
+      "time": {
+        "he": "סתיו 1914",
+        "en": "Autumn 1914"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "האימפריה העות׳מאנית נכנסת למלחמה",
+        "text": "האימפריה העות׳מאנית הצטרפה למעצמות המרכז, ובהן גרמניה ואוסטרו־הונגריה. המלחמה נגעה כעת גם לאזורים רחוקים זה מזה, ובהם הקווקז, מסופוטמיה וארץ ישראל. בזמן הכניסה למלחמה הטריטוריות האלה עדיין לא היו מחולקות לפי הגבולות המדיניים שמוכרים לנו היום.",
+        "glossary": "מסופוטמיה — אזור הנהרות הפרת והחידקל, רובו בעיראק של היום",
+        "imageAlt": "דיוקן מהמט החמישי, הסולטאן העות׳מאני בתקופת המלחמה"
+      },
+      "en": {
+        "title": "The Ottoman Empire enters the war",
+        "text": "The Ottoman Empire joined the Central Powers, which included Germany and Austria-Hungary. The war now reached far-flung regions including the Caucasus, Mesopotamia and Palestine. The countries and borders familiar today were not yet in place when the empire entered the war.",
+        "glossary": "Mesopotamia — the region of the Tigris and Euphrates, mostly in present-day Iraq",
+        "imageAlt": "Portrait of Mehmed V, Ottoman sultan during the war"
+      },
+      "image": "images/wwi-07.webp"
+    },
+    {
+      "id": "wwi-08",
+      "time": {
+        "he": "1914 ואילך",
+        "en": "1914 onward"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "פליטים ומי שקיבלו אותם",
+        "text": "המלחמה אילצה משפחות לעזוב בתים ומקומות עבודה. פליטים מבלגיה מצאו מקלט זמני בהולנד, בצרפת ובבריטניה. קהילות וארגוני סיוע עזרו בדיור ובמזון, אבל לא לכל משפחה היו אותם משאבים או אפשרויות לחזור. רישומי קליטה ותצלומים מתעדים חלק מסיפורם, לא את כולם.",
+        "glossary": "פליט — מי שנאלץ לברוח מביתו בגלל סכנה",
+        "imageAlt": "פליטים מבלגיה בתקופת מלחמת העולם הראשונה"
+      },
+      "en": {
+        "title": "Refugees and the people who received them",
+        "text": "The war forced families to leave homes and livelihoods behind. Belgian refugees found temporary shelter in the Netherlands, France and Britain. Communities and relief groups provided food and housing, but families did not all have the same resources or chances of returning. Registration records and photographs preserve part, not all, of their story.",
+        "glossary": "Refugee — a person forced to flee home because of danger",
+        "imageAlt": "Belgian refugees during the First World War"
+      },
+      "image": "images/wwi-08.webp"
+    },
+    {
+      "id": "wwi-09",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "מכתבים בין החזית לבית",
+        "text": "מכתבים וגלויות היו דרך מרכזית לשמור על קשר. לפעמים חיילים כתבו בעיקר על אוכל, על בריאות או על הגעגועים, מפני שלא רצו להדאיג את המשפחה או מפני שידעו שהדואר נבדק. בעיני היסטוריונים, מה שמכתב משאיר בחוץ חשוב לפעמים לא פחות ממה שכתוב בו.",
+        "glossary": "צנזורה — בדיקת מידע והגבלת מה שמותר להעביר",
+        "imageAlt": "גלויה ובה תצלום של הגעת דברי דואר לחיילים בווארים"
+      },
+      "en": {
+        "title": "Letters between the front and home",
+        "text": "Letters and postcards were a key way to stay in touch. Soldiers sometimes wrote mainly about food, health or homesickness because they did not want to worry their families or knew the mail might be checked. For historians, a letter’s omissions can matter as much as what it says.",
+        "glossary": "Censorship — screening information and limiting what can be shared",
+        "imageAlt": "Postcard showing field mail reaching Bavarian soldiers"
+      },
+      "image": "images/wwi-09.webp"
+    },
+    {
+      "id": "wwi-10",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "האזרחים בעורף",
+        "text": "המלחמה שינתה גם את חייהם של מי שלא היו בחזית: אוכל ומוצרים חיוניים נעשו נדירים במקומות רבים, וממשלות אחדות הנהיגו קיצוב. נשים מילאו תפקידים מרכזיים בחקלאות, בתעשייה, בתחבורה ובטיפול רפואי. כרזות מהתקופה מלמדות אילו תפקידים ביקשו הממשלות לעודד, ולא בהכרח איך חיו כל המשפחות.",
+        "glossary": "קיצוב — חלוקה מוגבלת של מוצרים הנמצאים במחסור",
+        "imageAlt": "כרזה מתקופת מלחמת העולם הראשונה המציגה את עבודת הנשים"
+      },
+      "en": {
+        "title": "Civilians on the home front",
+        "text": "The war reshaped life away from the front as well. Food and essentials became scarce in many places, and some governments introduced rationing. Women played major roles in farming, industry, transport and medical care. Wartime posters show what governments wanted to encourage, not necessarily how every family lived.",
+        "glossary": "Rationing — limiting how much of scarce goods each person may obtain",
+        "imageAlt": "A First World War poster depicting women’s work"
+      },
+      "image": "images/wwi-10.webp"
+    },
+    {
+      "id": "wwi-11",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "רפואה, סיעוד ושיקום",
+        "text": "בתי חולים וצוותי סיעוד טיפלו בחולים ובפצועים, לפעמים תחת עומס גדול. גם אחרי הטיפול הראשוני נזקקו רבים לשיקום ולתמיכה, ולא כל הפגיעות היו גלויות לעין. מסמכי טיפול ותצלומי מחלקות מאפשרים לראות חלק מהעבודה שהכרונולוגיה הצבאית אינה מראה.",
+        "glossary": "שיקום — סיוע לחזרה לתפקוד אחרי פציעה או מחלה",
+        "imageAlt": "אחות הצלב האדום ליד מיטת מטופל בבית חולים"
+      },
+      "en": {
+        "title": "Medicine, nursing and rehabilitation",
+        "text": "Hospitals and nursing teams cared for sick and injured people, often under heavy pressure. Many needed rehabilitation and support after initial treatment, and not every injury was visible. Medical records and ward photographs reveal work that does not appear in military timelines.",
+        "glossary": "Rehabilitation — support for regaining function after injury or illness",
+        "imageAlt": "Red Cross nurse beside a patient’s hospital bed"
+      },
+      "image": "images/wwi-11.webp"
+    },
+    {
+      "id": "wwi-12",
+      "time": {
+        "he": "1914–1918",
+        "en": "1914–1918"
+      },
+      "timeGroup": 39,
+      "he": {
+        "title": "מי שילם על המלחמה?",
+        "text": "ממשלות מימנו את המלחמה באמצעות מיסים והלוואות, וביקשו גם מהציבור לקנות איגרות חוב. כרזות הציגו קנייה כמעשה של נאמנות למדינה. הכרזה מלמדת איך ניסו לשכנע אנשים; כדי לדעת כמה כסף נאסף צריך לבדוק את רישומי האוצר.",
+        "glossary": "איגרת חוב — התחייבות להחזיר כסף שנלווה",
+        "imageAlt": "כרזה צרפתית המבקשת מן הציבור להשתתף במלווה המלחמה"
+      },
+      "en": {
+        "title": "Who paid for the war?",
+        "text": "Governments financed the war through taxes and borrowing, and urged people to buy bonds. Posters portrayed buying a bond as an act of loyalty. A poster illustrates the sales pitch; treasury records are needed to find out how much money was raised.",
+        "glossary": "Bond — a promise to repay borrowed money",
+        "imageAlt": "French poster urging the public to subscribe to a war loan"
+      },
+      "image": "images/wwi-12.webp"
+    },
+    {
+      "id": "wwi-13",
+      "time": {
+        "he": "פברואר–מרץ 1917",
+        "en": "February–March 1917"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "רוסיה: מחאה ברחובות ונפילת הצאר",
+        "text": "בפטרוגרד התלכדו מחסור במזון, שביתות ועייפות מן המלחמה. נשים השתתפו בהפגנות שהתרחבו, וחלק מהחיילים הצטרפו למוחים. הצאר ניקולאי השני ויתר על הכתר. המהפכה נקראת מהפכת פברואר לפי הלוח שהיה בשימוש ברוסיה, אבל לפי הלוח שלנו היא התרחשה במרץ.",
+        "glossary": "פטרוגרד — שמה של סנקט פטרבורג בתקופת המלחמה",
+        "imageAlt": "הפגנה בפטרוגרד בתקופת מהפכת פברואר"
+      },
+      "en": {
+        "title": "Russia: protests and the fall of the tsar",
+        "text": "In Petrograd, food shortages, strikes and war weariness came together. Women took part in growing demonstrations, and some soldiers joined the protesters. Tsar Nicholas II abdicated. Russia’s calendar gave the February Revolution its name, even though it took place in March by the calendar now widely used.",
+        "glossary": "Petrograd — the wartime name of St Petersburg",
+        "imageAlt": "A demonstration in Petrograd during the February Revolution"
+      },
+      "image": "images/wwi-13.webp"
+    },
+    {
+      "id": "wwi-14",
+      "time": {
+        "he": "אפריל 1917",
+        "en": "April 1917"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "ארצות הברית מצטרפת",
+        "text": "ארצות הברית שמרה על ניטרליות בתחילת המלחמה. הפגיעה בספנות האזרחית והחשש מהתערבות גרמנית באמריקה תרמו לשינוי בעמדתה. הנשיא וודרו וילסון ביקש מהקונגרס להכריז מלחמה על גרמניה, והקונגרס אישר. הצטרפות ארצות הברית הוסיפה משאבים וכוח אדם לצד בעלות הברית.",
+        "glossary": "קונגרס — הרשות המחוקקת של ארצות הברית",
+        "imageAlt": "וודרו וילסון בפנייה לקונגרס ב־1917"
+      },
+      "en": {
+        "title": "The United States enters the war",
+        "text": "The United States remained neutral at the start. Threats to civilian shipping and concerns about German intervention in the Americas helped change its position. President Woodrow Wilson asked Congress to declare war on Germany, and Congress agreed. U.S. entry added manpower and resources to the Allied side.",
+        "glossary": "Congress — the legislative branch of the United States",
+        "imageAlt": "Woodrow Wilson addressing Congress in 1917"
+      },
+      "image": "images/wwi-14.webp"
+    },
+    {
+      "id": "wwi-15",
+      "time": {
+        "he": "אוקטובר 1917–מרץ 1918",
+        "en": "October 1917–March 1918"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "הבולשביקים מוציאים את רוסיה מהמלחמה",
+        "text": "הממשלה הזמנית שקמה אחרי נפילת הצאר המשיכה במלחמה. במהפכת אוקטובר תפסו הבולשביקים את השלטון והבטיחו שלום. במרץ 1918 חתמה ממשלתם על הסכם ברסט־ליטובסק והוציאה את רוסיה מהמלחמה במחיר ויתור על שטחים נרחבים.",
+        "glossary": "בולשביקים — סיעה מהפכנית בהנהגת לנין",
+        "imageAlt": "פרסום מוקדם של סובייט פטרוגרד ב־1917"
+      },
+      "en": {
+        "title": "The Bolsheviks take Russia out of the war",
+        "text": "The Provisional Government that followed the fall of the tsar continued the war. In the October Revolution, the Bolsheviks took power and promised peace. In March 1918, their government signed the Treaty of Brest-Litovsk, ending Russia’s participation at the cost of extensive territorial concessions.",
+        "glossary": "Bolsheviks — a revolutionary faction led by Lenin",
+        "imageAlt": "An early proclamation of the Petrograd Soviet in 1917"
+      },
+      "image": "images/wwi-15.webp"
+    },
+    {
+      "id": "wwi-16",
+      "time": {
+        "he": "נובמבר 1917",
+        "en": "November 1917"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "הצהרת בלפור וארץ ישראל",
+        "text": "במהלך המלחמה הביעה ממשלת בריטניה תמיכה בהקמת בית לאומי לעם היהודי בארץ ישראל. ההצהרה קבעה שאין לפגוע בזכויות האזרחיות והדתיות של הקהילות הלא־יהודיות בארץ, אבל לא הזכירה את זכויותיהן הפוליטיות. ההצהרה לא הקימה מדינה ולא קבעה גבולות. הנוסח המקורי מאפשר להבחין בין ההתחייבות הכתובה לבין פרשנויותיה המאוחרות.",
+        "glossary": "בית לאומי — המונח שנבחר בהצהרה, בלי לקבוע מדינה או גבולות",
+        "imageAlt": "תצלום מכתב הצהרת בלפור משנת 1917"
+      },
+      "en": {
+        "title": "The Balfour Declaration and Palestine",
+        "text": "During the war, the British government expressed support for establishing a national home in Palestine for the Jewish people. The declaration said that the civil and religious rights of the non-Jewish communities in Palestine should not be harmed, but did not mention their political rights. It did not create a state or set borders. The original letter helps distinguish its wording from later interpretations.",
+        "glossary": "National home — the declaration’s term, without specifying a state or borders",
+        "imageAlt": "Reproduction of the 1917 Balfour Declaration letter"
+      },
+      "image": "images/wwi-16.webp"
+    },
+    {
+      "id": "wwi-17",
+      "time": {
+        "he": "ינואר 1918",
+        "en": "January 1918"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "ארבע־עשרה הנקודות של וילסון",
+        "text": "נשיא ארצות הברית הציג תוכנית להסדר שלאחר המלחמה. בין השאר קרא להסכמים גלויים ולהקמת ארגון בינלאומי שיסייע לשמור על השלום. לתוכנית הייתה השפעה על המשא ומתן, אבל חוזי השלום לא יישמו את כל הצעותיה.",
+        "glossary": "הסדר שלום — כללים והסכמות שנקבעים אחרי מלחמה",
+        "imageAlt": "מסמך הקשור לנאום ארבע־עשרה הנקודות של וילסון"
+      },
+      "en": {
+        "title": "Wilson’s Fourteen Points",
+        "text": "The U.S. president presented a plan for a postwar settlement. It called for open agreements and an international organization to help preserve peace, among other proposals. The plan influenced negotiations, but the treaties did not adopt all of its proposals.",
+        "glossary": "Peace settlement — rules and agreements established after a war",
+        "imageAlt": "Document associated with Wilson’s Fourteen Points address"
+      },
+      "image": "images/wwi-17.webp"
+    },
+    {
+      "id": "wwi-18",
+      "time": {
+        "he": "1918–1920",
+        "en": "1918–1920"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "שפעת בזמן מלחמה",
+        "text": "מגפת השפעת העולמית הגיעה בזמן שמחנות צבא, ספינות וערים היו צפופים. תנועת אנשים בתקופת המלחמה הקלה על התפשטותה, אך מקום מוצאה אינו ידוע בוודאות. הכינוי ״השפעת הספרדית״ אינו ראיה לכך שהחלה בספרד.",
+        "glossary": "מגפה עולמית — התפרצות רחבה המתפשטת בין מדינות ויבשות",
+        "imageAlt": "בית חולים לשעת חירום בזמן מגפת השפעת בקנזס"
+      },
+      "en": {
+        "title": "Influenza in wartime",
+        "text": "The influenza pandemic arrived when camps, ships and cities were crowded. Wartime movements helped it spread, but its place of origin is not known with certainty. The nickname “Spanish flu” is not evidence that it began in Spain.",
+        "glossary": "Pandemic — a widespread outbreak crossing countries and continents",
+        "imageAlt": "Emergency hospital in Kansas during the influenza pandemic"
+      },
+      "image": "images/wwi-18.webp"
+    },
+    {
+      "id": "wwi-19",
+      "time": {
+        "he": "11 בנובמבר 1918",
+        "en": "11 November 1918"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "שביתת הנשק",
+        "text": "שביתת הנשק בין גרמניה לבעלות הברית הפסיקה את הלחימה בחזית המערבית. באותו סתיו נחתמו הסכמי שביתת נשק נפרדים עם שותפותיה של גרמניה. במקומות רבים פרצו חגיגות, אבל פליטים, משפחות שכולות ופצועים התמודדו עם תוצאות המלחמה עוד שנים. שביתת נשק אינה חוזה שלום.",
+        "glossary": "שביתת נשק — הסכם להפסקת הלחימה",
+        "imageAlt": "קהל חוגג את שביתת הנשק ב־1918"
+      },
+      "en": {
+        "title": "The Armistice",
+        "text": "The armistice between Germany and the Allies ended fighting on the Western Front. Separate armistices were signed with Germany’s allies that autumn. Celebrations erupted in many places, but refugees, bereaved families and injured people lived with the consequences for years. An armistice is not a peace treaty.",
+        "glossary": "Armistice — an agreement to stop fighting",
+        "imageAlt": "Crowds celebrating the 1918 Armistice"
+      },
+      "image": "images/wwi-19.webp"
+    },
+    {
+      "id": "wwi-20",
+      "time": {
+        "he": "1918–1920",
+        "en": "1918–1920"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "הדרך חזרה לחיים האזרחיים",
+        "text": "עם הפסקת הלחימה לא חזרו כולם הביתה בבת אחת. מדינות התמודדו עם החזרת חיילים, מציאת תעסוקה וטיפול בנכות ובאבל. תצלומי קבלת פנים מתעדים רגע של שמחה, אבל אינם מציגים את כל הקשיים שחיכו לאנשים אחריה.",
+        "glossary": "שחרור מן הצבא — מעבר משירות צבאי לחיים אזרחיים",
+        "imageAlt": "קבלת פנים לחיילים החוזרים ממלחמת העולם הראשונה"
+      },
+      "en": {
+        "title": "Returning to civilian life",
+        "text": "The end of the fighting did not bring everyone home at once. Countries had to arrange soldiers’ return, support their employment and address disability and grief. Homecoming photographs capture a moment of celebration, not every difficulty that followed.",
+        "glossary": "Demobilization — the transition from military service to civilian life",
+        "imageAlt": "Homecoming for soldiers returning from the First World War"
+      },
+      "image": "images/wwi-20.webp"
+    },
+    {
+      "id": "wwi-21",
+      "time": {
+        "he": "יוני 1919",
+        "en": "June 1919"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "חוזה ורסאי",
+        "text": "חוזה ורסאי היה הסכם השלום עם גרמניה. הוא שינה גבולות, הטיל מגבלות והניח את הבסיס לדרישת פיצויים. הוא גם כלל את אמנת חבר הלאומים. החוזה עורר התנגדות בגרמניה, אך אין די בו לבדו כדי להסביר את פרוץ מלחמת העולם השנייה.",
+        "glossary": "פיצויים — תשלומים בגין נזקי המלחמה",
+        "imageAlt": "ציורו של ויליאם אורפן על חתימת החוזה באולם המראות בוורסאי"
+      },
+      "en": {
+        "title": "The Treaty of Versailles",
+        "text": "Versailles was the peace treaty with Germany. It changed borders, imposed restrictions and established the basis for reparations. It also incorporated the Covenant of the League of Nations. The treaty provoked opposition in Germany, but does not by itself explain the outbreak of the Second World War.",
+        "glossary": "Reparations — payments for wartime damage",
+        "imageAlt": "William Orpen’s painting of the signing in the Hall of Mirrors at Versailles"
+      },
+      "image": "images/wwi-21.webp"
+    },
+    {
+      "id": "wwi-22",
+      "time": {
+        "he": "1920",
+        "en": "1920"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "חבר הלאומים מתחיל לפעול",
+        "text": "חבר הלאומים הוקם כדי שמדינות יוכלו ליישב מחלוקות במשותף במקום לפנות למלחמה. האספה הראשונה התכנסה בז׳נבה ב־1920. ארצות הברית לא הצטרפה, אף שנשיאה קידם את הרעיון. הארגון היה תלוי בנכונות של חברותיו לפעול יחד.",
+        "glossary": "חבר הלאומים — ארגון בינלאומי שהוקם אחרי מלחמת העולם הראשונה",
+        "imageAlt": "האספה הראשונה של חבר הלאומים בז׳נבה"
+      },
+      "en": {
+        "title": "The League of Nations begins work",
+        "text": "The League of Nations was formed so states could settle disputes together instead of going to war. Its first Assembly met in Geneva in 1920. The United States did not join, although its president had promoted the idea. The League depended on its members’ willingness to act together.",
+        "glossary": "League of Nations — an international organization created after the First World War",
+        "imageAlt": "The first Assembly of the League of Nations in Geneva"
+      },
+      "image": "images/wwi-22.webp"
+    },
+    {
+      "id": "wwi-23",
+      "time": {
+        "he": "1920–1923",
+        "en": "1920–1923"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "המנדטים במזרח התיכון",
+        "text": "אחרי המלחמה הועברו חלק מן השטחים העות׳מאניים לשלטון בריטי או צרפתי במסגרת שיטת המנדטים. בריטניה קיבלה את המנדט על ארץ ישראל, וצרפת קיבלה את המנדט על סוריה ולבנון. מסמכי המנדט מגדירים מי קיבל סמכות ולמה התחייב, אבל אינם מוכיחים שתושבי האזור הסכימו לכך.",
+        "glossary": "כתב מנדט — מסמך המגדיר את הסמכויות והחובות של המדינה המנהלת",
+        "imageAlt": "מסמך טיוטת המנדטים על מסופוטמיה וארץ ישראל"
+      },
+      "en": {
+        "title": "Mandates in the Middle East",
+        "text": "After the war, some former Ottoman territories came under British or French administration through the mandates system. Britain received the mandate for Palestine, and France received the mandate for Syria and Lebanon. Mandate documents record who received authority and what they undertook to do; they do not establish local consent.",
+        "glossary": "Mandate instrument — a document defining the administering power’s authority and duties",
+        "imageAlt": "Draft mandates for Mesopotamia and Palestine"
+      },
+      "image": "images/wwi-23.webp"
+    },
+    {
+      "id": "wwi-24",
+      "time": {
+        "he": "1918–1923",
+        "en": "1918–1923"
+      },
+      "timeGroup": 40,
+      "he": {
+        "title": "גבולות חדשים, שאלות ישנות",
+        "text": "האימפריות שהתפרקו השאירו אחריהן מפת גבולות חדשה באירופה. פולין חזרה להיות מדינה עצמאית וצ׳כוסלובקיה נוסדה. הגבולות החדשים לא פתרו את שאלת ההגדרה העצמית: מיליוני אנשים מצאו את עצמם כמיעוטים במדינות החדשות. המפה מראה את הגבולות, אך אינה מראה בהכרח את מי שחי משני צדיהם.",
+        "glossary": "הגדרה עצמית — יכולתו של עם לקבוע את עתידו המדיני",
+        "imageAlt": "מפת אירופה ב־1923 לאחר שינויי הגבול של תקופת השלום"
+      },
+      "en": {
+        "title": "New borders, unresolved questions",
+        "text": "As empires broke apart, a new map of Europe emerged. Poland regained independence and Czechoslovakia was founded. The new borders did not settle the question of self-determination: millions found themselves minorities in the new states. Maps show boundaries, but not necessarily who lived on either side.",
+        "glossary": "Self-determination — a people’s ability to determine its political future",
+        "imageAlt": "Map of Europe in 1923 after the postwar border changes"
+      },
+      "image": "images/wwi-24.webp"
     }
   ]
 }
