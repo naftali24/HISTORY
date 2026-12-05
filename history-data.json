@@ -187,6 +187,13 @@
       "ready": true,
       "startStation": "industrial-revolution-01",
       "sections": []
+    },
+    {
+      "he": "לאומיות ואביב העמים",
+      "en": "Nationalism and the Spring of Nations",
+      "ready": true,
+      "startStation": "spring-of-nations-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -7317,6 +7324,258 @@
         "imageAlt": "Laying electrical lines in New York during the creation of the Pearl Street network"
       },
       "image": "images/industrial-revolution-12.webp"
+    },
+    {
+      "id": "spring-of-nations-01",
+      "time": {
+        "he": "1815",
+        "en": "1815 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "אירופה של שושלות, לא של מדינות לאום",
+        "text": "אחרי נפוליאון סידרו המעצמות מחדש את גבולות אירופה בקונגרס וינה. האימפריה ההבסבורגית כללה עמים ושפות רבים, ואילו דוברי גרמנית ואיטלקית חיו בכמה מדינות. הלאומיות הציעה עיקרון אחר: ציבור שרואה בעצמו עם צריך להשפיע על השלטון שלו, ולעיתים גם להקים מדינה משלו.",
+        "glossary": "מדינת לאום — מדינה שמציגה את עצמה כמסגרת הפוליטית של לאום מסוים, גם אם חיים בה לאומים נוספים.",
+        "imageAlt": "מפה המציגה את אירופה אחרי קונגרס וינה"
+      },
+      "en": {
+        "title": "A Europe of dynasties, not nation-states",
+        "text": "After Napoleon, the great powers redrew Europe’s borders at the Congress of Vienna. The Habsburg Empire contained many peoples and languages, while German and Italian speakers lived in several states. Nationalism proposed a different principle: people who see themselves as a nation should shape their government and, in some cases, have a state of their own.",
+        "glossary": "Nation-state — a state that presents itself as the political home of a particular nation, even if other groups live there.",
+        "imageAlt": "Map showing Europe after the Congress of Vienna"
+      },
+      "image": "images/spring-of-nations-01.webp"
+    },
+    {
+      "id": "spring-of-nations-02",
+      "time": {
+        "he": "ראשית המאה ה־19",
+        "en": "Early 19th century"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "איך סיפורים ושפה יוצרים תחושת שייכות?",
+        "text": "הרומנטיקה הפנתה תשומת לב לשירה, לאגדות ולמסורות מקומיות. האחים גרים פרסמו אוסף סיפורים שחלקם כבר עברו בין ארצות ושפות. כשהוצגו כסיפורי עם גרמניים, הם הפכו לחלק מתרבות משותפת לקוראים במדינות גרמניות שונות. תרבות לאומית יכולה לצמוח ממסורות ישנות וגם מבחירות חדשות.",
+        "glossary": "רומנטיקה — זרם תרבותי שהדגיש בין היתר רגש, דמיון ומסורות עממיות.",
+        "imageAlt": "עמוד מן המהדורה המוקדמת של מעשיות האחים גרים"
+      },
+      "en": {
+        "title": "How do stories and language build a sense of belonging?",
+        "text": "Romanticism turned attention to poetry, folktales and local traditions. The Brothers Grimm published a collection of tales, some of which had already traveled across borders and languages. Presented as German folktales, they became part of a shared culture for readers in several German states. National culture can draw both on inherited traditions and on new choices.",
+        "glossary": "Romanticism — a cultural movement that emphasized emotion, imagination and folk traditions.",
+        "imageAlt": "Page from an early edition of the Brothers Grimm’s tales"
+      },
+      "image": "images/spring-of-nations-02.webp"
+    },
+    {
+      "id": "spring-of-nations-03",
+      "time": {
+        "he": "1819",
+        "en": "1819 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "מטרניך מנסה לבלום את הרעיונות החדשים",
+        "text": "מטרניך, המדינאי האוסטרי הבולט אחרי קונגרס וינה, ראה בליברליזם ובלאומיות איום על סדר המלוכות. תקנות קרלסבאד הידקו את הצנזורה על העיתונות ואת הפיקוח על האוניברסיטאות במדינות גרמניות. הן הקשו על ההתארגנות, אבל לא העלימו את הדרישות לחוקה, לחופש ביטוי או לאיחוד לאומי.",
+        "glossary": "ליברליזם במאה ה־19 — זרם שביקש להגן על חירויות הפרט ולהגביל את כוח השלטון בחוק.",
+        "imageAlt": "קריקטורת ״מועדון ההוגים״, שלועגת לצנזורה בעקבות תקנות קרלסבאד"
+      },
+      "en": {
+        "title": "Metternich tries to contain new political ideas",
+        "text": "Metternich, a leading Austrian statesman after Vienna, saw liberalism and nationalism as threats to the order of monarchies. The Carlsbad Decrees tightened press censorship and supervision of universities in German states. They made organizing more difficult, but did not eliminate demands for constitutions, free expression or national unity.",
+        "glossary": "Nineteenth-century liberalism — a movement seeking to protect individual liberties and limit government power by law.",
+        "imageAlt": "The Thinkers’ Club caricature, satirizing censorship under the Carlsbad Decrees"
+      },
+      "image": "images/spring-of-nations-03.webp"
+    },
+    {
+      "id": "spring-of-nations-04",
+      "time": {
+        "he": "1821–1832",
+        "en": "1821–1832 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "יוון: ממרד למדינה עצמאית",
+        "text": "מורדים יוונים ביקשו להשתחרר מן השלטון העות׳מאני. המאבק עורר תמיכה ציבורית בחלק מאירופה, ובריטניה, צרפת ורוסיה התערבו גם מתוך אינטרסים מדיניים משלהן. ב־1830 הכירו המעצמות בעצמאות יוון, וב־1832 נקבעו הסדרי הגבול והמלוכה. ההישג היה תוצאה של מאבק מקומי ושל הכרעות בינלאומיות.",
+        "glossary": "עצמאות לאומית — קיום שלטון עצמי מדיני בלי כפיפות למדינה אחרת.",
+        "imageAlt": "תיאור מאוחר של קבלת פני הלורד ביירון במיסולונגי מאת תאודורוס וריזאקיס"
+      },
+      "en": {
+        "title": "Greece: from revolt to an independent state",
+        "text": "Greek rebels sought to break away from Ottoman rule. Their cause drew public support in parts of Europe, while Britain, France and Russia intervened for political reasons of their own as well. The powers recognized Greek independence in 1830, and arrangements for borders and the monarchy followed in 1832. Local struggle and international decisions both mattered.",
+        "glossary": "National independence — political self-government without subordination to another state.",
+        "imageAlt": "Theodoros Vryzakis’s later painting of Lord Byron’s reception in Missolonghi"
+      },
+      "image": "images/spring-of-nations-04.webp"
+    },
+    {
+      "id": "spring-of-nations-05",
+      "time": {
+        "he": "1830–1831",
+        "en": "1830–1831 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "מהפכות 1830: צרפת מחליפה מלך, בלגיה נפרדת",
+        "text": "מהפכת יולי בצרפת הפילה את שארל העשירי, אך השאירה את המדינה כמונרכיה תחת לואי־פיליפ. בבלגיה הובילה התקוממות להיפרדות מממלכת ארצות השפלה. החוקה הבלגית של 1831 הגבילה את כוח המלך, אבל זכות ההצבעה נשארה מוגבלת. שני המקרים מראים ששינוי לאומי או חוקתי אינו בהכרח דמוקרטיה מלאה.",
+        "glossary": "מונרכיה חוקתית — מלוכה שבה סמכויות המלך מוגבלות בחוקה.",
+        "imageAlt": "תיאור המהפכה הבלגית מ־1830 בציור של גוסטף ואפרס"
+      },
+      "en": {
+        "title": "The revolutions of 1830: a new French king and a separate Belgium",
+        "text": "France’s July Revolution removed Charles X but kept a monarchy under Louis-Philippe. In Belgium, an uprising led to separation from the Kingdom of the Netherlands. Belgium’s 1831 constitution limited royal power, but voting remained restricted. Both cases show that national or constitutional change does not necessarily mean full democracy.",
+        "glossary": "Constitutional monarchy — a monarchy in which a constitution limits the ruler’s powers.",
+        "imageAlt": "Gustaf Wappers’s painting of the Belgian Revolution of 1830"
+      },
+      "image": "images/spring-of-nations-05.webp"
+    },
+    {
+      "id": "spring-of-nations-06",
+      "time": {
+        "he": "1831 ואילך",
+        "en": "1831 onward"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "מציני: איטליה צריכה להתאחד, אבל באיזה משטר?",
+        "text": "ג׳וזפה מציני ייסד את ״איטליה הצעירה״ וקרא לאיחוד איטליה כרפובליקה עצמאית. הוא קשר בין הלאומיות לחובת האזרחים לפעול למען הציבור. לא כל תומכי האיחוד הסכימו איתו: אחדים העדיפו מלוכה חוקתית בהנהגת מדינה איטלקית קיימת. מטרה לאומית משותפת לא קבעה מראש את צורת השלטון.",
+        "glossary": "איחוד לאומי — צירוף שטחים או מדינות נפרדות למסגרת מדינית אחת.",
+        "imageAlt": "דיוקן ג׳וזפה מציני"
+      },
+      "en": {
+        "title": "Mazzini: Italy should unite, but under what government?",
+        "text": "Giuseppe Mazzini founded Young Italy and called for an independent, united Italian republic. He linked nationalism with a civic duty to work for the public. Not every supporter of unity agreed: some preferred a constitutional monarchy led by an existing Italian state. A common national goal did not determine the form of government.",
+        "glossary": "National unification — bringing separate territories or states into a single political framework.",
+        "imageAlt": "Portrait of Giuseppe Mazzini"
+      },
+      "image": "images/spring-of-nations-06.webp"
+    },
+    {
+      "id": "spring-of-nations-07",
+      "time": {
+        "he": "1838–1848",
+        "en": "1838–1848 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "הצ׳רטיסטים בבריטניה: מי רשאי להצביע?",
+        "text": "פעילים בריטים רבים, ובהם עובדים, דרשו להרחיב את זכות ההצבעה לכל הגברים הבוגרים ולערוך הצבעה חשאית. הפרלמנט דחה את העצומות הגדולות שלהם, ובהן זו שהוגשה ב־1848. בבריטניה לא הופלה המלוכה באותה שנה, אבל הדרישה לייצוג רחב מראה שאי־שקט פוליטי לא היה בהכרח מאבק לעצמאות לאומית.",
+        "glossary": "צ׳רטיזם — תנועת מחאה בריטית שקידמה רפורמות בבחירות ובייצוג.",
+        "imageAlt": "עצרת הצ׳רטיסטים בקנינגטון קומון בשנת 1848"
+      },
+      "en": {
+        "title": "Chartism in Britain: who gets to vote?",
+        "text": "Many British activists, including workers, demanded voting rights for all adult men and a secret ballot. Parliament rejected their major petitions, including the one presented in 1848. Britain did not overthrow its monarchy that year, but the demand for broader representation shows that political unrest was not always a struggle for national independence.",
+        "glossary": "Chartism — a British movement calling for electoral and parliamentary reform.",
+        "imageAlt": "Chartist gathering at Kennington Common in 1848"
+      },
+      "image": "images/spring-of-nations-07.webp"
+    },
+    {
+      "id": "spring-of-nations-08",
+      "time": {
+        "he": "1845–1847",
+        "en": "1845–1847 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "כשמזון מתייקר ועבודה נעלמת",
+        "text": "יבולים גרועים ועליית מחירי המזון, לצד האטה במסחר ובתעשייה, החריפו את המצוקה בחלקים של אירופה לפני 1848. אירלנד סבלה מרעב חמור בעקבות מחלת תפוחי האדמה, תלות בגידול ומענה שלטוני שלא הספיק; זה היה משבר בעל נסיבות משלו. מחסור אינו מסביר לבדו את המהפכות, אבל הוא סייע להוציא אנשים למחאה.",
+        "glossary": "משבר קיום — מצב שבו משפחות מתקשות להשיג מזון או הכנסה בסיסית.",
+        "imageAlt": "איור עיתונאי מתקופת הרעב הגדול באירלנד"
+      },
+      "en": {
+        "title": "When food prices rise and jobs disappear",
+        "text": "Poor harvests and rising food prices, combined with a downturn in trade and industry, deepened distress in parts of Europe before 1848. Ireland suffered a severe famine shaped by potato blight, dependence on the crop, and inadequate relief, a crisis with its own circumstances. Scarcity alone does not explain the revolutions, but it helped bring people out in protest.",
+        "glossary": "Subsistence crisis — a period when households struggle to obtain food or basic income.",
+        "imageAlt": "A contemporary press illustration of the Great Irish Famine"
+      },
+      "image": "images/spring-of-nations-08.webp"
+    },
+    {
+      "id": "spring-of-nations-09",
+      "time": {
+        "he": "1848",
+        "en": "1848 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "פריז: רפובליקה, הצבעה והזכות לעבוד",
+        "text": "המחאה הפילה את לואי־פיליפ ובצרפת הוקמה רפובליקה שנייה. הממשלה הזמנית הרחיבה את זכות ההצבעה לגברים והקימה סדנאות לאומיות לסיוע למובטלים. כשהסדנאות נסגרו, מחאת עובדים דוכאה. בתוך אותה רפובליקה התברר שהרחבת ההצבעה והתחייבות לפרנסה הן שתי שאלות שונות.",
+        "glossary": "הסדנאות הלאומיות — תוכנית עבודה ציבורית שהקימה הרפובליקה השנייה בצרפת.",
+        "imageAlt": "תיאור מאוחר של למרטין מול בית העירייה בפריז ב־1848"
+      },
+      "en": {
+        "title": "Paris: a republic, voting rights and the right to work",
+        "text": "Protest brought down Louis-Philippe and France established a Second Republic. The provisional government extended voting rights to men and created National Workshops to provide work for the unemployed. When the workshops were shut down, workers’ protests were suppressed. The republic faced two distinct questions: broadening the vote and guaranteeing a livelihood.",
+        "glossary": "National Workshops — a public employment program created by France’s Second Republic.",
+        "imageAlt": "Later depiction of Lamartine outside Paris City Hall in 1848"
+      },
+      "image": "images/spring-of-nations-09.webp"
+    },
+    {
+      "id": "spring-of-nations-10",
+      "time": {
+        "he": "1848–1849",
+        "en": "1848–1849 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "פרנקפורט: חוקה ואיחוד בלי כוח לאכוף אותם",
+        "text": "נציגים שנבחרו מן המדינות הגרמניות התכנסו בכנסיית פאול הקדוש בפרנקפורט. הם ניסחו חוקה וזכויות יסוד, והתווכחו אם אוסטריה תיכלל בגרמניה המאוחדת. מלך פרוסיה דחה את הכתר שהציעה לו האספה. היא הצליחה לנסח חלופה פוליטית, אבל לא היה בידיה הכוח לחייב את השליטים לקבל אותה.",
+        "glossary": "אספה מכוננת — גוף שתפקידו לנסח חוקה או להקים סדר שלטון חדש.",
+        "imageAlt": "ישיבת האספה הלאומית בפרנקפורט ב־1848"
+      },
+      "en": {
+        "title": "Frankfurt: a constitution and unity without power to enforce them",
+        "text": "Delegates elected from the German states met in Frankfurt’s St. Paul’s Church. They drafted a constitution and basic rights, and debated whether Austria should be included in a united Germany. The Prussian king refused the crown the Assembly offered him. It produced a political alternative but lacked the power to compel rulers to accept it.",
+        "glossary": "Constituent assembly — a body tasked with drafting a constitution or founding a new political order.",
+        "imageAlt": "A session of the Frankfurt National Assembly in 1848"
+      },
+      "image": "images/spring-of-nations-10.webp"
+    },
+    {
+      "id": "spring-of-nations-11",
+      "time": {
+        "he": "1848–1849",
+        "en": "1848–1849 CE"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "באימפריה ההבסבורגית: למי שייכת המדינה?",
+        "text": "בווינה דרשו חוקה ושינוי שלטוני. בפראג התכנסו נציגים סלאבים לדון במעמדם באימפריה, ובהונגריה נע המאבק מאוטונומיה רחבה לדרישת עצמאות. קבוצות אחרות בממלכת הונגריה דרשו גם הן הכרה וזכויות. הקיסרות, בסיוע רוסיה, הביסה את המהפכה בהונגריה ב־1849; חלק מן הרפורמות, ובהן ביטול חובות איכרים באזורים רבים, נותרו.",
+        "glossary": "אוטונומיה — זכות לנהל עניינים פנימיים בתוך מסגרת מדינית רחבה יותר.",
+        "imageAlt": "דיוקן לאיוש קושוט, ממנהיגי המהפכה בהונגריה"
+      },
+      "en": {
+        "title": "In the Habsburg Empire: whose state is it?",
+        "text": "Vienna saw demands for constitutional government. Slavic delegates met in Prague to discuss their place in the empire, while in Hungary the struggle moved from broad autonomy to a claim to independence. Other groups in the Hungarian kingdom also demanded recognition and rights. With Russian aid the empire defeated the Hungarian revolution in 1849; some reforms, including the abolition of peasant obligations in many areas, endured.",
+        "glossary": "Autonomy — the right to manage internal affairs within a larger political entity.",
+        "imageAlt": "Portrait of Lajos Kossuth, a leader of the Hungarian Revolution"
+      },
+      "image": "images/spring-of-nations-11.webp"
+    },
+    {
+      "id": "spring-of-nations-12",
+      "time": {
+        "he": "1849 ואילך",
+        "en": "1849 onward"
+      },
+      "timeGroup": 36,
+      "he": {
+        "title": "מה נשאר מאביב העמים?",
+        "text": "רוב המהפכות לא השיגו באותו זמן את מטרותיהן, משום שהשליטים התאוששו וגם מפני שהמהפכנים נחלקו בשאלות של מעמד, גבולות וזכויות. אבל דרישות לחוקה, לייצוג ולאיחוד לאומי לא נעלמו. בהמשך איטליה וגרמניה התאחדו בדרכים אחרות, שכבר לא נשלטו בידי האספות והפעילים של 1848.",
+        "glossary": "אביב העמים — שם לגל המהפכות והתנועות הפוליטיות באירופה ב־1848–1849.",
+        "imageAlt": "חזון הרפובליקות הדמוקרטיות של פרדריק סורייה, 1848"
+      },
+      "en": {
+        "title": "What survived the Spring of Nations?",
+        "text": "Most revolutions did not achieve their goals at the time: rulers recovered and revolutionaries were divided over class, borders and rights. But demands for constitutions, representation and national unity did not disappear. Italy and Germany later unified by different routes, no longer directed by the assemblies and activists of 1848.",
+        "glossary": "Spring of Nations — a name for the wave of revolutions and political movements across Europe in 1848–1849.",
+        "imageAlt": "Frédéric Sorrieu’s vision of democratic republics, 1848"
+      },
+      "image": "images/spring-of-nations-12.webp"
     }
   ]
 }
