@@ -117,6 +117,13 @@
       "ready": true,
       "startStation": "medieval-01",
       "sections": []
+    },
+    {
+      "he": "הרנסנס",
+      "en": "The Renaissance",
+      "ready": true,
+      "startStation": "renaissance-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -4736,6 +4743,291 @@
         "glossary": "Movable type — reusable individual characters arranged to print text."
       },
       "image": "images/medieval-15.webp"
+    },
+    {
+      "id": "renaissance-01",
+      "time": {
+        "he": "כ־1300–1600",
+        "en": "c. 1300–1600"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "מה היה הרנסנס?",
+        "text": "הרנסנס, שפירושו ״לידה מחדש״, התחיל בערים באיטליה והתפשט לחלקים אחרים באירופה. מלומדים ואמנים חזרו לכתבים ולאמנות של יוון ורומא. הם לא רק חיקו את העבר: הם פיתחו דרכים חדשות לצייר, לבנות ולחקור. אין שנה אחת שבה ימי הביניים הסתיימו והרנסנס התחיל.",
+        "glossary": "רנסנס — שם לתקופת התחדשות בתרבות אירופה."
+      },
+      "en": {
+        "title": "What was the Renaissance?",
+        "text": "Renaissance means “rebirth.” It began in Italian cities and spread to other parts of Europe. Scholars and artists revisited Greek and Roman texts and art. They did more than imitate the past: they developed new ways to paint, build and investigate. There was no single year when the Middle Ages ended and the Renaissance began.",
+        "glossary": "Renaissance — a period of cultural renewal in Europe."
+      },
+      "image": "images/renaissance-01.webp"
+    },
+    {
+      "id": "renaissance-02",
+      "time": {
+        "he": "המאה ה־14",
+        "en": "14th century"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "פטררקה וההומניזם",
+        "text": "פטררקה חיפש כתבי יד עתיקים וקרא בהם כדי להבין איך בני אדם חושבים ופועלים. ההומניסטים טיפחו לימודי לשון, ספרות, היסטוריה ומוסר. רבים מהם היו נוצרים מאמינים: ההתעניינות באדם לא חייבה ויתור על הדת.",
+        "glossary": "הומניזם — לימוד האדם ותרבותו דרך שפות, ספרות והיסטוריה."
+      },
+      "en": {
+        "title": "Petrarch and humanism",
+        "text": "Petrarch searched for ancient manuscripts and read them to understand how people think and act. Humanists cultivated the study of language, literature, history and ethics. Many were Christians: a new interest in human affairs did not require abandoning religion.",
+        "glossary": "Humanism — the study of human life and culture through languages, literature and history."
+      },
+      "image": "images/renaissance-02.webp"
+    },
+    {
+      "id": "renaissance-03",
+      "time": {
+        "he": "המאות ה־14–15",
+        "en": "14th–15th centuries"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "למה דווקא פירנצה?",
+        "text": "מסחר בבדים ובנקאות העשירו משפחות בעיר. משפחת מדיצ׳י ופטרונים אחרים מימנו אמנים ומלומדים. גם גילדות, רשויות עירוניות ומוסדות דת הזמינו יצירות. כך קיבלו אמנים עבודה, והמזמינים זכו ביוקרה או ביטאו את אמונתם.",
+        "glossary": "פטרון — גורם שמממן אמן או מזמין ממנו יצירה."
+      },
+      "en": {
+        "title": "Why Florence?",
+        "text": "Textile trade and banking enriched families in Florence. The Medici and other patrons sponsored artists and scholars. Guilds, city authorities and religious institutions also commissioned works. Artists gained employment, and patrons could display prestige or express religious devotion.",
+        "glossary": "Patron — someone who supports an artist or commissions a work."
+      },
+      "image": "images/renaissance-03.webp"
+    },
+    {
+      "id": "renaissance-04",
+      "time": {
+        "he": "1420–1436",
+        "en": "1420–1436 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "הכיפה של ברונלסקי",
+        "text": "הקתדרלה של פירנצה נזקקה לכיפה מעל פתח רחב מאוד. פיליפו ברונלסקי בנה אותה בשתי מעטפות ותכנן אמצעים מיוחדים להרמת חומרי הבנייה. הכיפה הושלמה ב־1436 ונשארה סימן ההיכר של העיר.",
+        "glossary": "מעטפת כפולה — כיפה פנימית וכיפה חיצונית המחוברות זו לזו."
+      },
+      "en": {
+        "title": "Brunelleschi’s dome",
+        "text": "Florence Cathedral needed a dome over a very wide opening. Filippo Brunelleschi built it with two shells and designed equipment to lift building materials. Completed in 1436, the dome remains a landmark of Florence.",
+        "glossary": "Double shell — two connected layers forming a dome."
+      },
+      "image": "images/renaissance-04.webp"
+    },
+    {
+      "id": "renaissance-05",
+      "time": {
+        "he": "שנות ה־1420–1430",
+        "en": "1420s–1430s"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "איך ציירו עומק על משטח שטוח?",
+        "text": "בפרספקטיבה קווית, קווים מקבילים שמתרחקים מאיתנו נראים כאילו הם מתכנסים. נסו לדמיין מסילת רכבת הנעלמת באופק. מסאצ׳ו השתמש בעיקרון כדי ליצור בפרסקו ״השילוש הקדוש״ תחושה של חלל אמיתי בתוך הקיר.",
+        "glossary": "נקודת מגוז — המקום שבו קווים מתרחקים נראים כנפגשים."
+      },
+      "en": {
+        "title": "How did painters show depth?",
+        "text": "In linear perspective, parallel lines receding from the viewer appear to converge. Imagine railway tracks vanishing into the distance. Masaccio used the principle in his fresco The Holy Trinity to create the illusion of a real space beyond a flat wall.",
+        "glossary": "Vanishing point — where receding lines appear to meet."
+      },
+      "image": "images/renaissance-05.webp"
+    },
+    {
+      "id": "renaissance-06",
+      "time": {
+        "he": "1434",
+        "en": "1434 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "ואן אייק והרנסנס בצפון",
+        "text": "בארצות השפלה פיתחו ציירים דרך משלהם ליצור תמונה משכנעת. יאן ואן אייק לא המציא את צבעי השמן, אך השתמש בהם כדי לצייר השתקפויות, בדים ופרטים זעירים. ״דיוקן ארנולפיני״ מדגים זאת, במיוחד במראה הקטנה שבמרכז.",
+        "glossary": "צבעי שמן — צבעים שבהם הפיגמנט מעורבב בשמן."
+      },
+      "en": {
+        "title": "Van Eyck and the Northern Renaissance",
+        "text": "Painters in the Low Countries developed their own ways of creating convincing images. Jan van Eyck did not invent oil paint, but he used it to render reflections, fabrics and tiny details. The Arnolfini Portrait illustrates this, especially in the small mirror at its center.",
+        "glossary": "Oil paint — pigment mixed with a drying oil."
+      },
+      "image": "images/renaissance-06.webp"
+    },
+    {
+      "id": "renaissance-07",
+      "time": {
+        "he": "סביב 1485",
+        "en": "c. 1485"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "בוטיצ׳לי והולדת ונוס",
+        "text": "בוטיצ׳לי הציג דמות מן המיתולוגיה הקלאסית כגיבורת ציור גדול. תנוחת ונוס מזכירה פסלים עתיקים. לצידה המשיכו אמני הרנסנס לצייר נושאים נוצריים: המיתולוגיה נעשתה אפשרות נוספת, ולא תחליף לדת.",
+        "glossary": "מיתולוגיה — סיפורים מסורתיים על אלים, גיבורים והעולם."
+      },
+      "en": {
+        "title": "Botticelli and The Birth of Venus",
+        "text": "Botticelli made a figure from classical mythology the subject of a large painting. Venus’s pose echoes ancient statues. Renaissance artists continued to paint Christian subjects: classical mythology was an additional option, not a replacement for religion.",
+        "glossary": "Mythology — traditional stories about gods, heroes and the world."
+      },
+      "image": "images/renaissance-07.webp"
+    },
+    {
+      "id": "renaissance-08",
+      "time": {
+        "he": "1495–1498 בקירוב",
+        "en": "c. 1495–1498"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "לאונרדו והסעודה האחרונה",
+        "text": "בסעודה האחרונה, לאונרדו דה וינצ׳י צייר את תגובות התלמידים להודעה שאחד מהם יבגוד בישו. קווי החדר מובילים את העין אל מרכז הציור. במחברות שלו חקר לאונרדו גם אנטומיה ומכונות, והשתמש ברישום כדי לחשוב ולבדוק רעיונות.",
+        "glossary": "אנטומיה — חקר מבנה הגוף."
+      },
+      "en": {
+        "title": "Leonardo and The Last Supper",
+        "text": "In The Last Supper, Leonardo da Vinci depicted the disciples reacting to the announcement that one of them would betray Jesus. The room’s lines lead the eye toward the center. In his notebooks Leonardo also investigated anatomy and machines, using drawings to think and test ideas.",
+        "glossary": "Anatomy — the study of bodily structure."
+      },
+      "image": "images/renaissance-08.webp"
+    },
+    {
+      "id": "renaissance-09",
+      "time": {
+        "he": "1501–1512",
+        "en": "1501–1512 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "מיכלאנג׳לו: מדוד לקפלה הסיסטינית",
+        "text": "מיכלאנג׳לו פיסל את דוד בגוש שיש והעניק לו תנוחה שמזכירה פסלים עתיקים. שנים אחדות אחר כך צייר את תקרת הקפלה הסיסטינית ברומא, ובה סצנות מספר בראשית. שני המפעלים מדגימים כיצד שילב בין מסורת מקראית להתבוננות בגוף האדם.",
+        "glossary": "פרסקו — ציור הנעשה על שכבת טיח לחה."
+      },
+      "en": {
+        "title": "Michelangelo: from David to the Sistine Chapel",
+        "text": "Michelangelo carved David from marble, giving him a pose that recalls ancient statues. A few years later he painted the Sistine Chapel ceiling in Rome, including scenes from Genesis. Both projects show how he combined biblical traditions with careful study of the human body.",
+        "glossary": "Fresco — painting on a layer of wet plaster."
+      },
+      "image": "images/renaissance-09.webp"
+    },
+    {
+      "id": "renaissance-10",
+      "time": {
+        "he": "1509–1511 בקירוב",
+        "en": "c. 1509–1511"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "רפאל ואסכולת אתונה",
+        "text": "רפאל הציב את אפלטון ואריסטו במרכז ציור קיר בארמון האפיפיור. סביבם נראים הוגים נוספים מן העולם העתיק, בתוך מבנה דמיוני. עצם הבחירה בפילוסופיה יוונית לקישוט חדר אפיפיורי מראה כיצד התקיימו יחד למדנות קלאסית ותרבות נוצרית.",
+        "glossary": "פילוסופיה — עיון בשאלות יסוד על ידע, מציאות והתנהגות."
+      },
+      "en": {
+        "title": "Raphael and The School of Athens",
+        "text": "Raphael placed Plato and Aristotle at the center of a fresco in the papal palace. Other ancient thinkers gather around them in an imagined building. A scene of Greek philosophy in a papal room shows how classical learning and Christian culture could coexist.",
+        "glossary": "Philosophy — inquiry into basic questions about knowledge, reality and conduct."
+      },
+      "image": "images/renaissance-10.webp"
+    },
+    {
+      "id": "renaissance-11",
+      "time": {
+        "he": "1511",
+        "en": "1511 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "ארסמוס והכוח של ביקורת",
+        "text": "ארסמוס מרוטרדם היה הומניסט נוצרי שקרא טקסטים עתיקים וביקר מנהגים בני זמנו. ב״שבחי הסכלות״ בחר בדמות דמיונית, הסכלות עצמה, כדי ללעוג ליהירות ולצביעות. הדפוס עזר לחיבור להגיע לקוראים במקומות שונים באירופה.",
+        "glossary": "סאטירה — ביקורת באמצעות לעג או הומור."
+      },
+      "en": {
+        "title": "Erasmus and the power of criticism",
+        "text": "Erasmus of Rotterdam was a Christian humanist who studied classical texts and criticized the customs of his own age. In The Praise of Folly an imaginary speaker, Folly herself, mocks pride and hypocrisy. Printing helped the work reach readers across Europe.",
+        "glossary": "Satire — criticism through ridicule or humor."
+      },
+      "image": "images/renaissance-11.webp"
+    },
+    {
+      "id": "renaissance-12",
+      "time": {
+        "he": "1513",
+        "en": "1513 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "מקיאוולי: איך שליטים שומרים על כוחם?",
+        "text": "לאחר שאיבד את תפקידו בפירנצה, ניקולו מקיאוולי חיבר את ״הנסיך״. הוא בחן כיצד שליטים משיגים כוח ושומרים עליו בפועל, גם כשהמעשים שלהם אינם תואמים את מה שנחשב מוסרי. הספר פורסם ב־1532, לאחר מותו.",
+        "glossary": "הגות מדינית — מחשבה על שלטון, כוח וחוקים."
+      },
+      "en": {
+        "title": "Machiavelli: how do rulers retain power?",
+        "text": "After losing his office in Florence, Niccolò Machiavelli wrote The Prince. He examined how rulers actually gain and retain power, even when their actions conflict with conventional morality. The book was published in 1532, after his death.",
+        "glossary": "Political thought — reflection on government, power and laws."
+      },
+      "image": "images/renaissance-12.webp"
+    },
+    {
+      "id": "renaissance-13",
+      "time": {
+        "he": "1543",
+        "en": "1543 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "קופרניקוס ווסאליוס: שני ספרים ששינו שאלות",
+        "text": "קופרניקוס פרסם דגם שלפיו כדור הארץ מסתובב על צירו ומקיף את השמש. באותה שנה פרסם אנדראס וסאליוס ספר אנטומיה שהתבסס על נתיחת גופות וכלל איורים מפורטים. הספרים לא הביאו להסכמה מיידית, אבל פתחו דרכים חדשות לבדוק רעיונות מקובלים.",
+        "glossary": "הליוצנטרי — דגם שבו כדור הארץ וכוכבי הלכת מקיפים את השמש."
+      },
+      "en": {
+        "title": "Copernicus and Vesalius: two books that changed the questions",
+        "text": "Copernicus published a model in which Earth rotates on its axis and orbits the Sun. In the same year, Andreas Vesalius published an anatomy book based on dissection and illustrated in detail. Neither book won immediate agreement, but both opened new ways to test established ideas.",
+        "glossary": "Heliocentric — a model in which Earth and the other planets orbit the Sun."
+      },
+      "image": "images/renaissance-13.webp"
+    },
+    {
+      "id": "renaissance-14",
+      "time": {
+        "he": "1555",
+        "en": "1555 CE"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "סופוניסבה אנגוויסולה: נשים ואמנות",
+        "text": "ב״משחק השחמט״ ציירה סופוניסבה אנגוויסולה את אחיותיה ברגע משפחתי. בהמשך עבדה בחצרו של פיליפה השני בספרד. הקריירה שלה מדגימה שגם לנשים היה תפקיד ברנסנס, אף שלא עמדו לרשותן אותן אפשרויות הכשרה ועבודה כמו לגברים.",
+        "glossary": "דיוקן קבוצתי — ציור המתאר כמה אנשים מזוהים יחד."
+      },
+      "en": {
+        "title": "Sofonisba Anguissola: women and art",
+        "text": "In The Chess Game, Sofonisba Anguissola painted her sisters in a family setting. She later worked at the court of Philip II of Spain. Her career shows that women contributed to the Renaissance even though they did not have the same training and employment opportunities as men.",
+        "glossary": "Group portrait — an image depicting several identifiable people together."
+      },
+      "image": "images/renaissance-14.webp"
+    },
+    {
+      "id": "renaissance-15",
+      "time": {
+        "he": "המאה ה־16",
+        "en": "16th century"
+      },
+      "timeGroup": 26,
+      "he": {
+        "title": "מה השתנה, ומה לא?",
+        "text": "יצירות וספרים עברו בין ערים ומדינות, אבל הרנסנס קיבל צורה שונה בכל מקום. עבור איכרים רבים, השגרה המשיכה להיות תלויה בעונות ובעבודת האדמה. הרנסנס הוא שם לשינוי בתרבות אירופה, לא תאריך שבו כל העולם עבר לעידן חדש.",
+        "glossary": "חלוקה לתקופות — דרך לארגן את העבר; הגבולות אינם מדויקים."
+      },
+      "en": {
+        "title": "What changed, and what did not?",
+        "text": "Works of art and books traveled between cities and countries, but the Renaissance took different forms in different places. For many peasants, daily life still depended on the seasons and working the land. The Renaissance names a change in European culture, not a date on which the whole world entered a new age.",
+        "glossary": "Periodization — a way of organizing the past whose boundaries are approximate."
+      },
+      "image": "images/renaissance-15.webp"
     }
   ]
 }
