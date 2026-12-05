@@ -229,6 +229,20 @@
       "ready": true,
       "startStation": "interwar-01",
       "sections": []
+    },
+    {
+      "he": "מלחמת העולם השנייה א׳: פרוץ המלחמה והתפשטותה",
+      "en": "The Second World War, Part 1: Outbreak and expansion",
+      "ready": true,
+      "startStation": "wwii-01",
+      "sections": []
+    },
+    {
+      "he": "מלחמת העולם השנייה ב׳: המפנה והיום שאחרי",
+      "en": "The Second World War, Part 2: Turning point and aftermath",
+      "ready": true,
+      "startStation": "wwii-13",
+      "sections": []
     }
   ],
   "stations": [
@@ -8871,6 +8885,510 @@
         "imageAlt": "Neville Chamberlain holding a separate Anglo-German declaration on returning from Munich"
       },
       "image": "images/interwar-12.webp"
+    },
+    {
+      "id": "wwii-01",
+      "time": {
+        "he": "1939",
+        "en": "1939"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "המלחמה מתרחבת באירופה",
+        "text": "גרמניה הנאצית פלשה לפולין, ובריטניה וצרפת הכריזו מלחמה על גרמניה. כך החל שלב חדש של מלחמה באירופה. במזרח אסיה כבר התנהלה מלחמה בין יפן לסין, ולכן נקודת ההתחלה המקובלת באירופה אינה מתארת את ראשית הלחימה בכל העולם.",
+        "glossary": "הכרזת מלחמה — הודעה רשמית שמדינה נכנסת למצב מלחמה",
+        "imageAlt": "עיתון בריטי על ההכרזה שמדינתו במלחמה עם גרמניה"
+      },
+      "en": {
+        "title": "War spreads in Europe",
+        "text": "Nazi Germany invaded Poland, and Britain and France declared war on Germany. A new phase of war in Europe began. Japan and China were already at war in East Asia, so the usual European starting point does not mark the beginning of fighting everywhere.",
+        "glossary": "Declaration of war — a formal statement that a country is entering a state of war",
+        "imageAlt": "A British newspaper reporting that the country was at war with Germany"
+      },
+      "image": "images/wwii-01.webp"
+    },
+    {
+      "id": "wwii-02",
+      "time": {
+        "he": "ראשית המלחמה",
+        "en": "Early wartime"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "כשילדים נשלחו הרחק מהבית",
+        "text": "בבריטניה פינו ילדים מערים לאזורים שנחשבו בטוחים יותר. לעיתים יצאו כיתות שלמות לדרך, והילדים התארחו אצל משפחות שלא הכירו. מכתבים וזיכרונות מספרים על חוויות שונות: היו מי שמצאו בית חם, ואחרים חוו געגועים ויחס קשה.",
+        "glossary": "פינוי אזרחים — העברה של אנשים מאזור סכנה למקום בטוח יותר",
+        "imageAlt": "ילדים במסגרת תוכנית הפינוי האזרחית בבריטניה"
+      },
+      "en": {
+        "title": "When children were sent away from home",
+        "text": "Britain evacuated children from cities to areas considered safer. Entire school groups sometimes traveled together, and children stayed with families they did not know. Letters and memoirs record different experiences: some found a welcoming home, while others felt homesick or were treated poorly.",
+        "glossary": "Civilian evacuation — moving people away from danger to a safer place",
+        "imageAlt": "Children in Britain’s wartime civilian evacuation program"
+      },
+      "image": "images/wwii-02.webp"
+    },
+    {
+      "id": "wwii-03",
+      "time": {
+        "he": "שנות הכיבוש",
+        "en": "The occupation years"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "חיי היום־יום בפולין הכבושה",
+        "text": "הכיבוש הנאצי שיבש את המסחר, את מערכת החינוך ואת חיי המשפחות בפולין. ההקצבות והזכויות לא היו שוות: יהודים סבלו מרדיפה ומבידוד שנכפו עליהם. כרטיסי מזון הם מסמך שימושי, אבל הם אינם מספרים כמה מזון הגיע בפועל לכל משפחה.",
+        "glossary": "הקצבה — הכמות הרשמית שמותר לקבל או לקנות",
+        "imageAlt": "כרטיס מזון מתקופת הכיבוש בפולין"
+      },
+      "en": {
+        "title": "Everyday life in occupied Poland",
+        "text": "Nazi occupation disrupted commerce, education and family life in Poland. Rations and rights were not equal: Jews faced persecution and enforced isolation. Ration cards are useful records, but they cannot show how much food every family actually obtained.",
+        "glossary": "Ration — the official amount a person may receive or purchase",
+        "imageAlt": "A ration card from occupied Poland"
+      },
+      "image": "images/wwii-03.webp"
+    },
+    {
+      "id": "wwii-04",
+      "time": {
+        "he": "1940",
+        "en": "1940"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "צרפת של וישי וצרפת החופשית",
+        "text": "לאחר שביתת הנשק עם גרמניה, חלק מצרפת היה תחת כיבוש ישיר ובווישי פעל משטר ששיתף פעולה עם גרמניה. שארל דה גול קרא מלונדון להמשיך במאבק והיה לדמות המרכזית של צרפת החופשית. לצרפתים לא הייתה תגובה אחת: היו מי ששיתפו פעולה, מי שהתנגדו, ורבים שניסו לשרוד תחת אילוצים.",
+        "glossary": "וישי — העיר שממנה פעלה הממשלה הצרפתית ששיתפה פעולה עם גרמניה",
+        "imageAlt": "כרזה של דה גול הפונה לצרפתים ומזוהה עם צרפת החופשית"
+      },
+      "en": {
+        "title": "Vichy France and Free France",
+        "text": "After the armistice with Germany, part of France was under direct occupation and the Vichy regime collaborated with Germany. From London, Charles de Gaulle called for resistance to continue and became the central figure of Free France. French responses varied: some collaborated, some resisted, and many tried to survive under severe constraints.",
+        "glossary": "Vichy — the city from which France’s collaborationist government operated",
+        "imageAlt": "A poster in which de Gaulle addressed the French public, associated with Free France"
+      },
+      "image": "images/wwii-04.webp"
+    },
+    {
+      "id": "wwii-05",
+      "time": {
+        "he": "מ־1940",
+        "en": "From 1940"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "קיצוב בבריטניה: לא די בכסף",
+        "text": "בריטניה המשיכה להילחם לאחר נפילת צרפת. המלחמה הקשתה עליה לייבא, ולכן הנהיגה הממשלה קיצוב. למוצרים מסוימים נדרשו תלושים נוסף על התשלום, והכללים השתנו לפי המוצר ועם הזמן. פנקסי התלושים מראים איך החלטה ממשלתית הגיעה עד לקניות במכולת.",
+        "glossary": "תלוש — אישור לקנות כמות מסוימת של מוצר בקיצוב",
+        "imageAlt": "פנקסי קיצוב למזון ולביגוד בבריטניה"
+      },
+      "en": {
+        "title": "Rationing in Britain: money was not enough",
+        "text": "Britain remained in the war after France fell. The war disrupted imports, so the government introduced rationing. Some purchases required coupons as well as payment, and the rules changed by product and over time. Coupon books show how public policy reached the local shop.",
+        "glossary": "Coupon — authorization to buy a set amount of a rationed product",
+        "imageAlt": "British food ration and clothing coupon books"
+      },
+      "image": "images/wwii-05.webp"
+    },
+    {
+      "id": "wwii-06",
+      "time": {
+        "he": "מ־1940",
+        "en": "From 1940"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "ממשלות שפעלו מחוץ לארצן",
+        "text": "לונדון שימשה בסיס לממשלות גולות, ובהן ממשלת פולין. הן קיימו קשרים עם בעלות הברית והמשיכו לטעון שהן מייצגות את מדינותיהן גם ללא שליטה בשטחן. הדבר מלמד שהשליטה בשטח וההכרה בממשלה הן שאלות שונות.",
+        "glossary": "ממשלה גולה — ממשלה שממשיכה לפעול מחוץ למדינתה",
+        "imageAlt": "תצלום מתקופת ממשלת פולין הגולה בלונדון"
+      },
+      "en": {
+        "title": "Governments that operated from exile",
+        "text": "London became a base for governments in exile, including Poland’s. They maintained relations with the Allies and continued to claim to represent their countries even without controlling their territory. The arrangement shows why control of a territory and recognition of a government are separate questions.",
+        "glossary": "Government in exile — a government that continues to operate outside its own country",
+        "imageAlt": "Wartime photograph connected with the Polish government in exile in London"
+      },
+      "image": "images/wwii-06.webp"
+    },
+    {
+      "id": "wwii-07",
+      "time": {
+        "he": "1941",
+        "en": "1941"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "ארצות הברית מתחילה לספק סיוע רחב",
+        "text": "לפני שהצטרפה רשמית למלחמה חוקקה ארצות הברית את חוק ההשאל־החכר. הוא אפשר לממשל לספק ציוד, מזון וחומרי גלם למדינות שהגנתן נחשבה חשובה לארצות הברית. בריטניה הייתה בין המקבלות הראשונות, ובהמשך קיבלה סיוע גם ברית המועצות.",
+        "glossary": "השאל־החכר — המסגרת החוקית להעברת אספקה אמריקאית לבעלות ברית",
+        "imageAlt": "רוזוולט חותם על חוק ההשאל־החכר"
+      },
+      "en": {
+        "title": "The United States begins supplying large-scale aid",
+        "text": "Before formally entering the war, the United States passed the Lend-Lease Act. It allowed the government to supply equipment, food and raw materials to countries whose defense it considered important to the United States. Britain was among the first recipients, and the Soviet Union later received aid as well.",
+        "glossary": "Lend-Lease — the legal framework for supplying American aid to allies",
+        "imageAlt": "Roosevelt signing the Lend-Lease Act"
+      },
+      "image": "images/wwii-07.webp"
+    },
+    {
+      "id": "wwii-08",
+      "time": {
+        "he": "שנות המלחמה",
+        "en": "The war years"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "ברית המועצות: תעשייה ואוכלוסייה בתנועה",
+        "text": "המלחמה עם גרמניה שינתה את חיי היום־יום בברית המועצות. מפעלים, עובדים ובני משפחות הועברו מזרחה, והייצור התחדש במקומות מרוחקים, ובהם אזור הרי אורל. מדובר גם בסיפור אזרחי של מגורים צפופים, מחסור ועבודה ממושכת. בחזית המזרחית, קרב סטלינגרד היה נקודת מפנה במלחמה נגד גרמניה.",
+        "glossary": "פינוי תעשייתי — העברת מפעלים ועובדים ממקום מסוכן למקום אחר",
+        "imageAlt": "עובדות במפעל סובייטי בתקופת המלחמה"
+      },
+      "en": {
+        "title": "The Soviet Union: industry and people on the move",
+        "text": "War with Germany transformed daily life in the Soviet Union. Factories, workers and families were moved east, and production resumed far from their old homes, including in the Urals. This was also a civilian story of crowded housing, shortages and long working hours. On the Eastern Front, the Battle of Stalingrad was a turning point in the war against Germany.",
+        "glossary": "Industrial evacuation — moving factories and workers away from danger",
+        "imageAlt": "Workers in a Soviet factory during the wartime period"
+      },
+      "image": "images/wwii-08.webp"
+    },
+    {
+      "id": "wwii-09",
+      "time": {
+        "he": "1941",
+        "en": "1941"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "ארצות הברית נכנסת למלחמה",
+        "text": "ארצות הברית הכריזה מלחמה על יפן. גרמניה ואיטליה הכריזו מלחמה על ארצות הברית, והיא נכנסה למלחמה גם מולן. החיבור בין המלחמות באירופה ובאסיה נעשה הדוק יותר. בסין המלחמה נגד יפן כבר התנהלה שנים, והצטרפות ארצות הברית לא הייתה תחילתה.",
+        "glossary": "מעצמות הציר — שם מקובל לברית שכללה את גרמניה, איטליה ויפן",
+        "imageAlt": "רוזוולט חותם על הכרזת המלחמה נגד יפן"
+      },
+      "en": {
+        "title": "The United States enters the war",
+        "text": "The United States declared war on Japan. Germany and Italy declared war on the United States, bringing it into war with them as well. The wars in Europe and Asia grew more closely connected. In China, the war against Japan had already been under way for years; American entry did not begin it.",
+        "glossary": "Axis powers — the customary name for the alliance that included Germany, Italy and Japan",
+        "imageAlt": "Roosevelt signing the declaration of war against Japan"
+      },
+      "image": "images/wwii-09.webp"
+    },
+    {
+      "id": "wwii-10",
+      "time": {
+        "he": "מ־1942",
+        "en": "From 1942"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "יפנים־אמריקאים: זכויות במבחן",
+        "text": "צו נשיאותי אמריקאי אפשר להרחיק אנשים מאזורים שהוגדרו צבאיים. רבים ממוצא יפני, רובם אזרחי ארצות הברית, נאלצו לעזוב את בתיהם ונכלאו במחנות. במנזנר תועדו גם חיי היום־יום של המשפחות. הצילומים אינם תחליף לקריאת העדויות על הכפייה שהביאה אותן לשם.",
+        "glossary": "צו נשיאותי — הוראה רשמית של נשיא לרשות המבצעת",
+        "imageAlt": "דיוקן הצלם טויו מיאטאקה במנזנר"
+      },
+      "en": {
+        "title": "Japanese Americans: rights under pressure",
+        "text": "A U.S. executive order authorized exclusion from designated military areas. Many people of Japanese ancestry, most of them U.S. citizens, were forced from their homes and incarcerated in camps. At Manzanar, photographers recorded family and community life. Their images do not replace testimony about the coercion that brought people there.",
+        "glossary": "Executive order — a president’s formal direction to the executive branch",
+        "imageAlt": "Portrait of photographer Toyo Miyatake at Manzanar"
+      },
+      "image": "images/wwii-10.webp"
+    },
+    {
+      "id": "wwii-11",
+      "time": {
+        "he": "שנות המלחמה",
+        "en": "The war years"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "מי החזיק את המשק בזמן המלחמה?",
+        "text": "נשים עבדו בתעשייה, בתחבורה, במשרדים, בחקלאות ובשירותים רפואיים. רבות נכנסו לתפקידים שעד אז הוגדרו כעבודות לגברים. לא בכל מקום קיבלו אותן בשוויון, ובתום המלחמה חלקן נדחקו שוב ממשרותיהן. תצלום רשמי יכול להראות במה התגאתה המדינה, לא בהכרח מה היו השכר והתנאים.",
+        "glossary": "עורף — החברה האזרחית שתומכת במאמץ המלחמתי ומתמודדת עם השלכותיו",
+        "imageAlt": "נשים בעבודתן במסגרת המאמץ האזרחי במלחמה"
+      },
+      "en": {
+        "title": "Who kept the wartime economy running?",
+        "text": "Women worked in factories, transport, offices, agriculture and medical services. Many entered jobs previously treated as men’s work. Equal treatment was not guaranteed, and some lost those jobs after the war. An official photograph may show what a government celebrated, not what the pay or working conditions were.",
+        "glossary": "Home front — civilian society sustaining the war effort and facing its consequences",
+        "imageAlt": "Women at work on the wartime home front"
+      },
+      "image": "images/wwii-11.webp"
+    },
+    {
+      "id": "wwii-12",
+      "time": {
+        "he": "תקופת השואה",
+        "en": "The Holocaust"
+      },
+      "timeGroup": 42,
+      "he": {
+        "title": "השואה: קהילות, אנשים ועדויות",
+        "text": "גרמניה הנאצית, בעזרת בעלות ברית ומשתפי פעולה, ביצעה רצח עם ביהודי אירופה. המשטר הנאצי רדף ורצח גם בני קבוצות נוספות. תצלומי משפחות מכירים לנו את האנשים כפי שחיו לפני הרדיפה. יומנים, עדויות ומסמכים מאפשרים לחקור מה עבר עליהם ולא להסתפק בתיאור כללי.",
+        "glossary": "רצח עם — פשע שנעשה בכוונה להשמיד קבוצה לאומית, אתנית, גזעית או דתית, כולה או חלקה",
+        "imageAlt": "תלמידים בבית ספר יהודי באירופה לפני מלחמת העולם השנייה"
+      },
+      "en": {
+        "title": "The Holocaust: communities, people and testimony",
+        "text": "Nazi Germany, aided by allies and collaborators, carried out the genocide of Europe’s Jews. The Nazi regime also persecuted and murdered members of other groups. Family photographs show people as they lived before persecution. Diaries, testimony and documents help reconstruct what individuals experienced rather than reducing their stories to a general account.",
+        "glossary": "Genocide — a crime committed with intent to destroy a national, ethnic, racial or religious group, in whole or in part",
+        "imageAlt": "Students at a Jewish school in Europe before the Second World War"
+      },
+      "image": "images/wwii-12.webp"
+    },
+    {
+      "id": "wwii-13",
+      "time": {
+        "he": "שנות המלחמה",
+        "en": "The war years"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "התנגדות אזרחית ועיתונות מחתרתית",
+        "text": "בשטחים כבושים פעלו תנועות התנגדות בדרכים שונות. עיתונים מחתרתיים הפיצו מידע שלא הופיע בתקשורת הרשמית, ופעולות הצלה סייעו לאנשים נרדפים. היו גם יהודים שארגנו עזרה, תיעוד וחיי תרבות תחת הרדיפה. גיליון שנשמר מאפשר לדעת מה הודפס, לא כמה אנשים קראו אותו.",
+        "glossary": "עיתונות מחתרתית — פרסומים שהופצו בלי אישור שלטונות הכיבוש",
+        "imageAlt": "גיליון של עיתון המחתרת הצרפתי קומבה"
+      },
+      "en": {
+        "title": "Civil resistance and the underground press",
+        "text": "Resistance took many forms in occupied territories. Underground newspapers circulated information absent from the official press, and rescue efforts helped persecuted people. Jews also organized mutual aid, documentation and cultural life under persecution. A surviving issue shows what was printed, not how many people read it.",
+        "glossary": "Underground press — publications circulated without the occupation authorities’ permission",
+        "imageAlt": "An issue of the French underground newspaper Combat"
+      },
+      "image": "images/wwii-13.webp"
+    },
+    {
+      "id": "wwii-14",
+      "time": {
+        "he": "1943",
+        "en": "1943"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "הרעב בבנגל",
+        "text": "בבנגל שבהודו הבריטית התחולל רעב כבד. התייקרות האורז, שיבושים באספקה, עוני ותגובת השלטון תרמו למשבר. העובדה שמזון נמכר בשווקים לא הבטיחה שלמשפחות עניות היה כסף לקנות אותו. חוקרים עוד דנים במשקלם היחסי של הגורמים השונים.",
+        "glossary": "ביטחון תזונתי — גישה סדירה למזון בכמות מספקת",
+        "imageAlt": "עמוד מדו״ח ועדת החקירה על הרעב בבנגל"
+      },
+      "en": {
+        "title": "The Bengal famine",
+        "text": "A severe famine struck Bengal in British India. Rising rice prices, supply disruptions, poverty and the authorities’ response contributed to the crisis. Food on sale in a market did not mean poor families could afford it. Researchers continue to debate how much each factor mattered.",
+        "glossary": "Food security — reliable access to sufficient food",
+        "imageAlt": "A page from the Famine Inquiry Commission’s report on Bengal"
+      },
+      "image": "images/wwii-14.webp"
+    },
+    {
+      "id": "wwii-15",
+      "time": {
+        "he": "1943",
+        "en": "1943"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "ועידת טהראן: שותפים ולא תמיד מסכימים",
+        "text": "בטהראן נפגשו לראשונה יחד מנהיגי ארצות הברית, בריטניה וברית המועצות: רוזוולט, צ׳רצ׳יל וסטלין. הם דנו בתיאום בין בעלות הברית ובעתיד אירופה. ההסכמה להמשיך לפעול יחד לא ביטלה את המחלוקות על גבולות ועל השפעה אחרי המלחמה.",
+        "glossary": "ועידת פסגה — פגישה בין מנהיגי מדינות",
+        "imageAlt": "מנהיגי ארצות הברית, בריטניה וברית המועצות בוועידת טהראן"
+      },
+      "en": {
+        "title": "The Tehran Conference: partners with different priorities",
+        "text": "Roosevelt, Churchill and Stalin, the leaders of the United States, Britain and the Soviet Union, met together for the first time in Tehran. They discussed Allied coordination and the future of Europe. Agreeing to keep working together did not eliminate disagreements over borders and influence after the war.",
+        "glossary": "Summit — a meeting between national leaders",
+        "imageAlt": "The leaders of the United States, Britain and the Soviet Union at the Tehran Conference"
+      },
+      "image": "images/wwii-15.webp"
+    },
+    {
+      "id": "wwii-16",
+      "time": {
+        "he": "יולי 1944",
+        "en": "July 1944"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "ברטון וודס: תכנון לשיקום כלכלי",
+        "text": "נציגים של עשרות מדינות התכנסו בארצות הברית כדי לתכנן את הכלכלה הבין־לאומית שאחרי המלחמה. ההסכמות הניחו את הבסיס לקרן המטבע הבין־לאומית ולמוסד שממנו צמח הבנק העולמי. הנציגים ביקשו להקל על שיקום ומסחר ולהפחית את חוסר היציבות שאפיין את שנות השלושים.",
+        "glossary": "קרן המטבע הבין־לאומית — מוסד שנועד לתמוך ביציבות כלכלית בין מדינות",
+        "imageAlt": "פתיחת ועידת ברטון וודס ב־1944"
+      },
+      "en": {
+        "title": "Bretton Woods: planning economic recovery",
+        "text": "Delegates from dozens of countries met in the United States to plan the postwar international economy. Their agreements laid the foundations for the International Monetary Fund and the institution that became the World Bank. Delegates sought to support reconstruction and trade and reduce the instability of the 1930s.",
+        "glossary": "International Monetary Fund — an institution formed to support international monetary stability",
+        "imageAlt": "The opening of the Bretton Woods Conference in 1944"
+      },
+      "image": "images/wwii-16.webp"
+    },
+    {
+      "id": "wwii-17",
+      "time": {
+        "he": "1944",
+        "en": "1944"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "פריז משתחררת",
+        "text": "השחרור שם קץ לשלטון הגרמני בפריז ואפשר לשלטון צרפתי לחזור לבירה. ברחובות התקיימו חגיגות המוניות. התצלומים מספרים על רגע פומבי של הקלה ושמחה, אבל המלחמה נמשכה במקומות אחרים וסבלם של פליטים ומשפחות שכולות לא הסתיים.",
+        "glossary": "שחרור — סיום שליטה של כוח כובש במקום מסוים",
+        "imageAlt": "המונים בשאנז אליזה לאחר שחרור פריז"
+      },
+      "en": {
+        "title": "Paris is liberated",
+        "text": "Liberation ended German rule in Paris and enabled French authorities to return to the capital. Large street celebrations followed. The photographs record public relief and joy, but the war continued elsewhere and refugees and bereaved families still faced hardship.",
+        "glossary": "Liberation — the end of an occupying power’s control over a place",
+        "imageAlt": "Crowds on the Champs-Élysées after the liberation of Paris"
+      },
+      "image": "images/wwii-17.webp"
+    },
+    {
+      "id": "wwii-18",
+      "time": {
+        "he": "1945 ואילך",
+        "en": "1945 onward"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "משחרור לחיים חדשים",
+        "text": "כאשר שוחררו מחנות, רבים מן השורדים נזקקו למזון, לטיפול רפואי ולמקום בטוח. חלקם חיפשו בני משפחה שלא ידעו מה עלה בגורלם. השחרור היה נקודת מפנה, אבל לא היה פתרון מיידי לאובדן, לעקירה או לאנטישמיות שנמשכה גם אחרי המלחמה.",
+        "glossary": "שורד — אדם שנותר בחיים לאחר רדיפה או אסון",
+        "imageAlt": "ילדים ששרדו את אושוויץ אחרי שחרור המחנה"
+      },
+      "en": {
+        "title": "From liberation to rebuilding lives",
+        "text": "When camps were liberated, many survivors needed food, medical care and a safe place to stay. Some searched for relatives whose fate they did not know. Liberation was a turning point, not an immediate answer to bereavement, displacement or the antisemitism that persisted after the war.",
+        "glossary": "Survivor — a person who lived through persecution or disaster",
+        "imageAlt": "Child survivors of Auschwitz after the camp’s liberation"
+      },
+      "image": "images/wwii-18.webp"
+    },
+    {
+      "id": "wwii-19",
+      "time": {
+        "he": "מאי 1945",
+        "en": "May 1945"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "כניעת גרמניה וסיום המלחמה באירופה",
+        "text": "גרמניה חתמה על כניעה ללא תנאי. אירופה ציינה את סיום המלחמה באירופה, אבל המלחמה נגד יפן נמשכה. כניעה מסיימת את ההתנגדות הצבאית המאורגנת; היא אינה משקמת ערים, מחזירה עקורים לבתיהם או יוצרת מיד הסדר שלום.",
+        "glossary": "כניעה ללא תנאי — קבלת דרישות הכניעה בלי להתנות אותן בהסכם נפרד",
+        "imageAlt": "מסמך הכניעה של גרמניה ב־1945"
+      },
+      "en": {
+        "title": "Germany surrenders and the war ends in Europe",
+        "text": "Germany signed an unconditional surrender. Europe marked the end of the war there, but the war against Japan continued. Surrender ends organized military resistance; it does not rebuild cities, return displaced people to their homes or immediately create a peace settlement.",
+        "glossary": "Unconditional surrender — yielding without making surrender contingent on negotiated terms",
+        "imageAlt": "The German instrument of surrender in 1945"
+      },
+      "image": "images/wwii-19.webp"
+    },
+    {
+      "id": "wwii-20",
+      "time": {
+        "he": "יוני 1945",
+        "en": "June 1945"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "חתימת אמנת האו״ם",
+        "text": "נציגי מדינות התכנסו בסן פרנסיסקו וחתמו על האמנה שהקימה את האומות המאוחדות. מטרתה הייתה ליצור מסגרת למניעת מלחמות ולשיתוף פעולה בין מדינות. לאמנה ניתנו מנגנונים חדשים, ובהם מועצת הביטחון. השפעתם הייתה תלויה גם בהסכמה בין המעצמות.",
+        "glossary": "אמנת האו״ם — המסמך שמגדיר את מטרות הארגון, סמכויותיו ומוסדותיו",
+        "imageAlt": "נציגים בוועידת סן פרנסיסקו להקמת האו״ם"
+      },
+      "en": {
+        "title": "The United Nations Charter is signed",
+        "text": "Delegates met in San Francisco and signed the charter establishing the United Nations. It was intended to prevent war and foster cooperation among states. The charter created new institutions, including the Security Council. Their effectiveness also depended on agreement among the major powers.",
+        "glossary": "UN Charter — the document setting out the organization’s purposes, powers and institutions",
+        "imageAlt": "Delegates at the United Nations founding conference in San Francisco"
+      },
+      "image": "images/wwii-20.webp"
+    },
+    {
+      "id": "wwii-21",
+      "time": {
+        "he": "עדויות וזיכרון",
+        "en": "Testimony and remembrance"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "הירושימה ונגסאקי: המחיר האנושי",
+        "text": "הפצצות האטומיות על הירושימה ונגסאקי הרסו שכונות ופגעו קשות באזרחים. שורדים התמודדו עם אובדן ועם בעיות בריאות שנמשכו גם לאחר המלחמה. מוזיאונים וארכיונים אוספים את עדויותיהם, והנצחה כמו עגורי הנייר בהירושימה נותנת מקום לסיפוריהם של ילדים.",
+        "glossary": "היבאקושה — מונח יפני לנפגעי הפצצות האטומיות",
+        "imageAlt": "עגורי נייר באנדרטת השלום לילדים בהירושימה, בתצלום מאוחר"
+      },
+      "en": {
+        "title": "Hiroshima and Nagasaki: the human cost",
+        "text": "The atomic bombings of Hiroshima and Nagasaki devastated neighborhoods and caused severe harm to civilians. Survivors faced loss and health problems that continued after the war. Museums and archives preserve their testimony, and memorials such as Hiroshima’s paper cranes make space for children’s stories.",
+        "glossary": "Hibakusha — the Japanese term for people affected by the atomic bombings",
+        "imageAlt": "Paper cranes at Hiroshima’s Children’s Peace Monument, in a later photograph"
+      },
+      "image": "images/wwii-21.webp"
+    },
+    {
+      "id": "wwii-22",
+      "time": {
+        "he": "ספטמבר 1945",
+        "en": "September 1945"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "מסמך הכניעה של יפן",
+        "text": "חתימת יפן על מסמך הכניעה סימנה את הסיום הרשמי של מלחמת העולם השנייה. אחריה החלה תקופת הכיבוש של יפן בידי בעלות הברית, בהובלת ארצות הברית. מסמך הכניעה מראה מה התקבל רשמית; הוא אינו מסביר לבדו את כל הגורמים להחלטה היפנית.",
+        "glossary": "מסמך כניעה — מסמך רשמי שמקבע את הסכמת הצד הנכנע לתנאיה",
+        "imageAlt": "עותק של מסמך הכניעה היפני החתום"
+      },
+      "en": {
+        "title": "Japan’s instrument of surrender",
+        "text": "Japan’s signature on the surrender document marked the formal end of the Second World War. It was followed by the Allied occupation of Japan, led by the United States. The document records what was formally accepted; it does not by itself explain every factor behind Japan’s decision.",
+        "glossary": "Instrument of surrender — a formal document recording the surrendering party’s acceptance of terms",
+        "imageAlt": "A copy of the signed Japanese instrument of surrender"
+      },
+      "image": "images/wwii-22.webp"
+    },
+    {
+      "id": "wwii-23",
+      "time": {
+        "he": "1945–1946",
+        "en": "1945–1946"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "משפטי נירנברג ואחריות אישית",
+        "text": "בית דין בין־לאומי העמיד בכירים במשטר הנאצי לדין. הוא שמע עדויות ובחן מסמכים, והכריע באשמה של נאשמים לפי ראיות. המשפט המרכזי עזר לבסס את העיקרון שגם בעלי תפקידים בכירים יכולים לשאת באחריות אישית, ולא רק המדינה שבשמה פעלו.",
+        "glossary": "פשע נגד האנושות — עבירה חמורה המתבצעת כחלק מהתקפה נרחבת או שיטתית נגד אזרחים",
+        "imageAlt": "שופטים מבעלות הברית בבית הדין בנירנברג"
+      },
+      "en": {
+        "title": "The Nuremberg trials and individual responsibility",
+        "text": "An international tribunal tried senior figures of the Nazi regime. It heard testimony, examined documents and decided guilt on the evidence. The main trial helped establish the principle that senior officials can bear individual responsibility, not only the state in whose name they acted.",
+        "glossary": "Crime against humanity — a grave offense committed as part of a widespread or systematic attack on civilians",
+        "imageAlt": "Allied judges at the Nuremberg tribunal"
+      },
+      "image": "images/wwii-23.webp"
+    },
+    {
+      "id": "wwii-24",
+      "time": {
+        "he": "אחרי 1945",
+        "en": "After 1945"
+      },
+      "timeGroup": 43,
+      "he": {
+        "title": "לא לכל אחד היה לאן לחזור",
+        "text": "אחרי המלחמה חיו עקורים ופליטים במחנות ובמרכזי מעבר. חלקם שבו למולדתם, ואחרים חיפשו דרך להגר משום שביתם נהרס, גבולות השתנו או שלא הרגישו בטוחים לחזור. במחנות נפתחו גם בתי ספר, מרפאות ומסגרות קהילתיות. הבחירה איפה לחיות מחדש לא הייתה זמינה באותה מידה לכולם.",
+        "glossary": "עקור — אדם שנאלץ לעזוב את מקום מגוריו",
+        "imageAlt": "אנשי סיוע ופליטים במחנה העקורים אשווהגה בגרמניה"
+      },
+      "en": {
+        "title": "Not everyone had a home to return to",
+        "text": "After the war, displaced people and refugees lived in camps and transit centers. Some returned to their countries; others sought to emigrate because their homes were destroyed, borders had shifted or they did not feel safe returning. Camps also opened schools, clinics and community facilities. The ability to choose where to rebuild a life was not equally available to everyone.",
+        "glossary": "Displaced person — someone forced to leave their place of residence",
+        "imageAlt": "Relief personnel and refugees in the Eschwege displaced persons camp in Germany"
+      },
+      "image": "images/wwii-24.webp"
     }
   ]
 }
