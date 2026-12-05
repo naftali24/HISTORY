@@ -152,6 +152,13 @@
       "ready": true,
       "startStation": "science-01",
       "sections": []
+    },
+    {
+      "he": "עידן הנאורות",
+      "en": "The Enlightenment",
+      "ready": true,
+      "startStation": "enlightenment-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -6022,6 +6029,258 @@
         "imageAlt": "Illustration plate from Merian’s book on the insects of Suriname"
       },
       "image": "images/science-12.webp"
+    },
+    {
+      "id": "enlightenment-01",
+      "time": {
+        "he": "1689–1690",
+        "en": "1689–1690 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "ג׳ון לוק: מה נותן לשלטון זכות לשלוט?",
+        "text": "לוק טען שלבני אדם יש זכויות שאינן מתנה מן המלך, ובהן חיים, חירות וקניין. השלטון מקבל את סמכותו מהסכמת הנשלטים ונועד להגן על זכויותיהם. אם הוא פוגע בהן באופן שיטתי, יש לעם זכות להתנגד. רעיון זה לא העניק באותה תקופה זכות הצבעה שווה לכולם.",
+        "glossary": "זכויות טבעיות — זכויות שנחשבות קודמות לחוקי המדינה ואינן תלויות בהענקתן בידי שליט.",
+        "imageAlt": "דיוקן ג׳ון לוק"
+      },
+      "en": {
+        "title": "John Locke: what gives government the right to rule?",
+        "text": "Locke argued that people have rights that are not gifts from the monarch, including life, liberty and property. Government draws its authority from the consent of the governed and exists to protect their rights. If it systematically violates them, the people may resist. The idea did not bring equal voting rights in his time.",
+        "glossary": "Natural rights — rights understood as preceding state law and not granted by a ruler.",
+        "imageAlt": "Portrait of John Locke"
+      },
+      "image": "images/enlightenment-01.webp"
+    },
+    {
+      "id": "enlightenment-02",
+      "time": {
+        "he": "המאה ה־18",
+        "en": "18th century"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "רעיונות עוברים מהספר לסלון",
+        "text": "בתי קפה, כתבי עת וסלונים נתנו לאנשים הזדמנות לקרוא ולדון יחד. בפריז, מארחות כמו מאדאם ז׳ופרֶן קבעו את מי להזמין ויצרו קשרים בין סופרים, אמנים ואנשי ציבור. זה לא היה דיון פתוח לכל שכבות החברה, אבל שם יכלו נשים להשפיע על השיחה גם כשמוסדות רשמיים רבים היו סגורים בפניהן.",
+        "glossary": "סלון — מפגש חברתי קבוע בבית פרטי לדיון בספרות, באמנות או ברעיונות.",
+        "imageAlt": "ציור מאוחר של מפגש בסלון של מאדאם ז׳ופרן"
+      },
+      "en": {
+        "title": "Ideas move from books to the salon",
+        "text": "Coffeehouses, journals and salons gave people places to read and debate together. In Paris, hosts such as Madame Geoffrin chose their guests and connected writers, artists and public figures. These circles did not admit all social classes, but women could shape the conversation even while many formal institutions excluded them.",
+        "glossary": "Salon — a recurring gathering in a private home to discuss literature, art or ideas.",
+        "imageAlt": "Later painting of a gathering in Madame Geoffrin’s salon"
+      },
+      "image": "images/enlightenment-02.webp"
+    },
+    {
+      "id": "enlightenment-03",
+      "time": {
+        "he": "1748",
+        "en": "1748 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "מונטסקייה: איך מגבילים את הכוח?",
+        "text": "ב״רוח החוקים״ שאל מונטסקייה מה קורה כשאותו גוף גם מחוקק את החוק, גם מבצע אותו וגם שופט את מי שמפר אותו. הוא טען שחירות מוגנת יותר כשהסמכויות מחולקות וגופים שונים יכולים לבלום זה את זה. חוקות מאוחרות יישמו את העיקרון בדרכים שונות.",
+        "glossary": "הפרדת רשויות — חלוקת סמכויות השלטון כדי למנוע ריכוז כוח.",
+        "imageAlt": "דיוקן שארל דה מונטסקייה"
+      },
+      "en": {
+        "title": "Montesquieu: how can power be limited?",
+        "text": "In The Spirit of the Laws, Montesquieu asked what happens if the same body makes the laws, carries them out and judges those who break them. He argued that liberty is better protected when powers are divided and different institutions can restrain one another. Later constitutions applied the idea in different ways.",
+        "glossary": "Separation of powers — dividing government authority to prevent concentration of power.",
+        "imageAlt": "Portrait of Charles de Montesquieu"
+      },
+      "image": "images/enlightenment-03.webp"
+    },
+    {
+      "id": "enlightenment-04",
+      "time": {
+        "he": "1751–1772",
+        "en": "1751–1772 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "דידרו וד׳אלמבר אוספים את הידע האנושי",
+        "text": "האנציקלופדיה הצרפתית ערכה ידע במדעים, באמנות ובמלאכות. לוחות האיור הראו איך בעלי מלאכה עובדים ולא רק מה מלומדים כותבים. לצד מידע מעשי, חלק מן הערכים העלו שאלות על סמכות ועל אמונות מקובלות. המפעל עורר התנגדות וצנזורה, אך המשיך להתפרסם.",
+        "glossary": "אנציקלופדיה — אוסף ערכים המסביר ידע מתחומים שונים.",
+        "imageAlt": "שער מאויר של האנציקלופדיה של דידרו וד׳אלמבר"
+      },
+      "en": {
+        "title": "Diderot and d’Alembert organize human knowledge",
+        "text": "The French Encyclopédie organized knowledge of science, art and trades. Its plates showed how artisans worked, not just what scholars wrote. Alongside practical information, some entries raised questions about authority and accepted beliefs. The project faced opposition and censorship but continued to appear.",
+        "glossary": "Encyclopedia — a collection of entries explaining knowledge across different fields.",
+        "imageAlt": "Illustrated title page of Diderot and d’Alembert’s Encyclopédie"
+      },
+      "image": "images/enlightenment-04.webp"
+    },
+    {
+      "id": "enlightenment-05",
+      "time": {
+        "he": "1762",
+        "en": "1762 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "רוסו: ממי החוק שואב את סמכותו?",
+        "text": "ב״על האמנה החברתית״ טען ז׳אן־ז׳אק רוסו שהריבונות שייכת לעם, לא למלך. הוא הבחין בין מה שכל אדם רוצה לעצמו לבין ״הרצון הכללי״, שמכוון לטובת הציבור. הרעיון מציב שאלה קשה: מי קובע מהי טובת הכלל, ואיך מונעים ממי שמדבר בשמה להשתיק אחרים?",
+        "glossary": "ריבונות העם — העיקרון שלפיו הסמכות הפוליטית העליונה שייכת לציבור.",
+        "imageAlt": "שער ״על האמנה החברתית״ של רוסו"
+      },
+      "en": {
+        "title": "Rousseau: where does law get its authority?",
+        "text": "In The Social Contract, Jean-Jacques Rousseau argued that sovereignty belongs to the people, not to a king. He distinguished what individuals want for themselves from the “general will,” directed toward the common good. That raises a hard question: who determines the common good, and how do we prevent someone from silencing others in its name?",
+        "glossary": "Popular sovereignty — the principle that ultimate political authority belongs to the people.",
+        "imageAlt": "Title page of Rousseau’s The Social Contract"
+      },
+      "image": "images/enlightenment-05.webp"
+    },
+    {
+      "id": "enlightenment-06",
+      "time": {
+        "he": "1763",
+        "en": "1763 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "וולטר: מה קורה כשדעה קדומה נכנסת לבית המשפט?",
+        "text": "ז׳אן קאלאס, סוחר פרוטסטנטי בצרפת, הורשע בהריגת בנו, והסכסוך הדתי השפיע על הדרך שבה המקרה נתפס. וולטר פעל לפתיחה מחדש של התיק ופרסם את ״מסה על הסובלנות״. ב־1765 טוהר שמו של קאלאס. המקרה הראה איך מאבק ציבורי יכול לערער על פסק דין שנתפס בעבר כמוסכם.",
+        "glossary": "סובלנות דתית — הכרה בזכותם של אחרים להחזיק באמונה שונה.",
+        "imageAlt": "דיוקן וולטר"
+      },
+      "en": {
+        "title": "Voltaire: what happens when prejudice enters a courtroom?",
+        "text": "Jean Calas, a Protestant merchant in France, was convicted of killing his son, and religious conflict shaped how the case was perceived. Voltaire campaigned to have the case reopened and published his Treatise on Tolerance. Calas was rehabilitated in 1765. The episode showed how a public campaign could challenge a verdict once treated as settled.",
+        "glossary": "Religious tolerance — recognizing others’ right to hold different beliefs.",
+        "imageAlt": "Portrait of Voltaire"
+      },
+      "image": "images/enlightenment-06.webp"
+    },
+    {
+      "id": "enlightenment-07",
+      "time": {
+        "he": "1764",
+        "en": "1764 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "בקריה: לשם מה מענישים?",
+        "text": "צ׳זארה בקריה טען שמטרת הענישה היא למנוע פשיעה, לא לנקום. הוא התנגד לעינויים בחקירה: כאב יכול לגרום גם לחף מפשע להודות. הוא הציע שהחוק יקבע מראש עונש מידתי לעבירה, ושאנשים ידעו למה לצפות במקום להיות נתונים לגחמות של שופטים.",
+        "glossary": "מידתיות — התאמת חומרת העונש לחומרת העבירה.",
+        "imageAlt": "שער ״על פשעים ועל עונשים״ מאת בקריה"
+      },
+      "en": {
+        "title": "Beccaria: what is punishment for?",
+        "text": "Cesare Beccaria argued that punishment should prevent crime rather than exact revenge. He opposed torture in questioning: pain can make an innocent person confess. He argued that the law should set proportionate penalties in advance so that people know what to expect instead of being subject to judges’ whims.",
+        "glossary": "Proportionality — matching the severity of a penalty to the seriousness of the offense.",
+        "imageAlt": "Title page of Beccaria’s On Crimes and Punishments"
+      },
+      "image": "images/enlightenment-07.webp"
+    },
+    {
+      "id": "enlightenment-08",
+      "time": {
+        "he": "1776",
+        "en": "1776 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "אדם סמית: איך חלוקת עבודה מגדילה תפוקה?",
+        "text": "סמית תיאר בית מלאכה לסיכות שבו כל עובד ביצע שלב אחר בתהליך. התמחות, חיסכון בזמן ומכשירים מתאימים איפשרו לקבוצה לייצר הרבה יותר. אבל הוא גם הזהיר שעבודה החוזרת על עצמה עלולה לצמצם את כישוריו של העובד, והדגיש את חשיבות החינוך.",
+        "glossary": "חלוקת עבודה — פיצול מלאכה לשלבים שעובדים שונים מתמחים בהם.",
+        "imageAlt": "שער ״עושר העמים״ מאת אדם סמית"
+      },
+      "en": {
+        "title": "Adam Smith: how does division of labor raise output?",
+        "text": "Smith described a pin workshop in which different workers performed different stages of production. Specialization, time savings and suitable tools enabled the group to produce far more. But he also warned that repetitive tasks could narrow a worker’s abilities and emphasized the importance of education.",
+        "glossary": "Division of labor — splitting production into tasks in which different workers specialize.",
+        "imageAlt": "Title page of Adam Smith’s The Wealth of Nations"
+      },
+      "image": "images/enlightenment-08.webp"
+    },
+    {
+      "id": "enlightenment-09",
+      "time": {
+        "he": "1776",
+        "en": "1776 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "הכרזת העצמאות האמריקאית: עיקרון ומציאות",
+        "text": "שלוש־עשרה מושבות הכריזו על עצמאות מבריטניה והסבירו שהשלטון שואב את כוחו מהסכמת הנשלטים. ההכרזה קבעה עיקרון של שוויון וזכויות, אבל העבדות נמשכה, נשים הודרו בדרך כלל מהצבעה, וזכויותיהם של העמים הילידיים לא זכו להגנה שווה. הפער בין העיקרון למציאות נעשה בסיס למאבקים בהמשך.",
+        "glossary": "הסכמת הנשלטים — הרעיון ששלטון זקוק להסכמת האנשים שעליהם הוא שולט.",
+        "imageAlt": "דף מודפס מוקדם של הכרזת העצמאות האמריקאית"
+      },
+      "en": {
+        "title": "The American Declaration: principle and reality",
+        "text": "Thirteen colonies declared independence from Britain and argued that governments draw power from the consent of the governed. The Declaration expressed equality and rights, yet slavery continued, women generally could not vote, and Indigenous peoples’ rights were not equally protected. The gap between the principle and reality became a basis for later struggles.",
+        "glossary": "Consent of the governed — the idea that government needs the consent of those it governs.",
+        "imageAlt": "An early printed broadside of the American Declaration of Independence"
+      },
+      "image": "images/enlightenment-09.webp"
+    },
+    {
+      "id": "enlightenment-10",
+      "time": {
+        "he": "1783",
+        "en": "1783 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "משה מנדלסון: אמונה בלי כפייה",
+        "text": "בספר ״ירושלים״ טען מנדלסון שאין לכפות על אדם אמונה, ושיהודי יכול לשמור על מצוותיו ולהיות שותף מלא בחברה האזרחית. הוא עצמו נשאר יהודי שומר מצוות. זהו אחד הרעיונות המרכזיים של ההשכלה היהודית: ללמוד ולהשתתף בחברה הרחבה בלי לראות בכך בהכרח ויתור על זהות יהודית.",
+        "glossary": "השכלה יהודית — תנועה יהודית שטיפחה לימוד כללי, ביקורת והשתתפות בחברה.",
+        "imageAlt": "שער ״ירושלים״ מאת משה מנדלסון, 1783"
+      },
+      "en": {
+        "title": "Moses Mendelssohn: faith without coercion",
+        "text": "In Jerusalem, Mendelssohn argued that belief cannot legitimately be coerced and that a Jew can observe Jewish law and participate fully in civic life. He remained an observant Jew himself. This illustrates a central possibility of the Jewish Enlightenment: learning and participating in wider society need not mean giving up Jewish identity.",
+        "glossary": "Haskalah — a Jewish movement promoting broader education, critical inquiry and civic participation.",
+        "imageAlt": "Title page of Moses Mendelssohn’s Jerusalem, 1783"
+      },
+      "image": "images/enlightenment-10.webp"
+    },
+    {
+      "id": "enlightenment-11",
+      "time": {
+        "he": "1784",
+        "en": "1784 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "קאנט: לחשוב בעצמך וגם לדבר בפומבי",
+        "text": "במאמר ״מהי נאורות?״ קרא עמנואל קאנט לאנשים להשתמש בשכלם במקום להישען תמיד על שיקול דעת של אחרים. הוא הדגיש את החופש לפרסם נימוקים וביקורת כדי שאחרים יוכלו לבחון אותם. לדעתו, זה לא היה תיאור של חברה שכבר נעשתה נאורה, אלא תהליך שעדיין נמשך.",
+        "glossary": "שימוש פומבי בתבונה — דיון ופרסום נימוקים הפתוחים לביקורת הציבור.",
+        "imageAlt": "מאמרו של קאנט ״מהי נאורות?״ בדפוס"
+      },
+      "en": {
+        "title": "Kant: think for yourself and speak in public",
+        "text": "In “What Is Enlightenment?” Immanuel Kant urged people to use their own understanding rather than always rely on the judgment of others. He emphasized the freedom to publish arguments and criticism so others could examine them. He saw this not as a description of a society already enlightened, but as an ongoing process.",
+        "glossary": "Public use of reason — presenting arguments openly so the public can examine them.",
+        "imageAlt": "Kant’s essay “What Is Enlightenment?” in print"
+      },
+      "image": "images/enlightenment-11.webp"
+    },
+    {
+      "id": "enlightenment-12",
+      "time": {
+        "he": "1792",
+        "en": "1792 CE"
+      },
+      "timeGroup": 31,
+      "he": {
+        "title": "מרי וולסטונקראפט: אם כולם שווים, למה לא נשים?",
+        "text": "וולסטונקראפט טענה שנשים אינן פחות תבוניות מגברים. אם החינוך מכין אותן בעיקר לרצות אחרים ולא לחשוב בעצמן, קל לטעות ולייחס את ההבדלים לתכונות מולדות. היא דרשה חינוך רציני לנשים ויכולת לפעול באופן עצמאי. כך הפנתה את עקרונות הנאורות אל חברה שלא החילה אותם על כולם.",
+        "glossary": "שוויון בחינוך — גישה להזדמנויות למידה בלי אפליה.",
+        "imageAlt": "שער ״הגנה על זכויות האישה״ מאת מרי וולסטונקראפט"
+      },
+      "en": {
+        "title": "Mary Wollstonecraft: if all are equal, why not women?",
+        "text": "Wollstonecraft argued that women are no less capable of reason than men. If schooling trains them chiefly to please others rather than think for themselves, it is easy to mistake the resulting differences for innate traits. She called for serious education and greater independence for women, applying Enlightenment principles to a society that had not extended them to everyone.",
+        "glossary": "Educational equality — access to learning opportunities without discrimination.",
+        "imageAlt": "Title page of Mary Wollstonecraft’s A Vindication of the Rights of Woman"
+      },
+      "image": "images/enlightenment-12.webp"
     }
   ]
 }
