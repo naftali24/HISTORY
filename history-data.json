@@ -124,6 +124,13 @@
       "ready": true,
       "startStation": "renaissance-01",
       "sections": []
+    },
+    {
+      "he": "מהפכת הדפוס",
+      "en": "The Printing Revolution",
+      "ready": true,
+      "startStation": "printing-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -5028,6 +5035,216 @@
         "glossary": "Periodization — a way of organizing the past whose boundaries are approximate."
       },
       "image": "images/renaissance-15.webp"
+    },
+    {
+      "id": "printing-01",
+      "time": {
+        "he": "868",
+        "en": "868 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "הדפוס היה קיים לפני גוטנברג",
+        "text": "בסין גילפו טקסט ותמונות על לוחות עץ, מרחו דיו והעבירו אותו לנייר. ״סוטרת היהלום״, מגילה בודהיסטית שהודפסה בשנת 868, היא מן הדוגמאות העתיקות ביותר ששרדו עם תאריך מפורש. אם רצו לשנות מילה, לא יכלו פשוט להחליף אות בלוח.",
+        "glossary": "דפוס עץ — הדפסה באמצעות לוח עץ מגולף.",
+        "imageAlt": "סוטרת היהלום, סין, 868"
+      },
+      "en": {
+        "title": "Printing existed before Gutenberg",
+        "text": "In China, printers carved text and images into wooden blocks, inked them and transferred the ink to paper. The Diamond Sutra, a Buddhist scroll printed in 868, is one of the oldest surviving examples with an explicit date. Changing a word was not as simple as swapping out a letter.",
+        "glossary": "Woodblock printing — printing from a carved wooden block.",
+        "imageAlt": "The Diamond Sutra, China, 868"
+      },
+      "image": "images/printing-01.webp"
+    },
+    {
+      "id": "printing-02",
+      "time": {
+        "he": "1377",
+        "en": "1377 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "קוריאה: אותיות מתכת ניידות",
+        "text": "במקדש בצ׳ונגג׳ו הדפיסו אוסף בודהיסטי הידוע בשם ״ג׳יקג׳י״. זהו הספר העתיק ביותר הידוע לנו ששרד והודפס באותיות מתכת ניידות. אפשר היה לפרק שורת דפוס ולהשתמש באותם סימני כתב שוב. העובדה שהספר שרד לא אומרת שהוא היה הראשון שהודפס בשיטה.",
+        "glossary": "אות ניידת — סימן כתב נפרד שאפשר לסדר מחדש.",
+        "imageAlt": "ג׳יקג׳י, קוריאה, 1377"
+      },
+      "en": {
+        "title": "Korea: movable metal type",
+        "text": "A temple in Cheongju printed a collection of Buddhist teachings known as Jikji. It is the oldest known surviving book printed with movable metal type. Printers could disassemble a line and reuse its characters. Its survival does not mean it was the first book ever printed this way.",
+        "glossary": "Movable type — separate characters that can be rearranged and reused.",
+        "imageAlt": "Jikji, Korea, 1377"
+      },
+      "image": "images/printing-02.webp"
+    },
+    {
+      "id": "printing-03",
+      "time": {
+        "he": "סביב 1450",
+        "en": "c. 1450"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "מה חידש גוטנברג באירופה?",
+        "text": "במיינץ שילב יוהנס גוטנברג אותיות מתכת יצוקות, דיו שהתאים להן ומכבש שהצמיד אליהן את הנייר. העבודה הראשונית עדיין הייתה איטית: היה צריך לסדר את האותיות ביד. אבל מאותו סידור היה אפשר להדפיס עותקים רבים במקום להעתיק את הטקסט מחדש לכל קורא.",
+        "glossary": "סַדָּר דפוס — מי שמרכיב מילים ושורות מאותיות נפרדות.",
+        "imageAlt": "שחזור של מכבש דפוס מוקדם"
+      },
+      "en": {
+        "title": "What did Gutenberg change in Europe?",
+        "text": "In Mainz, Johannes Gutenberg combined cast metal type, suitable ink and a press that pressed paper against the type. Setting up a page was still slow: the letters had to be arranged by hand. But printers could make many copies from one setting instead of copying the text anew for each reader.",
+        "glossary": "Typesetter — a person who assembles separate characters into lines.",
+        "imageAlt": "Reconstruction of an early printing press"
+      },
+      "image": "images/printing-03.webp"
+    },
+    {
+      "id": "printing-04",
+      "time": {
+        "he": "סביב 1455",
+        "en": "c. 1455"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "תנ״ך גוטנברג: ספר מודפס שנראה ככתב יד",
+        "text": "גוטנברג הדפיס במיינץ את הביבליה בלטינית, הכוללת את הברית הישנה והברית החדשה. ברוב העמודים היו 42 שורות בכל טור. בחלק מהעותקים הוסיפו קישוטים ביד, כמו בכתבי יד. כ־180 עותקים הוא אומדן, לא מספר ודאי; אפשר לבדוק את השיטה בעותקים ששרדו.",
+        "glossary": "וולגטה — הנוסח הלטיני המסורתי של הביבליה.",
+        "imageAlt": "עמודים מתנ״ך גוטנברג"
+      },
+      "en": {
+        "title": "The Gutenberg Bible: a printed book that looked handwritten",
+        "text": "Gutenberg printed the Latin Bible, including the Old and New Testaments, in Mainz. Most pages had 42 lines per column. Some copies were decorated by hand, like manuscripts. About 180 copies is an estimate, not a confirmed count; surviving copies let us examine how the book was made.",
+        "glossary": "Vulgate — the traditional Latin version of the Bible.",
+        "imageAlt": "Pages from the Gutenberg Bible"
+      },
+      "image": "images/printing-04.webp"
+    },
+    {
+      "id": "printing-05",
+      "time": {
+        "he": "1488",
+        "en": "1488 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "שונצינו מדפיסה תנ״ך שלם בעברית",
+        "text": "בית הדפוס של משפחת שונצינו בצפון איטליה הוציא תנ״ך שלם בעברית עם ניקוד. קדמו לו הדפסות של חלקים מן התנ״ך. לקוראים ברחבי קהילות שונות היה קל יותר להגיע לאותה מהדורה, אף שמסורות הנוסח והקריאה לא נעלמו.",
+        "glossary": "ניקוד — סימנים שמראים כיצד להגות מילים בעברית.",
+        "imageAlt": "ספר שופטים במהדורת שונצינו, 1488"
+      },
+      "en": {
+        "title": "Soncino prints a complete Hebrew Bible",
+        "text": "The Soncino family press in northern Italy produced a complete Hebrew Bible with vowel marks. Earlier printers had already issued parts of the Hebrew Bible. Readers in different communities could more readily obtain the same edition, although traditions of wording and reading did not disappear.",
+        "glossary": "Vowel points — signs that indicate how to pronounce Hebrew words.",
+        "imageAlt": "Book of Judges in the Soncino edition, 1488"
+      },
+      "image": "images/printing-05.webp"
+    },
+    {
+      "id": "printing-06",
+      "time": {
+        "he": "1493",
+        "en": "1493 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "ספר עם כ־1,800 איורים מודפסים",
+        "text": "״הכרוניקה של נירנברג״ סיפרה את תולדות העולם כפי שראו אותן מחבריה. הדפיסו בה כ־1,800 איורים מכ־650 לוחות עץ: אותו לוח שימש לפעמים יותר מפעם אחת. לכן תמונה של עיר בספר לא תמיד מעידה שכך נראתה העיר בפועל.",
+        "glossary": "כרוניקה — תיאור אירועים לאורך הזמן.",
+        "imageAlt": "העיר נירנברג בכרוניקה של נירנברג"
+      },
+      "en": {
+        "title": "A book with about 1,800 printed illustrations",
+        "text": "The Nuremberg Chronicle told the history of the world as its makers understood it. About 1,800 illustrations were printed from roughly 650 woodblocks: some blocks were used more than once. A picture of a city in the book is therefore not necessarily a reliable record of its appearance.",
+        "glossary": "Chronicle — an account of events over time.",
+        "imageAlt": "The city of Nuremberg in the Nuremberg Chronicle"
+      },
+      "image": "images/printing-06.webp"
+    },
+    {
+      "id": "printing-07",
+      "time": {
+        "he": "1501",
+        "en": "1501 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "מהספרייה אל הכיס",
+        "text": "בוונציה הדפיס אלדוס מנוטיוס את יצירות ורגיליוס בספר קטן שנוח לשאת. במהדורה השתמש באותיות נטויות שהזכירו כתב יד. לא כל הספרים המודפסים נעשו זולים, אבל הגודל החדש איפשר לקרוא גם מחוץ לספרייה או לחדר הלימוד.",
+        "glossary": "כתב נטוי — סגנון של אותיות המשופעות הצידה.",
+        "imageAlt": "מהדורת ורגיליוס של אלדוס מנוטיוס, 1501"
+      },
+      "en": {
+        "title": "From the library to the pocket",
+        "text": "In Venice, Aldus Manutius printed Virgil’s works in a compact volume that was easy to carry. The edition used italic type modeled on handwriting. Print did not make all books cheap, but the smaller format made reading outside a library or study easier.",
+        "glossary": "Italic type — a style with letters that slant.",
+        "imageAlt": "Aldus Manutius’s edition of Virgil, 1501"
+      },
+      "image": "images/printing-07.webp"
+    },
+    {
+      "id": "printing-08",
+      "time": {
+        "he": "1517 ואילך",
+        "en": "1517 onward"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "כשהוויכוח של לותר התפשט בדפוס",
+        "text": "מרטין לותר כתב 95 טענות שנועדו לפתוח דיון על מנהגי הכנסייה. מדפיסים הפיצו את הטקסט, ובהמשך יצאו חוברות קצרות גם בעד עמדותיו וגם נגדן. הדפוס לא יצר את המחלוקת הדתית, אבל הגדיל את הקהל שנחשף אליה.",
+        "glossary": "עלון — פרסום קצר שנועד להפצה מהירה.",
+        "imageAlt": "הדפסה של 95 הטענות של לותר"
+      },
+      "en": {
+        "title": "How Luther’s debate spread in print",
+        "text": "Martin Luther wrote 95 theses to invite debate about Church practices. Printers circulated the text, and short pamphlets later argued both for and against his views. Print did not create the religious dispute, but it expanded the audience that encountered it.",
+        "glossary": "Pamphlet — a short publication intended for rapid circulation.",
+        "imageAlt": "A printing of Luther’s Ninety-Five Theses"
+      },
+      "image": "images/printing-08.webp"
+    },
+    {
+      "id": "printing-09",
+      "time": {
+        "he": "1543",
+        "en": "1543 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "הדפוס נותן לקוראים איור משותף לבדיקה",
+        "text": "בספר האנטומיה של וסאליוס הודפסו איורים מפורטים לצד ההסברים. קוראים בערים שונות יכלו להפנות לאותו איור, להשוות אותו לתצפיות שלהם ולהתווכח על הפרטים. הדפוס לא הבטיח שהמידע נכון; הוא שיפר את היכולת לבדוק אותו במשותף.",
+        "glossary": "לוח איור — תמונה מפורטת המלווה חומר כתוב.",
+        "imageAlt": "עמוד השער של ספר האנטומיה של וסאליוס"
+      },
+      "en": {
+        "title": "Print gives readers the same illustration to examine",
+        "text": "Vesalius’s anatomy book printed detailed illustrations alongside explanations. Readers in different cities could refer to the same image, compare it with their own observations and debate the details. Print did not guarantee accuracy, but it made shared scrutiny easier.",
+        "glossary": "Illustration plate — a detailed image accompanying a text.",
+        "imageAlt": "Title page of Vesalius’s anatomy book"
+      },
+      "image": "images/printing-09.webp"
+    },
+    {
+      "id": "printing-10",
+      "time": {
+        "he": "1605–1609",
+        "en": "1605–1609 CE"
+      },
+      "timeGroup": 27,
+      "he": {
+        "title": "מחדשות בכתב יד לעיתון מודפס",
+        "text": "בשטרסבורג החל יוהאן קרולוס להדפיס את ידיעותיו במקום להעתיק אותן ביד למנויים. הפרסום שלו, ״רלאציון״, נחשב לאחד העיתונים המודפסים הראשונים. הפעילות מתועדת משנת 1605; בתמונה נראה עמוד שער ששרד מ־1609. חידוש מרכזי היה ההרגל לפרסם חדשות שוב ושוב, לא רק כשאירע אירוע מיוחד.",
+        "glossary": "כתב עת — פרסום שיוצא בגיליונות חוזרים.",
+        "imageAlt": "עמוד שער של העיתון רלאציון, 1609"
+      },
+      "en": {
+        "title": "From handwritten news to a printed newspaper",
+        "text": "In Strasbourg, Johann Carolus began printing news instead of copying it by hand for subscribers. His Relation is regarded as one of the earliest printed newspapers. The venture is documented from 1605; the image shows a surviving title page from 1609. A key innovation was issuing news regularly rather than only after a special event.",
+        "glossary": "Periodical — a publication issued in successive numbers.",
+        "imageAlt": "Title page of the Relation, 1609"
+      },
+      "image": "images/printing-10.webp"
     }
   ]
 }
