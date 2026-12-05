@@ -201,6 +201,13 @@
       "ready": true,
       "startStation": "national-unifications-01",
       "sections": []
+    },
+    {
+      "he": "האימפריאליזם החדש",
+      "en": "The New Imperialism",
+      "ready": true,
+      "startStation": "new-imperialism-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -7835,6 +7842,258 @@
         "imageAlt": "Map of the Kingdom of Italy after unification"
       },
       "image": "images/national-unifications-12.webp"
+    },
+    {
+      "id": "new-imperialism-01",
+      "time": {
+        "he": "1857–1858",
+        "en": "1857–1858 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "בהודו: מחברה מסחרית לשלטון הכתר",
+        "text": "חברת הודו המזרחית הבריטית התחילה כחברת מסחר ורכשה בהדרגה סמכויות של שלטון בחלקים נרחבים של הודו. מרד של חיילים הודים התרחב והצטרפו אליו גם קבוצות אזרחיות ושליטים מקומיים; אחרים נשארו לצד הבריטים. לאחר דיכוי המרד העביר הפרלמנט את השלטון מן החברה לכתר הבריטי. כך השתנתה צורת השליטה, לא עצם השליטה הזרה.",
+        "glossary": "שלטון הכתר — שלטון המנוהל בשם ממשלת המלוכה במקום בידי חברה מסחרית.",
+        "imageAlt": "הכרזת המלכה ויקטוריה בדבר המעבר לשלטון הכתר בהודו"
+      },
+      "en": {
+        "title": "India: from company rule to Crown rule",
+        "text": "The British East India Company began as a trading firm and gradually acquired governing power over much of India. An uprising by Indian soldiers widened as civilian groups and local rulers joined, while others remained on the British side. After the revolt was suppressed, Parliament transferred rule from the company to the Crown. The form of foreign rule changed, not its existence.",
+        "glossary": "Crown rule — government in the monarch’s name rather than through a trading company.",
+        "imageAlt": "Queen Victoria’s proclamation on the transfer to Crown rule in India"
+      },
+      "image": "images/new-imperialism-01.webp"
+    },
+    {
+      "id": "new-imperialism-02",
+      "time": {
+        "he": "1869–1882",
+        "en": "1869–1882 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "תעלת סואץ: נתיב קצר, מאבק ארוך",
+        "text": "פתיחת תעלת סואץ במצרים קיצרה את דרך הים בין אירופה לאסיה: ספינות לא נדרשו עוד להקיף את אפריקה. לתעלה היה ערך רב לבריטניה, במיוחד בדרך להודו. בריטניה רכשה מניות בחברת התעלה ב־1875 וכבשה את מצרים ב־1882. מסחר, חובות ומאבק פוליטי מקומי היו קשורים זה לזה.",
+        "glossary": "נתיב אסטרטגי — דרך תנועה שמעניקה יתרון כלכלי או מדיני למי ששולט בה.",
+        "imageAlt": "תיאור חנוכת תעלת סואץ בפורט סעיד"
+      },
+      "en": {
+        "title": "The Suez Canal: a shorter route, a longer struggle",
+        "text": "Opening the Suez Canal in Egypt shortened the sea route between Europe and Asia: ships no longer had to sail around Africa. The canal mattered greatly to Britain, especially for its links to India. Britain bought shares in the canal company in 1875 and occupied Egypt in 1882. Trade, debt and local political conflict were intertwined.",
+        "glossary": "Strategic route — a passage whose control provides economic or political advantage.",
+        "imageAlt": "Depiction of the opening of the Suez Canal at Port Said"
+      },
+      "image": "images/new-imperialism-02.webp"
+    },
+    {
+      "id": "new-imperialism-03",
+      "time": {
+        "he": "משנות ה־1870",
+        "en": "From the 1870s"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "מה היה ״חדש״ באימפריאליזם החדש?",
+        "text": "אימפריות ומושבות היו קיימות מאות שנים. בסוף המאה ה־19 הואצה התפשטות המעצמות, במיוחד באפריקה ובאסיה. ממשלות ביקשו שליטה בנמלים ובנתיבים, חומרי גלם, שווקים ויוקרה; לא בכל מקום פעלו אותם מניעים. סיסמאות על ״קִדמה״ שימשו לא פעם להצדיק שליטה שנשענה על היררכיות גזעיות ועל שלילת זכויות.",
+        "glossary": "אימפריאליזם — הרחבת כוח והשפעה של מדינה על עמים ושטחים מעבר לגבולותיה.",
+        "imageAlt": "מפת האימפריה הבריטית משנת 1886, המציגה את נקודת המבט האימפריאלית"
+      },
+      "en": {
+        "title": "What was new about the New Imperialism?",
+        "text": "Empires and colonies had existed for centuries. In the late nineteenth century expansion accelerated, especially in Africa and Asia. Governments sought ports and routes, raw materials, markets and prestige, though motives varied. Rhetoric about “progress” often justified rule based on racial hierarchy and the denial of rights.",
+        "glossary": "Imperialism — extending a state’s power and influence over peoples and territories beyond its borders.",
+        "imageAlt": "An 1886 map of the British Empire presenting an imperial point of view"
+      },
+      "image": "images/new-imperialism-03.webp"
+    },
+    {
+      "id": "new-imperialism-04",
+      "time": {
+        "he": "1884–1885",
+        "en": "1884–1885 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "ועידת ברלין: מי קבע את כללי החלוקה?",
+        "text": "נציגי מעצמות התכנסו בברלין ודנו בכללי מסחר, שיט ותביעות חדשות בחופי אפריקה. לא היו שם נציגים למדינות או לעמים אפריקאיים. הוועידה לא ציירה לבדה את כל גבולות היבשת; כיבושים, הסכמים ותביעות שליטה נמשכו אחריה. היא עזרה לעצב את הכללים שלפיהם התחרו המעצמות.",
+        "glossary": "תביעה טריטוריאלית — טענה לזכות לשלוט בשטח מסוים.",
+        "imageAlt": "איור עיתונאי של ועידת ברלין"
+      },
+      "en": {
+        "title": "The Berlin Conference: who set the rules?",
+        "text": "Representatives of foreign powers met in Berlin to discuss rules for trade, navigation and new claims along African coasts. African states and peoples had no representatives. The conference did not draw all of Africa’s borders; conquests, agreements and claims continued afterward. It helped set the rules under which foreign powers competed.",
+        "glossary": "Territorial claim — an assertion of the right to govern a particular area.",
+        "imageAlt": "Press illustration of the Berlin Conference"
+      },
+      "image": "images/new-imperialism-04.webp"
+    },
+    {
+      "id": "new-imperialism-05",
+      "time": {
+        "he": "1885–1908",
+        "en": "1885–1908 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "קונגו: עושר למעצמה, כפייה לתושבים",
+        "text": "מדינת קונגו החופשית הייתה בשליטתו האישית של לאופולד השני, מלך בלגיה. הוא וממשלו העניקו לחברות זכויות להפיק משאבים, ובהם גומי ושנהב, תוך כפיית עבודה ואלימות כלפי התושבים. קונגולזים התנגדו לשלטון, ועדויות על המתרחש עוררו גם לחץ בינלאומי. ב־1908 עברה קונגו לשלטון בלגיה, אך לא קיבלה עצמאות.",
+        "glossary": "זיכיון — זכות שמעניק השלטון לחברה או לאדם לנצל משאב או לפעול בתחום מסוים.",
+        "imageAlt": "תיעוד קולוניאלי מתקופת סחר הגומי בקונגו"
+      },
+      "en": {
+        "title": "Congo: wealth for the empire, coercion for residents",
+        "text": "The Congo Free State was under the personal rule of Leopold II, king of Belgium. Its administration granted companies rights to extract resources, including rubber and ivory, relying on forced labor and violence against residents. Congolese people resisted, and accounts of abuses also generated international pressure. In 1908 rule passed to Belgium, not to an independent Congo.",
+        "glossary": "Concession — a right granted to a company or individual to exploit a resource or operate in a specified area.",
+        "imageAlt": "A colonial-era image from the rubber trade in Congo"
+      },
+      "image": "images/new-imperialism-05.webp"
+    },
+    {
+      "id": "new-imperialism-06",
+      "time": {
+        "he": "1887–1893",
+        "en": "1887–1893 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "הודו־סין: מושבה, מדינות חסות והתנגדות",
+        "text": "צרפת הקימה את האיחוד של הודו־סין ובו שילבה יחידות מנהל שונות בשטחי וייטנאם וקמבודיה. לאוס צורפה בהמשך. בחלק מן האזורים נשארו מוסדות מקומיים, אבל צרפת שלטה בהחלטות מרכזיות. וייטנאמים התנגדו בדרכים שונות, ובהן תמיכה בתנועה להשבת סמכותו של הקיסר ומאוחר יותר פעילות למען רפורמה לאומית.",
+        "glossary": "מדינת חסות — שטח ששומר על מוסדות מקומיים מסוימים, אך כפוף למעצמה בהחלטות מרכזיות.",
+        "imageAlt": "מפה מן התקופה הקולוניאלית של הודו־סין"
+      },
+      "en": {
+        "title": "Indochina: colony, protectorates and resistance",
+        "text": "France established the Indochinese Union, combining different administrative units in what are now Vietnam and Cambodia. Laos was added later. Local institutions remained in some areas, but France controlled major decisions. Vietnamese resistance took various forms, including a movement to restore the emperor’s authority and later campaigns for national reform.",
+        "glossary": "Protectorate — a territory retaining some local institutions while a foreign power controls major decisions.",
+        "imageAlt": "A map of Indochina from the colonial era"
+      },
+      "image": "images/new-imperialism-06.webp"
+    },
+    {
+      "id": "new-imperialism-07",
+      "time": {
+        "he": "1894–1895",
+        "en": "1894–1895 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "יפן נעשית מעצמה אימפריאלית",
+        "text": "המאבק על ההשפעה בקוריאה הביא למלחמה בין יפן לסין של שושלת צ׳ינג. בחוזה שימונוסקי העבירה סין את טאיוואן ליפן וויתרה על מעמדה המסורתי בקוריאה. תושבי טאיוואן לא היו צד להסכם, וחלקם התנגדו לשלטון החדש. כך נעשתה יפן, שבעצמה התמודדה עם לחצים מבחוץ, למעצמה קולוניאלית.",
+        "glossary": "סיפוח — צירוף שטח למדינה אחרת והחלת שלטונה עליו.",
+        "imageAlt": "תיאור אמנותי של חתימת חוזה שימונוסקי"
+      },
+      "en": {
+        "title": "Japan becomes an imperial power",
+        "text": "Competition for influence in Korea led to war between Japan and Qing China. Under the Treaty of Shimonoseki China ceded Taiwan to Japan and gave up its traditional position in Korea. Taiwan’s inhabitants were not parties to the agreement, and some resisted Japanese rule. Japan, itself once under outside pressure, had become a colonial power.",
+        "glossary": "Annexation — incorporating a territory into another state and extending its rule over it.",
+        "imageAlt": "Artistic depiction of the signing of the Treaty of Shimonoseki"
+      },
+      "image": "images/new-imperialism-07.webp"
+    },
+    {
+      "id": "new-imperialism-08",
+      "time": {
+        "he": "1896",
+        "en": "1896 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "אתיופיה שומרת על עצמאותה",
+        "text": "איטליה טענה שחוזה עם אתיופיה מאפשר לה לנהל את יחסי החוץ של האתיופים; מנליק השני דחה את הפרשנות הזאת. באדווה ניצחה אתיופיה את איטליה, ולבסוף איטליה הכירה בעצמאותה. ההישג מראה שתוצאות המאבקים באפריקה לא נקבעו רק בבירות אירופה, ושדיפלומטיה והתארגנות מקומית יכלו לשנות אותן.",
+        "glossary": "ריבונות — הסמכות של מדינה לקבל בעצמה החלטות על שלטונה ויחסי החוץ שלה.",
+        "imageAlt": "דיוקן קיסר אתיופיה מנליק השני"
+      },
+      "en": {
+        "title": "Ethiopia preserves its independence",
+        "text": "Italy claimed that a treaty allowed it to control Ethiopia’s foreign relations; Menelik II rejected that interpretation. Ethiopia defeated Italy at Adwa, and Italy eventually recognized its independence. The outcome shows that African struggles were not decided solely in European capitals and that local organization and diplomacy could change them.",
+        "glossary": "Sovereignty — a state’s authority to decide its own government and foreign relations.",
+        "imageAlt": "Portrait of Emperor Menelik II of Ethiopia"
+      },
+      "image": "images/new-imperialism-08.webp"
+    },
+    {
+      "id": "new-imperialism-09",
+      "time": {
+        "he": "1898–1902",
+        "en": "1898–1902 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "הפיליפינים: עצמאות מוכרזת, שלטון זר נמשך",
+        "text": "מנהיגים פיליפינים הכריזו על עצמאות מספרד ב־1898 והקימו רפובליקה. באותה שנה העבירה ספרד את תביעתה לשלוט באיים לארצות הברית, שלא הכירה ברפובליקה. מלחמה פרצה בין הכוחות הפיליפיניים לאמריקאיים, וארצות הברית ביססה שלטון קולוניאלי. כך נראית אותה תקופה אחרת כשמתחילים לספר אותה במנילה ולא בוושינגטון.",
+        "glossary": "הכרזת עצמאות — הצהרה על הקמת שלטון עצמי, שאינה מבטיחה הכרה בינלאומית.",
+        "imageAlt": "תצלום של קונגרס מאלולוס, מראשית הרפובליקה הפיליפינית"
+      },
+      "en": {
+        "title": "The Philippines: independence declared, foreign rule continues",
+        "text": "Filipino leaders declared independence from Spain in 1898 and established a republic. That same year Spain transferred its claim to the islands to the United States, which did not recognize the republic. War followed between Filipino and American forces, and the United States established colonial rule. The period looks different when the story starts in Manila rather than Washington.",
+        "glossary": "Declaration of independence — an assertion of self-government that does not guarantee international recognition.",
+        "imageAlt": "Photograph of the Malolos Congress, which helped establish the Philippine Republic"
+      },
+      "image": "images/new-imperialism-09.webp"
+    },
+    {
+      "id": "new-imperialism-10",
+      "time": {
+        "he": "1898–1901",
+        "en": "1898–1901 CE"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "סין: לא מושבה אחת, אלא מוקדי שליטה זרים",
+        "text": "מעצמות שונות כפו על שושלת צ׳ינג זכויות מסחר, חכירות והשפעה באזורים מסוימים. ארצות הברית הציעה את מדיניות ״הדלת הפתוחה״ כדי להבטיח גישה מסחרית למעצמות בלי חלוקה מלאה של סין. השלטון הסיני נשאר קיים, אבל יכולתו לקבוע לבדו את תנאי המסחר והשליטה בשטחים מסוימים הוגבלה.",
+        "glossary": "אזור השפעה — אזור שבו למעצמה זרה כוח מיוחד בלי סיפוח מלא בהכרח.",
+        "imageAlt": "קריקטורה צרפתית מ־1898 המציגה את סין כעוגה שהמעצמות מבקשות לחלק"
+      },
+      "en": {
+        "title": "China: not one colony, but multiple centers of foreign influence",
+        "text": "Foreign powers imposed trading privileges, leases and spheres of influence on Qing China. The United States proposed the Open Door policy to secure foreign commercial access without partitioning China outright. The Chinese state endured, but its ability to set terms of trade and control some places independently was curtailed.",
+        "glossary": "Sphere of influence — an area where a foreign power holds special leverage without necessarily annexing it.",
+        "imageAlt": "An 1898 French cartoon depicting China as a cake the powers want to divide"
+      },
+      "image": "images/new-imperialism-10.webp"
+    },
+    {
+      "id": "new-imperialism-11",
+      "time": {
+        "he": "1905 ואילך",
+        "en": "1905 onward"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "בבנגל: התנגדות דרך השוק ובתי הספר",
+        "text": "כשבריטניה חילקה את מחוז בנגל, רבים התנגדו, אף שלא כל תושבי המחוז ראו את החלוקה באותה דרך. תנועת סוואדשי קידמה קנייה מתוצרת מקומית, חרם על סחורות בריטיות ויוזמות חינוך עצמאיות. המקרה מראה שהתנגדות לאימפריה לא הייתה תמיד מלחמה: גם מה שקנו, ייצרו ולימדו נעשה פוליטי.",
+        "glossary": "סוואדשי — עידוד שימוש וייצור מקומיים כאמצעי להתארגנות נגד שלטון קולוניאלי.",
+        "imageAlt": "דיוקנאות של שלושה ממנהיגי ההתארגנות הלאומית בהודו, שכונו לאל–באל–פאל"
+      },
+      "en": {
+        "title": "Bengal: resistance through markets and schools",
+        "text": "When Britain partitioned Bengal, many opposed the decision, though residents did not all view it in the same way. The Swadeshi movement promoted local goods, boycotts of British products and independent educational initiatives. Resistance to empire was not always war: choices about what to buy, make and teach became political.",
+        "glossary": "Swadeshi — the promotion of local production and consumption as a form of anti-colonial organizing.",
+        "imageAlt": "Portraits of Indian nationalist leaders collectively known as Lal–Bal–Pal"
+      },
+      "image": "images/new-imperialism-11.webp"
+    },
+    {
+      "id": "new-imperialism-12",
+      "time": {
+        "he": "סביב 1914",
+        "en": "c. 1914"
+      },
+      "timeGroup": 38,
+      "he": {
+        "title": "מפת האימפריות לא מראה מי הסכים לשלטון",
+        "text": "ערב מלחמת העולם הראשונה הייתה רוב אפריקה נתונה לצורות שונות של שלטון אירופי; אתיופיה וליבריה היו יוצאות דופן חשובות. קווי הגבול במפה מסתירים את ההבדל בין שטח שמעצמה תבעה לבין יכולתה לשלוט בו. הם גם אינם מראים התנגדות, הסכמים מקומיים או קהילות שחיו משני צדי גבול חדש.",
+        "glossary": "שלטון קולוניאלי — שליטה זרה שמגבילה את היכולת של תושבי המקום לקבוע את חוקיהם ומדיניותם.",
+        "imageAlt": "מפה המציגה את חלוקת אפריקה בין מעצמות סביב 1914"
+      },
+      "en": {
+        "title": "The imperial map does not show who consented",
+        "text": "On the eve of the First World War, most of Africa was under some form of European rule; Ethiopia and Liberia were important exceptions. Lines on the map obscure the difference between a power claiming territory and actually controlling it. They also fail to show resistance, local agreements or communities split across a new border.",
+        "glossary": "Colonial rule — foreign government that limits local people’s power to determine their laws and policies.",
+        "imageAlt": "Map showing the division of Africa among foreign powers around 1914"
+      },
+      "image": "images/new-imperialism-12.webp"
     }
   ]
 }
