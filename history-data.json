@@ -2635,14 +2635,16 @@
       "he": {
         "title": "ייסוד רומא — רומולוס ורמוס",
         "text": "לפי האגדה הרומית, התאומים רומולוס ורמוס ניצלו בינקותם, ורומולוס ייסד את העיר רומא. ארכאולוגיה מצביעה על יישובים קדומים באזור, אך האגדה אינה תיעוד היסטורי.",
-        "glossary": "גבעת הפלטין ונהר הטיבר היו מוקדים בהתפתחות היישוב; התאריך 753 לפנה״ס הוא מסורתי."
+        "glossary": "גבעת הפלטין ונהר הטיבר היו מוקדים בהתפתחות היישוב; התאריך 753 לפנה״ס הוא מסורתי.",
+        "imageAlt": "פסל הזאבה עם רומולוס ורמוס"
       },
       "en": {
         "title": "Founding Rome — Romulus and Remus",
         "text": "Roman legend tells of twins Romulus and Remus and credits Romulus with founding Rome. Archaeology shows early settlements in the area, but the legend is not a historical record.",
-        "glossary": "The Palatine Hill and Tiber River were central to early settlement; 753 BCE is a traditional date."
+        "glossary": "The Palatine Hill and Tiber River were central to early settlement; 753 BCE is a traditional date.",
+        "imageAlt": "Sculpture of the she-wolf with Romulus and Remus"
       },
-      "image": null
+      "image": "images/rome-01.webp"
     },
     {
       "id": "rome-02",
@@ -9695,15 +9697,15 @@
         "title": "ראשית התפרקות האימפריות",
         "text": "מלחמת העולם השנייה החלישה את המעצמות האירופיות וחיזקה תנועות עצמאות במושבות.",
         "glossary": "דה־קולוניזציה — סיום השלטון הקולוניאלי",
-        "imageAlt": "איור סכמטי: ראשית התפרקות האימפריות"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): ראשית התפרקות האימפריות"
       },
       "en": {
         "title": "The decline of empires",
         "text": "World War II weakened European powers and strengthened independence movements in their colonies.",
         "glossary": "Decolonization — the ending of colonial rule",
-        "imageAlt": "Schematic illustration: The decline of empires"
+        "imageAlt": "Illustration (not an archival photograph): The decline of empires"
       },
-      "image": "images/decolon-01.svg"
+      "image": "images/decolon-01.webp"
     },
     {
       "id": "decolon-02",
@@ -9716,15 +9718,15 @@
         "title": "עצמאות הודו ופקיסטן",
         "text": "השלטון הבריטי הסתיים ותת־היבשת חולקה להודו ולפקיסטן. החלוקה לוותה באלימות ובהגירה המונית.",
         "glossary": "חלוקה — פיצול שטח לישויות מדיניות",
-        "imageAlt": "איור סכמטי: עצמאות הודו ופקיסטן"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות הודו ופקיסטן"
       },
       "en": {
         "title": "Independence of India and Pakistan",
         "text": "British rule ended and the subcontinent was partitioned into India and Pakistan. Violence and mass migration accompanied partition.",
         "glossary": "Partition — division of territory into political entities",
-        "imageAlt": "Schematic illustration: Independence of India and Pakistan"
+        "imageAlt": "Illustration (not an archival photograph): Independence of India and Pakistan"
       },
-      "image": "images/decolon-02.svg"
+      "image": "images/decolon-02.webp"
     },
     {
       "id": "decolon-03",
@@ -9737,15 +9739,15 @@
         "title": "עצמאות בורמה וציילון",
         "text": "בורמה וציילון קיבלו עצמאות מבריטניה. כיום הן נקראות מיאנמר וסרי לנקה.",
         "glossary": "ריבונות — סמכות של מדינה לנהל את ענייניה",
-        "imageAlt": "איור סכמטי: עצמאות בורמה וציילון"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות בורמה וציילון"
       },
       "en": {
         "title": "Independence of Burma and Ceylon",
         "text": "Burma and Ceylon gained independence from Britain. They are now known as Myanmar and Sri Lanka.",
         "glossary": "Sovereignty — a state's authority to govern itself",
-        "imageAlt": "Schematic illustration: Independence of Burma and Ceylon"
+        "imageAlt": "Illustration (not an archival photograph): Independence of Burma and Ceylon"
       },
-      "image": "images/decolon-03.svg"
+      "image": "images/decolon-03.webp"
     },
     {
       "id": "decolon-04",
@@ -9758,15 +9760,15 @@
         "title": "עצמאות אינדונזיה",
         "text": "אחרי הכרזת העצמאות ב־1945 ומאבק ממושך, הולנד העבירה את הריבונות לאינדונזיה ב־1949.",
         "glossary": "הכרה מדינית — קבלת מעמדה של מדינה",
-        "imageAlt": "איור סכמטי: עצמאות אינדונזיה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות אינדונזיה"
       },
       "en": {
         "title": "Indonesian independence",
         "text": "Following the 1945 declaration and a prolonged struggle, the Netherlands transferred sovereignty to Indonesia in 1949.",
         "glossary": "Recognition — acceptance of a state's political status",
-        "imageAlt": "Schematic illustration: Indonesian independence"
+        "imageAlt": "Illustration (not an archival photograph): Indonesian independence"
       },
-      "image": "images/decolon-04.svg"
+      "image": "images/decolon-04.webp"
     },
     {
       "id": "decolon-05",
@@ -9779,15 +9781,15 @@
         "title": "סיום השלטון הצרפתי בהודו־סין",
         "text": "הסכמי ז׳נבה סיימו את המלחמה בין צרפת לכוחות העצמאות בווייטנאם וקבעו חלוקה זמנית של וייטנאם.",
         "glossary": "הסכם בין־לאומי — התחייבות מוסכמת בין צדדים",
-        "imageAlt": "איור סכמטי: סיום השלטון הצרפתי בהודו־סין"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): סיום השלטון הצרפתי בהודו־סין"
       },
       "en": {
         "title": "End of French rule in Indochina",
         "text": "The Geneva agreements ended the war between France and Vietnamese independence forces and established a temporary division of Vietnam.",
         "glossary": "International agreement — a negotiated commitment between parties",
-        "imageAlt": "Schematic illustration: End of French rule in Indochina"
+        "imageAlt": "Illustration (not an archival photograph): End of French rule in Indochina"
       },
-      "image": "images/decolon-05.svg"
+      "image": "images/decolon-05.webp"
     },
     {
       "id": "decolon-06",
@@ -9800,15 +9802,15 @@
         "title": "ועידת בנדונג",
         "text": "נציגי מדינות אסיה ואפריקה נפגשו באינדונזיה וקידמו שיתוף פעולה והתנגדות לקולוניאליזם.",
         "glossary": "אי־הזדהות — הימנעות מהצטרפות לגושי המעצמות",
-        "imageAlt": "איור סכמטי: ועידת בנדונג"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): ועידת בנדונג"
       },
       "en": {
         "title": "Bandung Conference",
         "text": "Asian and African states met in Indonesia to promote cooperation and oppose colonialism.",
         "glossary": "Non-alignment — avoiding alignment with major power blocs",
-        "imageAlt": "Schematic illustration: Bandung Conference"
+        "imageAlt": "Illustration (not an archival photograph): Bandung Conference"
       },
-      "image": "images/decolon-06.svg"
+      "image": "images/decolon-06.webp"
     },
     {
       "id": "decolon-07",
@@ -9821,15 +9823,15 @@
         "title": "משבר סואץ",
         "text": "מצרים הלאימה את תעלת סואץ. העימות הבין־לאומי שבא בעקבות זאת המחיש את היחלשות השפעתן של בריטניה וצרפת.",
         "glossary": "הלאמה — העברת נכס לבעלות המדינה",
-        "imageAlt": "איור סכמטי: משבר סואץ"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): משבר סואץ"
       },
       "en": {
         "title": "Suez Crisis",
         "text": "Egypt nationalized the Suez Canal. The ensuing international crisis demonstrated the declining influence of Britain and France.",
         "glossary": "Nationalization — transfer of an asset to state ownership",
-        "imageAlt": "Schematic illustration: Suez Crisis"
+        "imageAlt": "Illustration (not an archival photograph): Suez Crisis"
       },
-      "image": "images/decolon-07.svg"
+      "image": "images/decolon-07.webp"
     },
     {
       "id": "decolon-08",
@@ -9842,15 +9844,15 @@
         "title": "עצמאות גאנה",
         "text": "גאנה קיבלה עצמאות מבריטניה בהנהגת קוואמה נקרומה והפכה לסמל לתנועות עצמאות באפריקה.",
         "glossary": "לאומיות — שאיפה להגדרה עצמית של עם",
-        "imageAlt": "איור סכמטי: עצמאות גאנה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות גאנה"
       },
       "en": {
         "title": "Ghanaian independence",
         "text": "Ghana gained independence from Britain under Kwame Nkrumah and became a symbol for African independence movements.",
         "glossary": "Nationalism — aspiration to national self-determination",
-        "imageAlt": "Schematic illustration: Ghanaian independence"
+        "imageAlt": "Illustration (not an archival photograph): Ghanaian independence"
       },
-      "image": "images/decolon-08.svg"
+      "image": "images/decolon-08.webp"
     },
     {
       "id": "decolon-09",
@@ -9863,15 +9865,15 @@
         "title": "שנת אפריקה",
         "text": "17 מדינות אפריקאיות קיבלו עצמאות בשנה אחת. רבות ירשו גבולות ומוסדות שנקבעו בתקופה הקולוניאלית.",
         "glossary": "גבול קולוניאלי — גבול שנקבע בתקופת שלטון זר",
-        "imageAlt": "איור סכמטי: שנת אפריקה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): שנת אפריקה"
       },
       "en": {
         "title": "Year of Africa",
         "text": "Seventeen African countries gained independence in one year. Many inherited borders and institutions established under colonial rule.",
         "glossary": "Colonial border — a boundary established under foreign rule",
-        "imageAlt": "Schematic illustration: Year of Africa"
+        "imageAlt": "Illustration (not an archival photograph): Year of Africa"
       },
-      "image": "images/decolon-09.svg"
+      "image": "images/decolon-09.webp"
     },
     {
       "id": "decolon-10",
@@ -9884,15 +9886,15 @@
         "title": "עצמאות אלג׳יריה",
         "text": "לאחר מלחמה ממושכת והסכמי אוויאן קיבלה אלג׳יריה עצמאות מצרפת.",
         "glossary": "הגדרה עצמית — זכותו של עם לקבוע את מעמדו המדיני",
-        "imageAlt": "איור סכמטי: עצמאות אלג׳יריה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות אלג׳יריה"
       },
       "en": {
         "title": "Algerian independence",
         "text": "After a prolonged war and the Évian Accords, Algeria gained independence from France.",
         "glossary": "Self-determination — a people's right to determine its political status",
-        "imageAlt": "Schematic illustration: Algerian independence"
+        "imageAlt": "Illustration (not an archival photograph): Algerian independence"
       },
-      "image": "images/decolon-10.svg"
+      "image": "images/decolon-10.webp"
     },
     {
       "id": "decolon-11",
@@ -9905,15 +9907,15 @@
         "title": "התפרקות האימפריה הפורטוגלית באפריקה",
         "text": "אנגולה ומוזמביק קיבלו עצמאות לאחר שינוי המשטר בפורטוגל ומאבקים ממושכים. העצמאות לא הביאה מיד ליציבות.",
         "glossary": "מעבר שלטוני — החלפת מערכת השלטון",
-        "imageAlt": "איור סכמטי: התפרקות האימפריה הפורטוגלית באפריקה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): התפרקות האימפריה הפורטוגלית באפריקה"
       },
       "en": {
         "title": "End of Portugal's African empire",
         "text": "Angola and Mozambique gained independence following regime change in Portugal and prolonged struggles. Independence did not immediately bring stability.",
         "glossary": "Political transition — a change in the system of government",
-        "imageAlt": "Schematic illustration: End of Portugal's African empire"
+        "imageAlt": "Illustration (not an archival photograph): End of Portugal's African empire"
       },
-      "image": "images/decolon-11.svg"
+      "image": "images/decolon-11.webp"
     },
     {
       "id": "decolon-12",
@@ -9926,15 +9928,15 @@
         "title": "סיום האפרטהייד בדרום אפריקה",
         "text": "בבחירות הדמוקרטיות הראשונות שבהן השתתפו בני כל הקבוצות הגזעיות נבחר נלסון מנדלה לנשיא. זה היה סיום משטר האפרטהייד, ולא מועד עצמאותה של המדינה.",
         "glossary": "אפרטהייד — משטר של הפרדה ואפליה גזעית ממוסדת",
-        "imageAlt": "איור סכמטי: סיום האפרטהייד בדרום אפריקה"
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): סיום האפרטהייד בדרום אפריקה"
       },
       "en": {
         "title": "End of apartheid in South Africa",
         "text": "Nelson Mandela became president following the first democratic elections open to all racial groups. This marked the end of apartheid, not the country's independence.",
         "glossary": "Apartheid — institutionalized racial segregation and discrimination",
-        "imageAlt": "Schematic illustration: End of apartheid in South Africa"
+        "imageAlt": "Illustration (not an archival photograph): End of apartheid in South Africa"
       },
-      "image": "images/decolon-12.svg"
+      "image": "images/decolon-12.webp"
     },
     {
       "id": "tech20-01",

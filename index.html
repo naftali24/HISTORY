@@ -125,7 +125,8 @@ main{padding:7px;overflow:hidden;display:flex;flex-direction:column}
 <div id="periodList"></div>
 <button type="button" id="closePeriods"></button>
 </div></div>
-<script type="application/json" id="offline-data">{
+<script type="application/json" id="offline-data">
+{
   "periods": [
     {
       "he": "המפץ הגדול עד היווצרות החיים",
@@ -369,6 +370,20 @@ main{padding:7px;overflow:hidden;display:flex;flex-direction:column}
       "en": "The Second World War, Part 2: Turning point and aftermath",
       "ready": true,
       "startStation": "wwii-13",
+      "sections": []
+    },
+    {
+      "he": "המלחמה הקרה",
+      "en": "The Cold War",
+      "ready": true,
+      "startStation": "coldwar-01",
+      "sections": []
+    },
+    {
+      "he": "סיום הקולוניאליזם ועצמאות העמים",
+      "en": "Decolonization and independence",
+      "ready": true,
+      "startStation": "decolon-01",
       "sections": []
     }
   ],
@@ -2720,14 +2735,16 @@ main{padding:7px;overflow:hidden;display:flex;flex-direction:column}
       "he": {
         "title": "ייסוד רומא — רומולוס ורמוס",
         "text": "לפי האגדה הרומית, התאומים רומולוס ורמוס ניצלו בינקותם, ורומולוס ייסד את העיר רומא. ארכאולוגיה מצביעה על יישובים קדומים באזור, אך האגדה אינה תיעוד היסטורי.",
-        "glossary": "גבעת הפלטין ונהר הטיבר היו מוקדים בהתפתחות היישוב; התאריך 753 לפנה״ס הוא מסורתי."
+        "glossary": "גבעת הפלטין ונהר הטיבר היו מוקדים בהתפתחות היישוב; התאריך 753 לפנה״ס הוא מסורתי.",
+        "imageAlt": "פסל הזאבה עם רומולוס ורמוס"
       },
       "en": {
         "title": "Founding Rome — Romulus and Remus",
         "text": "Roman legend tells of twins Romulus and Remus and credits Romulus with founding Rome. Archaeology shows early settlements in the area, but the legend is not a historical record.",
-        "glossary": "The Palatine Hill and Tiber River were central to early settlement; 753 BCE is a traditional date."
+        "glossary": "The Palatine Hill and Tiber River were central to early settlement; 753 BCE is a traditional date.",
+        "imageAlt": "Sculpture of the she-wolf with Romulus and Remus"
       },
-      "image": null
+      "image": "images/rome-01.webp"
     },
     {
       "id": "rome-02",
@@ -9516,9 +9533,514 @@ main{padding:7px;overflow:hidden;display:flex;flex-direction:column}
         "imageAlt": "Relief personnel and refugees in the Eschwege displaced persons camp in Germany"
       },
       "image": "images/wwii-24.webp"
+    },
+    {
+      "id": "coldwar-01",
+      "time": {
+        "he": "1945–1947",
+        "en": "1945–1947"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "העולם מתחלק לשני גושים",
+        "text": "לאחר המלחמה התגברה היריבות בין ארצות הברית לברית המועצות. אירופה נחלקה בהדרגה לגושים פוליטיים וכלכליים.",
+        "glossary": "גוש — קבוצת מדינות בעלות אינטרסים משותפים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The world divides into two blocs",
+        "text": "After the war, rivalry between the United States and Soviet Union intensified. Europe gradually divided into political and economic blocs.",
+        "glossary": "Bloc — a group of states with shared interests",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-01.webp"
+    },
+    {
+      "id": "coldwar-02",
+      "time": {
+        "he": "1947",
+        "en": "1947"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "דוקטרינת טרומן",
+        "text": "ארצות הברית התחייבה לסייע למדינות שהתמודדו עם לחץ קומוניסטי, תחילה ליוון ולטורקיה. כך התגבשה מדיניות הבלימה.",
+        "glossary": "בלימה — ניסיון להגביל את התפשטות היריב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Truman Doctrine",
+        "text": "The United States pledged support to countries facing communist pressure, initially Greece and Turkey. This helped shape containment policy.",
+        "glossary": "Containment — limiting an adversary’s expansion",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-02.webp"
+    },
+    {
+      "id": "coldwar-03",
+      "time": {
+        "he": "1948",
+        "en": "1948"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "תוכנית מרשל",
+        "text": "ארצות הברית העניקה סיוע כלכלי לשיקום אירופה. הסיוע תרם להתאוששות מערב אירופה וחיזק את קשריה עם ארצות הברית.",
+        "glossary": "סיוע כלכלי — משאבים לשיקום ולפיתוח",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Marshall Plan",
+        "text": "The United States provided economic aid to rebuild Europe. It supported Western European recovery and strengthened transatlantic ties.",
+        "glossary": "Economic aid — resources for recovery and development",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-03.webp"
+    },
+    {
+      "id": "coldwar-04",
+      "time": {
+        "he": "1948–1949",
+        "en": "1948–1949"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המצור על ברלין",
+        "text": "ברית המועצות חסמה את דרכי הגישה היבשתיות למערב ברלין. מעצמות המערב סיפקו לתושבים מזון ודלק באמצעות רכבת אווירית.",
+        "glossary": "רכבת אווירית — אספקה באמצעות מטוסים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Berlin blockade",
+        "text": "The Soviet Union blocked land access to West Berlin. Western powers supplied residents with food and fuel by air.",
+        "glossary": "Airlift — delivery of supplies by aircraft",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-04.webp"
+    },
+    {
+      "id": "coldwar-05",
+      "time": {
+        "he": "1949–1955",
+        "en": "1949–1955"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "נאט״ו וברית ורשה",
+        "text": "נאט״ו נוסדה ב־1949 כברית הגנה מערבית. ב־1955 הוקמה ברית ורשה בהנהגת ברית המועצות.",
+        "glossary": "ברית הגנה — הסכם לשיתוף פעולה ביטחוני",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "NATO and the Warsaw Pact",
+        "text": "NATO was founded in 1949 as a Western defense alliance. The Soviet-led Warsaw Pact followed in 1955.",
+        "glossary": "Defense alliance — an agreement for security cooperation",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-05.webp"
+    },
+    {
+      "id": "coldwar-06",
+      "time": {
+        "he": "1949",
+        "en": "1949"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המהפכה הקומוניסטית בסין",
+        "text": "הקומוניסטים בהנהגת מאו דזה־דונג ניצחו במלחמת האזרחים והקימו את הרפובליקה העממית של סין. הממשלה הלאומנית נסוגה לטייוואן.",
+        "glossary": "מלחמת אזרחים — מלחמה בין קבוצות בתוך מדינה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Communist revolution in China",
+        "text": "Communists led by Mao Zedong won the civil war and founded the People’s Republic of China. The Nationalist government withdrew to Taiwan.",
+        "glossary": "Civil war — war between groups within a country",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-06.webp"
+    },
+    {
+      "id": "coldwar-07",
+      "time": {
+        "he": "1950–1953",
+        "en": "1950–1953"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "מלחמת קוריאה",
+        "text": "קוריאה הצפונית והדרומית נלחמו זו בזו, תוך מעורבות של כוחות זרים. הסכם שביתת הנשק הותיר את חצי האי מחולק.",
+        "glossary": "שביתת נשק — הסכם להפסקת לחימה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Korean War",
+        "text": "North and South Korea fought with foreign military involvement. An armistice left the peninsula divided.",
+        "glossary": "Armistice — an agreement to stop fighting",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-07.webp"
+    },
+    {
+      "id": "coldwar-08",
+      "time": {
+        "he": "1957–1969",
+        "en": "1957–1969"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המרוץ לחלל",
+        "text": "ברית המועצות שיגרה את ספוטניק ב־1957 ואת האדם הראשון לחלל ב־1961. ב־1969 נחתו אסטרונאוטים אמריקאים על הירח.",
+        "glossary": "לוויין — גוף המקיף גוף אחר בחלל",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Space race",
+        "text": "The Soviet Union launched Sputnik in 1957 and the first human into space in 1961. American astronauts landed on the Moon in 1969.",
+        "glossary": "Satellite — an object orbiting another body in space",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-08.webp"
+    },
+    {
+      "id": "coldwar-09",
+      "time": {
+        "he": "1961",
+        "en": "1961"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "הקמת חומת ברלין",
+        "text": "מזרח גרמניה הקימה חומה כדי לעצור את המעבר למערב ברלין. החומה הפרידה משפחות והפכה לסמל של חלוקת אירופה.",
+        "glossary": "מסך הברזל — כינוי לחלוקה בין מזרח אירופה למערבה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Berlin Wall",
+        "text": "East Germany built a wall to stop movement into West Berlin. It separated families and became a symbol of Europe’s division.",
+        "glossary": "Iron Curtain — a term for the division between Eastern and Western Europe",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-09.webp"
+    },
+    {
+      "id": "coldwar-10",
+      "time": {
+        "he": "1962",
+        "en": "1962"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "משבר הטילים בקובה",
+        "text": "הצבת טילים סובייטיים בקובה יצרה עימות חריף בין המעצמות. המשבר הסתיים בהסכמות דיפלומטיות ומנע הידרדרות למלחמה גרעינית.",
+        "glossary": "דיפלומטיה — ניהול יחסים באמצעות משא ומתן",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Cuban Missile Crisis",
+        "text": "Soviet missile deployment in Cuba triggered a severe confrontation. Diplomatic agreements ended the crisis and averted escalation into nuclear war.",
+        "glossary": "Diplomacy — managing relations through negotiation",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-10.webp"
+    },
+    {
+      "id": "coldwar-11",
+      "time": {
+        "he": "1955–1975",
+        "en": "1955–1975"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "מלחמת וייטנאם",
+        "text": "המאבק בין צפון וייטנאם הקומוניסטית לדרום התרחב עם מעורבות אמריקאית. ב־1975 ניצח הצפון, וב־1976 אוחדה המדינה רשמית.",
+        "glossary": "מלחמת שליחים — עימות שבו מעצמות תומכות בצדדים יריבים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Vietnam War",
+        "text": "The conflict between communist North Vietnam and the South expanded with American involvement. The North won in 1975, and the country formally reunited in 1976.",
+        "glossary": "Proxy war — conflict in which major powers support opposing sides",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-11.webp"
+    },
+    {
+      "id": "coldwar-12",
+      "time": {
+        "he": "1989–1991",
+        "en": "1989–1991"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "נפילת החומה והתפרקות ברית המועצות",
+        "text": "מחאות ורפורמות ערערו את המשטרים הקומוניסטיים במזרח אירופה. חומת ברלין נפתחה ב־1989 וברית המועצות התפרקה ב־1991.",
+        "glossary": "רפורמה — שינוי במערכת קיימת",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Fall of the Wall and dissolution of the Soviet Union",
+        "text": "Protests and reforms undermined communist regimes in Eastern Europe. The Berlin Wall opened in 1989 and the Soviet Union dissolved in 1991.",
+        "glossary": "Reform — change to an existing system",
+        "imageAlt": ""
+      },
+      "image": "images/coldwar-12.webp"
+    },
+    {
+      "id": "decolon-01",
+      "time": {
+        "he": "1945",
+        "en": "1945"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "ראשית התפרקות האימפריות",
+        "text": "מלחמת העולם השנייה החלישה את המעצמות האירופיות וחיזקה תנועות עצמאות במושבות.",
+        "glossary": "דה־קולוניזציה — סיום השלטון הקולוניאלי",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): ראשית התפרקות האימפריות"
+      },
+      "en": {
+        "title": "The decline of empires",
+        "text": "World War II weakened European powers and strengthened independence movements in their colonies.",
+        "glossary": "Decolonization — the ending of colonial rule",
+        "imageAlt": "Illustration (not an archival photograph): The decline of empires"
+      },
+      "image": "images/decolon-01.webp"
+    },
+    {
+      "id": "decolon-02",
+      "time": {
+        "he": "1947",
+        "en": "1947"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות הודו ופקיסטן",
+        "text": "השלטון הבריטי הסתיים ותת־היבשת חולקה להודו ולפקיסטן. החלוקה לוותה באלימות ובהגירה המונית.",
+        "glossary": "חלוקה — פיצול שטח לישויות מדיניות",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות הודו ופקיסטן"
+      },
+      "en": {
+        "title": "Independence of India and Pakistan",
+        "text": "British rule ended and the subcontinent was partitioned into India and Pakistan. Violence and mass migration accompanied partition.",
+        "glossary": "Partition — division of territory into political entities",
+        "imageAlt": "Illustration (not an archival photograph): Independence of India and Pakistan"
+      },
+      "image": "images/decolon-02.webp"
+    },
+    {
+      "id": "decolon-03",
+      "time": {
+        "he": "1948",
+        "en": "1948"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות בורמה וציילון",
+        "text": "בורמה וציילון קיבלו עצמאות מבריטניה. כיום הן נקראות מיאנמר וסרי לנקה.",
+        "glossary": "ריבונות — סמכות של מדינה לנהל את ענייניה",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות בורמה וציילון"
+      },
+      "en": {
+        "title": "Independence of Burma and Ceylon",
+        "text": "Burma and Ceylon gained independence from Britain. They are now known as Myanmar and Sri Lanka.",
+        "glossary": "Sovereignty — a state's authority to govern itself",
+        "imageAlt": "Illustration (not an archival photograph): Independence of Burma and Ceylon"
+      },
+      "image": "images/decolon-03.webp"
+    },
+    {
+      "id": "decolon-04",
+      "time": {
+        "he": "1949",
+        "en": "1949"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות אינדונזיה",
+        "text": "אחרי הכרזת העצמאות ב־1945 ומאבק ממושך, הולנד העבירה את הריבונות לאינדונזיה ב־1949.",
+        "glossary": "הכרה מדינית — קבלת מעמדה של מדינה",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות אינדונזיה"
+      },
+      "en": {
+        "title": "Indonesian independence",
+        "text": "Following the 1945 declaration and a prolonged struggle, the Netherlands transferred sovereignty to Indonesia in 1949.",
+        "glossary": "Recognition — acceptance of a state's political status",
+        "imageAlt": "Illustration (not an archival photograph): Indonesian independence"
+      },
+      "image": "images/decolon-04.webp"
+    },
+    {
+      "id": "decolon-05",
+      "time": {
+        "he": "1954",
+        "en": "1954"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "סיום השלטון הצרפתי בהודו־סין",
+        "text": "הסכמי ז׳נבה סיימו את המלחמה בין צרפת לכוחות העצמאות בווייטנאם וקבעו חלוקה זמנית של וייטנאם.",
+        "glossary": "הסכם בין־לאומי — התחייבות מוסכמת בין צדדים",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): סיום השלטון הצרפתי בהודו־סין"
+      },
+      "en": {
+        "title": "End of French rule in Indochina",
+        "text": "The Geneva agreements ended the war between France and Vietnamese independence forces and established a temporary division of Vietnam.",
+        "glossary": "International agreement — a negotiated commitment between parties",
+        "imageAlt": "Illustration (not an archival photograph): End of French rule in Indochina"
+      },
+      "image": "images/decolon-05.webp"
+    },
+    {
+      "id": "decolon-06",
+      "time": {
+        "he": "1955",
+        "en": "1955"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "ועידת בנדונג",
+        "text": "נציגי מדינות אסיה ואפריקה נפגשו באינדונזיה וקידמו שיתוף פעולה והתנגדות לקולוניאליזם.",
+        "glossary": "אי־הזדהות — הימנעות מהצטרפות לגושי המעצמות",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): ועידת בנדונג"
+      },
+      "en": {
+        "title": "Bandung Conference",
+        "text": "Asian and African states met in Indonesia to promote cooperation and oppose colonialism.",
+        "glossary": "Non-alignment — avoiding alignment with major power blocs",
+        "imageAlt": "Illustration (not an archival photograph): Bandung Conference"
+      },
+      "image": "images/decolon-06.webp"
+    },
+    {
+      "id": "decolon-07",
+      "time": {
+        "he": "1956",
+        "en": "1956"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "משבר סואץ",
+        "text": "מצרים הלאימה את תעלת סואץ. העימות הבין־לאומי שבא בעקבות זאת המחיש את היחלשות השפעתן של בריטניה וצרפת.",
+        "glossary": "הלאמה — העברת נכס לבעלות המדינה",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): משבר סואץ"
+      },
+      "en": {
+        "title": "Suez Crisis",
+        "text": "Egypt nationalized the Suez Canal. The ensuing international crisis demonstrated the declining influence of Britain and France.",
+        "glossary": "Nationalization — transfer of an asset to state ownership",
+        "imageAlt": "Illustration (not an archival photograph): Suez Crisis"
+      },
+      "image": "images/decolon-07.webp"
+    },
+    {
+      "id": "decolon-08",
+      "time": {
+        "he": "1957",
+        "en": "1957"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות גאנה",
+        "text": "גאנה קיבלה עצמאות מבריטניה בהנהגת קוואמה נקרומה והפכה לסמל לתנועות עצמאות באפריקה.",
+        "glossary": "לאומיות — שאיפה להגדרה עצמית של עם",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות גאנה"
+      },
+      "en": {
+        "title": "Ghanaian independence",
+        "text": "Ghana gained independence from Britain under Kwame Nkrumah and became a symbol for African independence movements.",
+        "glossary": "Nationalism — aspiration to national self-determination",
+        "imageAlt": "Illustration (not an archival photograph): Ghanaian independence"
+      },
+      "image": "images/decolon-08.webp"
+    },
+    {
+      "id": "decolon-09",
+      "time": {
+        "he": "1960",
+        "en": "1960"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "שנת אפריקה",
+        "text": "17 מדינות אפריקאיות קיבלו עצמאות בשנה אחת. רבות ירשו גבולות ומוסדות שנקבעו בתקופה הקולוניאלית.",
+        "glossary": "גבול קולוניאלי — גבול שנקבע בתקופת שלטון זר",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): שנת אפריקה"
+      },
+      "en": {
+        "title": "Year of Africa",
+        "text": "Seventeen African countries gained independence in one year. Many inherited borders and institutions established under colonial rule.",
+        "glossary": "Colonial border — a boundary established under foreign rule",
+        "imageAlt": "Illustration (not an archival photograph): Year of Africa"
+      },
+      "image": "images/decolon-09.webp"
+    },
+    {
+      "id": "decolon-10",
+      "time": {
+        "he": "1962",
+        "en": "1962"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות אלג׳יריה",
+        "text": "לאחר מלחמה ממושכת והסכמי אוויאן קיבלה אלג׳יריה עצמאות מצרפת.",
+        "glossary": "הגדרה עצמית — זכותו של עם לקבוע את מעמדו המדיני",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): עצמאות אלג׳יריה"
+      },
+      "en": {
+        "title": "Algerian independence",
+        "text": "After a prolonged war and the Évian Accords, Algeria gained independence from France.",
+        "glossary": "Self-determination — a people's right to determine its political status",
+        "imageAlt": "Illustration (not an archival photograph): Algerian independence"
+      },
+      "image": "images/decolon-10.webp"
+    },
+    {
+      "id": "decolon-11",
+      "time": {
+        "he": "1975",
+        "en": "1975"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "התפרקות האימפריה הפורטוגלית באפריקה",
+        "text": "אנגולה ומוזמביק קיבלו עצמאות לאחר שינוי המשטר בפורטוגל ומאבקים ממושכים. העצמאות לא הביאה מיד ליציבות.",
+        "glossary": "מעבר שלטוני — החלפת מערכת השלטון",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): התפרקות האימפריה הפורטוגלית באפריקה"
+      },
+      "en": {
+        "title": "End of Portugal's African empire",
+        "text": "Angola and Mozambique gained independence following regime change in Portugal and prolonged struggles. Independence did not immediately bring stability.",
+        "glossary": "Political transition — a change in the system of government",
+        "imageAlt": "Illustration (not an archival photograph): End of Portugal's African empire"
+      },
+      "image": "images/decolon-11.webp"
+    },
+    {
+      "id": "decolon-12",
+      "time": {
+        "he": "1994",
+        "en": "1994"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "סיום האפרטהייד בדרום אפריקה",
+        "text": "בבחירות הדמוקרטיות הראשונות שבהן השתתפו בני כל הקבוצות הגזעיות נבחר נלסון מנדלה לנשיא. זה היה סיום משטר האפרטהייד, ולא מועד עצמאותה של המדינה.",
+        "glossary": "אפרטהייד — משטר של הפרדה ואפליה גזעית ממוסדת",
+        "imageAlt": "המחשה חזותית (לא תצלום ארכיוני): סיום האפרטהייד בדרום אפריקה"
+      },
+      "en": {
+        "title": "End of apartheid in South Africa",
+        "text": "Nelson Mandela became president following the first democratic elections open to all racial groups. This marked the end of apartheid, not the country's independence.",
+        "glossary": "Apartheid — institutionalized racial segregation and discrimination",
+        "imageAlt": "Illustration (not an archival photograph): End of apartheid in South Africa"
+      },
+      "image": "images/decolon-12.webp"
     }
   ]
-}</script>
+}
+</script>
 <script>
 "use strict";
 
