@@ -264,6 +264,13 @@
       "ready": true,
       "startStation": "tech20-01",
       "sections": []
+    },
+    {
+      "he": "העולם במאה ה־21",
+      "en": "The world in the 21st century",
+      "ready": true,
+      "startStation": "modern21-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -10163,6 +10170,258 @@
         "title": "Genetics revolution",
         "text": "The Human Genome Project began in 1990. New DNA sequencing methods transformed biological and medical research. The project was completed in 2003.",
         "glossary": "Genome — an organism’s complete genetic information",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-01",
+      "time": {
+        "he": "2000–2020",
+        "en": "2000–2020"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "הגלובליזציה",
+        "text": "המסחר, התקשורת ושרשראות האספקה חיברו בין כלכלות העולם.",
+        "glossary": "גלובליזציה — התרחבות הקשרים בין מדינות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Globalization",
+        "text": "Trade, communications and supply chains connected economies worldwide.",
+        "glossary": "Globalization — expanding connections between countries",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-02",
+      "time": {
+        "he": "2001",
+        "en": "2001"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "המלחמה בטרור",
+        "text": "פיגועי 11 בספטמבר הובילו לשינוי במדיניות הביטחון ולמלחמה באפגניסטן.",
+        "glossary": "טרור — אלימות שנועדה להשיג מטרות פוליטיות באמצעות הפחדה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "War on terror",
+        "text": "The September 11 attacks led to changes in security policy and war in Afghanistan.",
+        "glossary": "Terrorism — violence intended to achieve political goals through intimidation",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-03",
+      "time": {
+        "he": "2001 ואילך",
+        "en": "2001 onward"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "עליית סין",
+        "text": "הצטרפות סין לארגון הסחר העולמי האיצה את השתלבותה בכלכלה העולמית.",
+        "glossary": "יצוא — מכירת מוצרים ושירותים לחוץ לארץ",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Rise of China",
+        "text": "China’s entry into the World Trade Organization accelerated its integration into the global economy.",
+        "glossary": "Exports — goods and services sold abroad",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-04",
+      "time": {
+        "he": "2004–2010",
+        "en": "2004–2010"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "הרשתות החברתיות",
+        "text": "פלטפורמות מקוונות שינו את דרכי התקשורת והפצת המידע.",
+        "glossary": "רשת חברתית — מערכת מקוונת לקשרים בין אנשים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Social media",
+        "text": "Online platforms transformed communication and information sharing.",
+        "glossary": "Social network — an online system connecting people",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-05",
+      "time": {
+        "he": "2007 ואילך",
+        "en": "2007 onward"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "מהפכת הטלפון החכם",
+        "text": "טלפונים חכמים שילבו מחשוב, מצלמה, ניווט וגישה לאינטרנט במכשיר נייד.",
+        "glossary": "טלפון חכם — מכשיר נייד בעל יכולות מחשוב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Smartphone revolution",
+        "text": "Smartphones combined computing, cameras, navigation and internet access in a portable device.",
+        "glossary": "Smartphone — a mobile device with computing capabilities",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-06",
+      "time": {
+        "he": "2008",
+        "en": "2008"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "המשבר הכלכלי העולמי",
+        "text": "משבר בשוק המשכנתאות בארצות הברית התפשט למערכת הפיננסית העולמית.",
+        "glossary": "מיתון — ירידה משמעותית בפעילות הכלכלית",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Global financial crisis",
+        "text": "A US mortgage market crisis spread through the global financial system.",
+        "glossary": "Recession — a significant decline in economic activity",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-07",
+      "time": {
+        "he": "2010–2012",
+        "en": "2010–2012"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "האביב הערבי",
+        "text": "מחאות עממיות במדינות ערב הביאו לשינויים פוליטיים, אך תוצאותיהן היו שונות ממדינה למדינה.",
+        "glossary": "מחאה — ביטוי ציבורי להתנגדות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Arab Spring",
+        "text": "Popular protests across Arab countries brought political changes, with widely differing outcomes.",
+        "glossary": "Protest — public expression of opposition",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-08",
+      "time": {
+        "he": "2012",
+        "en": "2012"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "עריכת גנים",
+        "text": "פיתוח שיטת CRISPR אפשר לערוך רצפי דנ״א בצורה ממוקדת ופתח אפשרויות חדשות במחקר וברפואה.",
+        "glossary": "עריכת גנים — שינוי ממוקד של חומר גנטי",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Gene editing",
+        "text": "The development of CRISPR enabled targeted DNA editing and opened new research and medical possibilities.",
+        "glossary": "Gene editing — targeted modification of genetic material",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-09",
+      "time": {
+        "he": "2015",
+        "en": "2015"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "הסכם פריז והאקלים",
+        "text": "מדינות אימצו הסכם בין־לאומי שנועד להגביל את ההתחממות העולמית.",
+        "glossary": "גז חממה — גז הלוכד חום באטמוספרה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Paris Agreement and climate",
+        "text": "Countries adopted an international agreement aimed at limiting global warming.",
+        "glossary": "Greenhouse gas — a gas that traps heat in the atmosphere",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-10",
+      "time": {
+        "he": "2020–2023",
+        "en": "2020–2023"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "מגפת הקורונה",
+        "text": "נגיף חדש גרם למגפה עולמית. פיתוח חיסונים ושינויים בהתנהגות הציבור סייעו בהתמודדות איתה.",
+        "glossary": "מגפה עולמית — התפשטות מחלה במדינות רבות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "COVID-19 pandemic",
+        "text": "A novel virus caused a global pandemic. Vaccines and changes in public behavior helped address it.",
+        "glossary": "Pandemic — a disease outbreak across many countries",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-11",
+      "time": {
+        "he": "2022",
+        "en": "2022"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "המלחמה באוקראינה",
+        "text": "פלישת רוסיה לאוקראינה הרחיבה את המלחמה שהחלה ב־2014 והשפיעה על הביטחון והכלכלה באירופה.",
+        "glossary": "ריבונות — זכות מדינה לשלוט בענייניה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "War in Ukraine",
+        "text": "Russia’s invasion of Ukraine expanded the war that began in 2014 and affected European security and economies.",
+        "glossary": "Sovereignty — a state's authority over its affairs",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "modern21-12",
+      "time": {
+        "he": "2022 ואילך",
+        "en": "2022 onward"
+      },
+      "timeGroup": 47,
+      "he": {
+        "title": "מהפכת הבינה המלאכותית",
+        "text": "מערכות בינה מלאכותית יוצרת נעשו זמינות לציבור הרחב ושינו דרכי עבודה ולמידה. השפעותיהן העתידיות עדיין אינן ידועות במלואן.",
+        "glossary": "בינה מלאכותית יוצרת — מערכת המייצרת תוכן חדש",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Generative AI revolution",
+        "text": "Generative AI systems became widely accessible and changed ways of working and learning. Their future effects remain uncertain.",
+        "glossary": "Generative AI — systems that generate new content",
         "imageAlt": ""
       },
       "image": ""
