@@ -250,6 +250,13 @@
       "ready": true,
       "startStation": "coldwar-01",
       "sections": []
+    },
+    {
+      "he": "סיום הקולוניאליזם ועצמאות העמים",
+      "en": "Decolonization and independence",
+      "ready": true,
+      "startStation": "decolon-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -9645,6 +9652,258 @@
         "title": "Fall of the Wall and dissolution of the Soviet Union",
         "text": "Protests and reforms undermined communist regimes in Eastern Europe. The Berlin Wall opened in 1989 and the Soviet Union dissolved in 1991.",
         "glossary": "Reform — change to an existing system",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-01",
+      "time": {
+        "he": "1945",
+        "en": "1945"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "ראשית התפרקות האימפריות",
+        "text": "מלחמת העולם השנייה החלישה את המעצמות האירופיות וחיזקה תנועות עצמאות במושבות.",
+        "glossary": "דה־קולוניזציה — סיום השלטון הקולוניאלי",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The decline of empires",
+        "text": "World War II weakened European powers and strengthened independence movements in their colonies.",
+        "glossary": "Decolonization — the ending of colonial rule",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-02",
+      "time": {
+        "he": "1947",
+        "en": "1947"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות הודו ופקיסטן",
+        "text": "השלטון הבריטי הסתיים ותת־היבשת חולקה להודו ולפקיסטן. החלוקה לוותה באלימות ובהגירה המונית.",
+        "glossary": "חלוקה — פיצול שטח לישויות מדיניות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Independence of India and Pakistan",
+        "text": "British rule ended and the subcontinent was partitioned into India and Pakistan. Violence and mass migration accompanied partition.",
+        "glossary": "Partition — division of territory into political entities",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-03",
+      "time": {
+        "he": "1948",
+        "en": "1948"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות בורמה וציילון",
+        "text": "בורמה וציילון קיבלו עצמאות מבריטניה. כיום הן נקראות מיאנמר וסרי לנקה.",
+        "glossary": "ריבונות — סמכות של מדינה לנהל את ענייניה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Independence of Burma and Ceylon",
+        "text": "Burma and Ceylon gained independence from Britain. They are now known as Myanmar and Sri Lanka.",
+        "glossary": "Sovereignty — a state's authority to govern itself",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-04",
+      "time": {
+        "he": "1949",
+        "en": "1949"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות אינדונזיה",
+        "text": "אחרי הכרזת העצמאות ב־1945 ומאבק ממושך, הולנד העבירה את הריבונות לאינדונזיה ב־1949.",
+        "glossary": "הכרה מדינית — קבלת מעמדה של מדינה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Indonesian independence",
+        "text": "Following the 1945 declaration and a prolonged struggle, the Netherlands transferred sovereignty to Indonesia in 1949.",
+        "glossary": "Recognition — acceptance of a state's political status",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-05",
+      "time": {
+        "he": "1954",
+        "en": "1954"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "סיום השלטון הצרפתי בהודו־סין",
+        "text": "הסכמי ז׳נבה סיימו את המלחמה בין צרפת לכוחות העצמאות בווייטנאם וקבעו חלוקה זמנית של וייטנאם.",
+        "glossary": "הסכם בין־לאומי — התחייבות מוסכמת בין צדדים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "End of French rule in Indochina",
+        "text": "The Geneva agreements ended the war between France and Vietnamese independence forces and established a temporary division of Vietnam.",
+        "glossary": "International agreement — a negotiated commitment between parties",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-06",
+      "time": {
+        "he": "1955",
+        "en": "1955"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "ועידת בנדונג",
+        "text": "נציגי מדינות אסיה ואפריקה נפגשו באינדונזיה וקידמו שיתוף פעולה והתנגדות לקולוניאליזם.",
+        "glossary": "אי־הזדהות — הימנעות מהצטרפות לגושי המעצמות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Bandung Conference",
+        "text": "Asian and African states met in Indonesia to promote cooperation and oppose colonialism.",
+        "glossary": "Non-alignment — avoiding alignment with major power blocs",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-07",
+      "time": {
+        "he": "1956",
+        "en": "1956"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "משבר סואץ",
+        "text": "מצרים הלאימה את תעלת סואץ. העימות הבין־לאומי שבא בעקבות זאת המחיש את היחלשות השפעתן של בריטניה וצרפת.",
+        "glossary": "הלאמה — העברת נכס לבעלות המדינה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Suez Crisis",
+        "text": "Egypt nationalized the Suez Canal. The ensuing international crisis demonstrated the declining influence of Britain and France.",
+        "glossary": "Nationalization — transfer of an asset to state ownership",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-08",
+      "time": {
+        "he": "1957",
+        "en": "1957"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות גאנה",
+        "text": "גאנה קיבלה עצמאות מבריטניה בהנהגת קוואמה נקרומה והפכה לסמל לתנועות עצמאות באפריקה.",
+        "glossary": "לאומיות — שאיפה להגדרה עצמית של עם",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Ghanaian independence",
+        "text": "Ghana gained independence from Britain under Kwame Nkrumah and became a symbol for African independence movements.",
+        "glossary": "Nationalism — aspiration to national self-determination",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-09",
+      "time": {
+        "he": "1960",
+        "en": "1960"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "שנת אפריקה",
+        "text": "17 מדינות אפריקאיות קיבלו עצמאות בשנה אחת. רבות ירשו גבולות ומוסדות שנקבעו בתקופה הקולוניאלית.",
+        "glossary": "גבול קולוניאלי — גבול שנקבע בתקופת שלטון זר",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Year of Africa",
+        "text": "Seventeen African countries gained independence in one year. Many inherited borders and institutions established under colonial rule.",
+        "glossary": "Colonial border — a boundary established under foreign rule",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-10",
+      "time": {
+        "he": "1962",
+        "en": "1962"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "עצמאות אלג׳יריה",
+        "text": "לאחר מלחמה ממושכת והסכמי אוויאן קיבלה אלג׳יריה עצמאות מצרפת.",
+        "glossary": "הגדרה עצמית — זכותו של עם לקבוע את מעמדו המדיני",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Algerian independence",
+        "text": "After a prolonged war and the Évian Accords, Algeria gained independence from France.",
+        "glossary": "Self-determination — a people's right to determine its political status",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-11",
+      "time": {
+        "he": "1975",
+        "en": "1975"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "התפרקות האימפריה הפורטוגלית באפריקה",
+        "text": "אנגולה ומוזמביק קיבלו עצמאות לאחר שינוי המשטר בפורטוגל ומאבקים ממושכים. העצמאות לא הביאה מיד ליציבות.",
+        "glossary": "מעבר שלטוני — החלפת מערכת השלטון",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "End of Portugal's African empire",
+        "text": "Angola and Mozambique gained independence following regime change in Portugal and prolonged struggles. Independence did not immediately bring stability.",
+        "glossary": "Political transition — a change in the system of government",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "decolon-12",
+      "time": {
+        "he": "1994",
+        "en": "1994"
+      },
+      "timeGroup": 45,
+      "he": {
+        "title": "סיום האפרטהייד בדרום אפריקה",
+        "text": "בבחירות הדמוקרטיות הראשונות שבהן השתתפו בני כל הקבוצות הגזעיות נבחר נלסון מנדלה לנשיא. זה היה סיום משטר האפרטהייד, ולא מועד עצמאותה של המדינה.",
+        "glossary": "אפרטהייד — משטר של הפרדה ואפליה גזעית ממוסדת",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "End of apartheid in South Africa",
+        "text": "Nelson Mandela became president following the first democratic elections open to all racial groups. This marked the end of apartheid, not the country's independence.",
+        "glossary": "Apartheid — institutionalized racial segregation and discrimination",
         "imageAlt": ""
       },
       "image": ""
