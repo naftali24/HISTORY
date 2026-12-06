@@ -10150,6 +10150,7 @@ async function startTimeline() {
     }
   }
   let current = 0;
+  let topicEntries = [];
   let playback = "";
   let playbackToken = 0;
   let utterance;
@@ -10174,7 +10175,8 @@ async function startTimeline() {
     gpt.href = "https://chatgpt.com/?q=" + encodeURIComponent(copy[language].gptPrompt(station, time));
     gpt.setAttribute("aria-label", copy[language].gpt);
     gpt.title = copy[language].gpt;
-    byId("appTitle").textContent = station.title;
+    const topic = topicEntries.reduce((best, item) => item.start <= current && (!best || item.start > best.start) ? item : best, null);
+    byId("appTitle").textContent = topic?.label || copy[language].title;
     byId("stationTitle").textContent = station.title;
     renderStationText(station.text);
     byId("stationText").scrollTop = 0;
@@ -10246,6 +10248,7 @@ async function startTimeline() {
     const menuColors = ["#ffe06a","#24834c","#b17b4c","#f49a91","#77b9ef","#efa9d3"];
     const menuRank = entry => { const n = menuOrder.indexOf(stations[entry.start]?.id); return n < 0 ? 999 : n; };
     menuEntries.sort((a,b) => menuRank(a)-menuRank(b));
+    topicEntries = menuEntries.filter(({label,start}) => typeof label === "string" && label.trim() && Number.isInteger(start) && start >= 0);
     byId("periodList").replaceChildren(...menuEntries.filter(({ label, start }) => typeof label === "string" && label.trim() && Number.isInteger(start) && start >= 0).map(({ label, start }) => {
       const button = document.createElement("button");
       button.type = "button";
