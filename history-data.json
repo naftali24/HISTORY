@@ -271,6 +271,13 @@
       "ready": true,
       "startStation": "modern21-01",
       "sections": []
+    },
+    {
+      "he": "עתיד האנושות",
+      "en": "The future of humanity",
+      "ready": true,
+      "startStation": "future-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -10422,6 +10429,258 @@
         "title": "Generative AI revolution",
         "text": "Generative AI systems became widely accessible and changed ways of working and learning. Their future effects remain uncertain.",
         "glossary": "Generative AI — systems that generate new content",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-01",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "בינה מלאכותית מתקדמת",
+        "text": "מערכות בינה מלאכותית כבר מסייעות במחקר ובעבודה. האפשרות לפתח מערכות בעלות יכולות כלליות ברמת האדם ומעבר לה עדיין אינה ודאית.",
+        "glossary": "בינה כללית — יכולת להתמודד עם מגוון רחב של משימות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Advanced artificial intelligence",
+        "text": "AI already assists research and work. Whether systems with general human-level or greater abilities will emerge remains uncertain.",
+        "glossary": "General intelligence — ability to handle a wide range of tasks",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-02",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "רובוטים בחיי היום־יום",
+        "text": "רובוטים כבר פועלים בתעשייה וברפואה. בעתיד הם עשויים להשתלב יותר במשקי בית ובטיפול באנשים.",
+        "glossary": "רובוטיקה — תחום פיתוח מכונות המבצעות משימות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Robots in everyday life",
+        "text": "Robots already operate in industry and medicine. They may become more common in homes and caregiving.",
+        "glossary": "Robotics — development of machines that perform tasks",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-03",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "עתיד העבודה",
+        "text": "אוטומציה עשויה לשנות מקצועות רבים וליצור מקצועות חדשים. חלוקת התועלת הכלכלית תלויה גם בהחלטות חברתיות ומדיניות.",
+        "glossary": "אוטומציה — ביצוע משימות באמצעות מערכות אוטומטיות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Future of work",
+        "text": "Automation may transform many occupations and create new ones. The distribution of economic benefits also depends on social and political decisions.",
+        "glossary": "Automation — performing tasks through automatic systems",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-04",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "הארכת תוחלת החיים",
+        "text": "הרפואה כבר שיפרה את תוחלת החיים. חוקרים בוחנים דרכים להאט תהליכי הזדקנות, אך הארכה קיצונית של חיי האדם טרם הוכחה.",
+        "glossary": "תוחלת חיים — מספר שנות החיים הצפוי בממוצע",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Longer lives",
+        "text": "Medicine has improved life expectancy. Researchers investigate slowing aging, but radical human lifespan extension remains unproven.",
+        "glossary": "Life expectancy — average expected years of life",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-05",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "רפואה מותאמת אישית",
+        "text": "מידע גנטי ומערכות מחשוב מאפשרים להתאים חלק מהטיפולים למטופל. בעתיד עשויה גישה זו להתרחב.",
+        "glossary": "רפואה מותאמת — טיפול המבוסס על מאפייני המטופל",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Personalized medicine",
+        "text": "Genetic information and computing enable some treatments to be tailored to patients. This approach may expand.",
+        "glossary": "Personalized medicine — treatment tailored to patient characteristics",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-06",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "מחשוב קוונטי",
+        "text": "מחשבים קוונטיים ניסיוניים כבר קיימים. שימוש נרחב ויתרון מעשי במגוון משימות עדיין דורשים התקדמות משמעותית.",
+        "glossary": "קיוביט — יחידת מידע קוונטית",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Quantum computing",
+        "text": "Experimental quantum computers exist. Widespread use and practical advantages across tasks still require substantial progress.",
+        "glossary": "Qubit — a unit of quantum information",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-07",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "אנרגיה מתחדשת",
+        "text": "אנרגיית שמש ורוח כבר משמשות לייצור חשמל. שיפור האגירה והתשתיות עשוי להרחיב את השימוש בהן.",
+        "glossary": "אנרגיה מתחדשת — אנרגיה ממקורות המתחדשים באופן טבעי",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Renewable energy",
+        "text": "Solar and wind power already generate electricity. Improved storage and infrastructure may expand their use.",
+        "glossary": "Renewable energy — energy from naturally replenished sources",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-08",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "היתוך גרעיני",
+        "text": "ניסויים בהיתוך גרעיני הראו הישגים מדעיים, אך תחנות כוח מסחריות המבוססות על היתוך עדיין אינן מבוססות.",
+        "glossary": "היתוך — איחוד גרעיני אטומים קלים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Nuclear fusion",
+        "text": "Fusion experiments have achieved scientific milestones, but commercial fusion power stations remain unestablished.",
+        "glossary": "Fusion — combining light atomic nuclei",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-09",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "הסתגלות לשינויי האקלים",
+        "text": "התחממות כדור הארץ מתועדת במדידות. חומרת השינויים העתידיים תלויה בין היתר בפליטות ובהיערכות האנושית.",
+        "glossary": "הסתגלות — התאמה לתנאים משתנים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Climate adaptation",
+        "text": "Global warming is documented by measurements. Future severity depends partly on emissions and human preparedness.",
+        "glossary": "Adaptation — adjustment to changing conditions",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-10",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "עתיד המזון והמים",
+        "text": "חקלאות מדויקת, התפלה ומיחזור מים כבר קיימים. פיתוחים נוספים עשויים לסייע בהתמודדות עם מחסור.",
+        "glossary": "התפלה — סילוק מלחים מהמים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Future of food and water",
+        "text": "Precision agriculture, desalination and water recycling already exist. Further developments may help address scarcity.",
+        "glossary": "Desalination — removing salts from water",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-11",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "התיישבות בחלל",
+        "text": "בני אדם כבר חיים זמנית בתחנות חלל. יישובים עצמאיים על הירח או מאדים הם אפשרות עתידית שטרם התממשה.",
+        "glossary": "התיישבות בחלל — מגורי אדם מחוץ לכדור הארץ",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Space settlement",
+        "text": "Humans already live temporarily aboard space stations. Self-sustaining settlements on the Moon or Mars remain unrealized possibilities.",
+        "glossary": "Space settlement — human habitation beyond Earth",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "future-12",
+      "time": {
+        "he": "המאה ה־21 והלאה",
+        "en": "21st century and beyond"
+      },
+      "timeGroup": 48,
+      "he": {
+        "title": "עתיד החברה האנושית",
+        "text": "טכנולוגיה עשויה לשפר את איכות החיים אך גם להעמיק פערים וליצור סיכונים. העתיד תלוי בהחלטות אנושיות ואינו מסלול קבוע מראש.",
+        "glossary": "אי־שוויון — פערים במשאבים ובהזדמנויות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Future of human society",
+        "text": "Technology may improve quality of life but also deepen inequality and create risks. The future depends on human choices and is not predetermined.",
+        "glossary": "Inequality — disparities in resources and opportunities",
         "imageAlt": ""
       },
       "image": ""
