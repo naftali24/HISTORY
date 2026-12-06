@@ -278,6 +278,13 @@
       "ready": true,
       "startStation": "future-01",
       "sections": []
+    },
+    {
+      "he": "עתיד כדור הארץ והיקום",
+      "en": "The future of Earth and the universe",
+      "ready": true,
+      "startStation": "cosmicfuture-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -10681,6 +10688,258 @@
         "title": "Future of human society",
         "text": "Technology may improve quality of life but also deepen inequality and create risks. The future depends on human choices and is not predetermined.",
         "glossary": "Inequality — disparities in resources and opportunities",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-01",
+      "time": {
+        "he": "בעוד כמיליון שנה",
+        "en": "In about 1 million years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "כדור הארץ משתנה",
+        "text": "תנועת הלוחות, סחיפה ושינויים באקלים ימשיכו לעצב את פני כדור הארץ. גורל האנושות בתקופה כה רחוקה אינו ניתן לחיזוי.",
+        "glossary": "סחיפה — הסרת חומר מפני הקרקע",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "A changing Earth",
+        "text": "Plate motion, erosion and climate changes will continue shaping Earth. Humanity's fate on this timescale cannot be predicted.",
+        "glossary": "Erosion — removal of surface material",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-02",
+      "time": {
+        "he": "בעוד כ־100 מיליון שנה",
+        "en": "In about 100 million years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "נדידת היבשות",
+        "text": "היבשות צפויות לשנות את מיקומן עקב תנועת הלוחות. צורת המפה העתידית אינה ידועה במדויק.",
+        "glossary": "טקטוניקה — תנועת לוחות קרום כדור הארץ",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Continental drift",
+        "text": "Continents are expected to change position through plate motion. Their exact future configuration is uncertain.",
+        "glossary": "Plate tectonics — movement of Earth's tectonic plates",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-03",
+      "time": {
+        "he": "בעוד 200–300 מיליון שנה",
+        "en": "In 200–300 million years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "יבשת־על חדשה",
+        "text": "מודלים מסוימים חוזים שהיבשות יתאחדו שוב ליבשת־על. קיימים כמה תרחישים שונים למיקומה ולצורתה.",
+        "glossary": "יבשת־על — גוש יבשתי המאחד את רוב היבשות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "A new supercontinent",
+        "text": "Some models predict that continents will reunite into a supercontinent. Several scenarios exist for its location and shape.",
+        "glossary": "Supercontinent — a landmass combining most continents",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-04",
+      "time": {
+        "he": "בעוד כמיליארד שנה",
+        "en": "In about 1 billion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "השמש נעשית בהירה יותר",
+        "text": "בהירות השמש גדלה בהדרגה. מודלים מצביעים על כך שהתחממות כדור הארץ עלולה להקשות על קיום חיים מורכבים.",
+        "glossary": "בהירות — כמות האנרגיה שכוכב פולט ביחידת זמן",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "A brighter Sun",
+        "text": "The Sun gradually becomes more luminous. Models suggest that warming Earth may become increasingly hostile to complex life.",
+        "glossary": "Luminosity — energy emitted by a star per unit time",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-05",
+      "time": {
+        "he": "בעוד כמיליארד עד כמה מיליארדי שנים",
+        "en": "In roughly one to several billion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "עתיד האוקיינוסים",
+        "text": "התחממות מתמשכת עשויה לגרום לאובדן הדרגתי של מי האוקיינוסים. העיתוי תלוי במודלים של האטמוספרה והאקלים.",
+        "glossary": "אפקט חממה — התחממות עקב לכידת קרינה באטמוספרה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Future of the oceans",
+        "text": "Continued warming may gradually remove ocean water. Timing depends on atmospheric and climate models.",
+        "glossary": "Greenhouse effect — warming caused by atmospheric trapping of radiation",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-06",
+      "time": {
+        "he": "בעוד כ־5 מיליארד שנה",
+        "en": "In about 5 billion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "השמש עוזבת את הסדרה הראשית",
+        "text": "כאשר המימן בליבת השמש יתדלדל, מבנה השמש ישתנה והיא תתחיל להתנפח. תחזית זו מבוססת על מודלים ותצפיות בכוכבים.",
+        "glossary": "סדרה ראשית — שלב שבו כוכב מתיך מימן בליבתו",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The Sun leaves the main sequence",
+        "text": "As hydrogen in the solar core becomes depleted, the Sun will change structure and begin expanding. Models and stellar observations support this prediction.",
+        "glossary": "Main sequence — stage of hydrogen fusion in a stellar core",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-07",
+      "time": {
+        "he": "בעוד כ־5–8 מיליארד שנה",
+        "en": "In about 5–8 billion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "השמש הופכת לענק אדום",
+        "text": "השמש תתרחב מאוד. כוכבי הלכת הפנימיים יהיו בסכנה, וייתכן שגם כדור הארץ ייבלע. גורלו המדויק תלוי בהתפתחות השמש ובמסלולו.",
+        "glossary": "ענק אדום — כוכב שהתנפח בשלב מתקדם בחייו",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The Sun becomes a red giant",
+        "text": "The Sun will expand greatly. Inner planets will be endangered, and Earth may be engulfed. Its exact fate depends on solar evolution and orbital changes.",
+        "glossary": "Red giant — an expanded star in a late evolutionary stage",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-08",
+      "time": {
+        "he": "בעוד כ־7–8 מיליארד שנה",
+        "en": "In about 7–8 billion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "השמש הופכת לננס לבן",
+        "text": "השמש תשיל את שכבותיה החיצוניות ותותיר ליבה צפופה וחמה שתתקרר בהדרגה. היא אינה מסיבית מספיק להתפוצץ כסופרנובה רגילה של קריסת ליבה.",
+        "glossary": "ננס לבן — שריד צפוף של כוכב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The Sun becomes a white dwarf",
+        "text": "The Sun will shed its outer layers, leaving a dense hot core that gradually cools. It is not massive enough for an ordinary core-collapse supernova.",
+        "glossary": "White dwarf — a dense stellar remnant",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-09",
+      "time": {
+        "he": "במיליארדי השנים הבאות",
+        "en": "Over the next billions of years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "עתיד שביל החלב ואנדרומדה",
+        "text": "שתי הגלקסיות מתקרבות זו לזו. מפגש קרוב או התמזגות אפשריים, אך מחקרים מראים שהתוצאה והמועד אינם ודאיים.",
+        "glossary": "גלקסיה — מערכת גדולה של כוכבים וגז",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Future of the Milky Way and Andromeda",
+        "text": "The galaxies are approaching one another. A close encounter or merger is possible, but research indicates that its outcome and timing remain uncertain.",
+        "glossary": "Galaxy — a large system of stars and gas",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-10",
+      "time": {
+        "he": "בעוד כ־100 טריליון שנה",
+        "en": "In roughly 100 trillion years"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "עידן הכוכבים מסתיים",
+        "text": "לפי מודלים ארוכי טווח, יצירת כוכבים חדשים תדעך ורוב הכוכבים יסיימו את חייהם. שרידי כוכבים יישארו ביקום.",
+        "glossary": "שריד כוכבי — גוף שנותר לאחר התפתחות כוכב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The stellar era ends",
+        "text": "Long-term models predict that star formation will fade and most stars will end their lives. Stellar remnants will remain.",
+        "glossary": "Stellar remnant — an object left after stellar evolution",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-11",
+      "time": {
+        "he": "בעתיד רחוק מאוד",
+        "en": "In the extremely distant future"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "התאדות חורים שחורים",
+        "text": "לפי תורת קרינת הוקינג, חורים שחורים מאבדים מסה באיטיות ועשויים להתאדות לאורך זמנים עצומים. הקרינה טרם נמדדה ישירות מחור שחור אסטרופיזי.",
+        "glossary": "קרינת הוקינג — קרינה חזויה של חורים שחורים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Black hole evaporation",
+        "text": "Hawking radiation theory predicts that black holes slowly lose mass and may evaporate over immense timescales. This radiation has not been directly measured from astrophysical black holes.",
+        "glossary": "Hawking radiation — predicted radiation from black holes",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "cosmicfuture-12",
+      "time": {
+        "he": "עתיד בלתי מוגדר",
+        "en": "Indefinite future"
+      },
+      "timeGroup": 49,
+      "he": {
+        "title": "גורלו האפשרי של היקום",
+        "text": "אם ההתפשטות המואצת תימשך כפי שמתאר המודל הקוסמולוגי המקובל, היקום עשוי להתקרב למצב קר ודל באנרגיה זמינה. גורל זה תלוי בטבע האנרגיה האפלה שאינו מובן במלואו.",
+        "glossary": "מוות תרמי — מצב שבו כמעט אין הפרשי אנרגיה זמינים לביצוע עבודה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Possible fate of the universe",
+        "text": "If accelerated expansion continues as described by the standard cosmological model, the universe may approach a cold state with little usable energy. This fate depends on the incompletely understood nature of dark energy.",
+        "glossary": "Heat death — a state with almost no usable energy gradients",
         "imageAlt": ""
       },
       "image": ""
