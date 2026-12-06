@@ -257,6 +257,13 @@
       "ready": true,
       "startStation": "decolon-01",
       "sections": []
+    },
+    {
+      "he": "המהפכה המדעית והטכנולוגית במאה ה־20",
+      "en": "The scientific and technological revolution of the 20th century",
+      "ready": true,
+      "startStation": "tech20-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -9904,6 +9911,258 @@
         "title": "End of apartheid in South Africa",
         "text": "Nelson Mandela became president following the first democratic elections open to all racial groups. This marked the end of apartheid, not the country's independence.",
         "glossary": "Apartheid — institutionalized racial segregation and discrimination",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-01",
+      "time": {
+        "he": "1900–1927",
+        "en": "1900–1927"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "מהפכת הקוונטים",
+        "text": "מחקריהם של פלאנק, איינשטיין ומדענים נוספים שינו את ההבנה של חומר ואור. ניסויים אישרו תחזיות רבות של תורת הקוונטים.",
+        "glossary": "קוונט — מנה בדידה של גודל פיזיקלי",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Quantum revolution",
+        "text": "Planck, Einstein and other scientists transformed our understanding of matter and light. Experiments confirmed many predictions of quantum theory.",
+        "glossary": "Quantum — a discrete unit of a physical quantity",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-02",
+      "time": {
+        "he": "1903",
+        "en": "1903"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "ראשית התעופה הממונעת",
+        "text": "האחים רייט הדגימו טיסה ממונעת ומבוקרת. בהמשך הפכה התעופה לאמצעי תחבורה עולמי.",
+        "glossary": "עילוי — כוח אווירודינמי המאפשר טיסה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Powered flight",
+        "text": "The Wright brothers demonstrated controlled powered flight. Aviation later became a global means of transport.",
+        "glossary": "Lift — an aerodynamic force enabling flight",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-03",
+      "time": {
+        "he": "1905–1915",
+        "en": "1905–1915"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "תורת היחסות",
+        "text": "איינשטיין פיתח את תורת היחסות הפרטית והכללית. מדידות אסטרונומיות וניסויים רבים תמכו בתחזיותיהן.",
+        "glossary": "מרחב־זמן — תיאור משולב של המרחב והזמן",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Relativity",
+        "text": "Einstein developed special and general relativity. Astronomical observations and many experiments supported their predictions.",
+        "glossary": "Spacetime — a unified description of space and time",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-04",
+      "time": {
+        "he": "1928–שנות ה־40",
+        "en": "1928–1940s"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "מהפכת האנטיביוטיקה",
+        "text": "גילוי הפניצילין ופיתוחו כתרופה אפשרו לטפל בזיהומים חיידקיים שבעבר היו מסוכנים מאוד.",
+        "glossary": "אנטיביוטיקה — תרופה נגד חיידקים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Antibiotic revolution",
+        "text": "The discovery and medical development of penicillin made previously dangerous bacterial infections treatable.",
+        "glossary": "Antibiotic — a medicine against bacteria",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-05",
+      "time": {
+        "he": "1940–1950",
+        "en": "1940–1950"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "ראשית המחשבים האלקטרוניים",
+        "text": "מחשבים אלקטרוניים מוקדמים אפשרו לבצע חישובים מורכבים במהירות. התפתחותם מתועדת במסמכים ובמכונות שנשמרו.",
+        "glossary": "מחשב — מכונה המעבדת מידע לפי הוראות",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Early electronic computers",
+        "text": "Early electronic computers enabled rapid complex calculations. Their development is documented in records and surviving machines.",
+        "glossary": "Computer — a machine that processes information according to instructions",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-06",
+      "time": {
+        "he": "1947",
+        "en": "1947"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "המצאת הטרנזיסטור",
+        "text": "הטרנזיסטור אפשר להקטין מעגלים אלקטרוניים ולהפחית את צריכת האנרגיה שלהם. הוא נעשה בסיס למחשוב המודרני.",
+        "glossary": "טרנזיסטור — רכיב הממתג או מגביר אותות חשמליים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Invention of the transistor",
+        "text": "The transistor enabled smaller, more energy-efficient electronic circuits and became a foundation of modern computing.",
+        "glossary": "Transistor — a component that switches or amplifies electrical signals",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-07",
+      "time": {
+        "he": "1953",
+        "en": "1953"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "גילוי מבנה הדנ״א",
+        "text": "מודל הסליל הכפול של הדנ״א התבסס בין השאר על נתוני עקיפה של קרני רנטגן, ובהם עבודתה של רוזלינד פרנקלין. המבנה סייע להסביר העברת מידע תורשתי.",
+        "glossary": "דנ״א — מולקולה הנושאת מידע תורשתי",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Discovery of DNA structure",
+        "text": "The double-helix model drew on X-ray diffraction data, including Rosalind Franklin’s work. The structure helped explain hereditary information transfer.",
+        "glossary": "DNA — a molecule carrying hereditary information",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-08",
+      "time": {
+        "he": "1955–1980",
+        "en": "1955–1980"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "חיסונים ומיגור האבעבועות השחורות",
+        "text": "חיסונים נגד פוליו ומחלות נוספות הפחיתו תחלואה. בשנת 1980 הכריז ארגון הבריאות העולמי על מיגור האבעבועות השחורות.",
+        "glossary": "חיסון — אמצעי להכנת מערכת החיסון להתמודדות עם מחלה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Vaccines and smallpox eradication",
+        "text": "Vaccines against polio and other diseases reduced illness. In 1980 the WHO declared smallpox eradicated.",
+        "glossary": "Vaccine — a preparation that trains the immune system against disease",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-09",
+      "time": {
+        "he": "1960–1970",
+        "en": "1960–1970"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "המהפכה הירוקה",
+        "text": "זנים חקלאיים משופרים, השקיה ודשנים הגדילו יבולים באזורים רבים. השפעות סביבתיות וחברתיות השתנו ממקום למקום.",
+        "glossary": "יבול — כמות התוצרת החקלאית",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Green Revolution",
+        "text": "Improved crop varieties, irrigation and fertilizers increased yields in many regions. Environmental and social effects varied.",
+        "glossary": "Yield — the amount of agricultural produce",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-10",
+      "time": {
+        "he": "1971",
+        "en": "1971"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "המיקרו־מעבד",
+        "text": "שילוב יחידת עיבוד על שבב אחד סלל דרך למחשבים קטנים וזולים יותר.",
+        "glossary": "מיקרו־מעבד — יחידת עיבוד על שבב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Microprocessor",
+        "text": "Integrating a processing unit onto one chip paved the way for smaller and cheaper computers.",
+        "glossary": "Microprocessor — a processing unit on a chip",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-11",
+      "time": {
+        "he": "1969–שנות ה־90",
+        "en": "1969–1990s"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "האינטרנט והרשת העולמית",
+        "text": "רשתות מחשבים התפתחו בהדרגה. הרשת העולמית, שהוצעה ב־1989, אפשרה גישה נוחה למסמכים מקושרים דרך האינטרנט.",
+        "glossary": "אינטרנט — רשת עולמית של רשתות מחשבים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Internet and World Wide Web",
+        "text": "Computer networks developed gradually. The World Wide Web, proposed in 1989, enabled convenient access to linked documents over the Internet.",
+        "glossary": "Internet — a global network of computer networks",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "tech20-12",
+      "time": {
+        "he": "1990–2000",
+        "en": "1990–2000"
+      },
+      "timeGroup": 46,
+      "he": {
+        "title": "מהפכת הגנטיקה",
+        "text": "פרויקט הגנום האנושי החל ב־1990. שיטות חדשות לקריאת דנ״א שינו את המחקר הביולוגי והרפואי. הפרויקט הושלם ב־2003.",
+        "glossary": "גנום — מכלול המידע הגנטי של יצור",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Genetics revolution",
+        "text": "The Human Genome Project began in 1990. New DNA sequencing methods transformed biological and medical research. The project was completed in 2003.",
+        "glossary": "Genome — an organism’s complete genetic information",
         "imageAlt": ""
       },
       "image": ""
