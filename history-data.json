@@ -243,6 +243,13 @@
       "ready": true,
       "startStation": "wwii-13",
       "sections": []
+    },
+    {
+      "he": "המלחמה הקרה",
+      "en": "The Cold War",
+      "ready": true,
+      "startStation": "coldwar-01",
+      "sections": []
     }
   ],
   "stations": [
@@ -9389,6 +9396,258 @@
         "imageAlt": "Relief personnel and refugees in the Eschwege displaced persons camp in Germany"
       },
       "image": "images/wwii-24.webp"
+    },
+    {
+      "id": "coldwar-01",
+      "time": {
+        "he": "1945–1947",
+        "en": "1945–1947"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "העולם מתחלק לשני גושים",
+        "text": "לאחר המלחמה התגברה היריבות בין ארצות הברית לברית המועצות. אירופה נחלקה בהדרגה לגושים פוליטיים וכלכליים.",
+        "glossary": "גוש — קבוצת מדינות בעלות אינטרסים משותפים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "The world divides into two blocs",
+        "text": "After the war, rivalry between the United States and Soviet Union intensified. Europe gradually divided into political and economic blocs.",
+        "glossary": "Bloc — a group of states with shared interests",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-02",
+      "time": {
+        "he": "1947",
+        "en": "1947"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "דוקטרינת טרומן",
+        "text": "ארצות הברית התחייבה לסייע למדינות שהתמודדו עם לחץ קומוניסטי, תחילה ליוון ולטורקיה. כך התגבשה מדיניות הבלימה.",
+        "glossary": "בלימה — ניסיון להגביל את התפשטות היריב",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Truman Doctrine",
+        "text": "The United States pledged support to countries facing communist pressure, initially Greece and Turkey. This helped shape containment policy.",
+        "glossary": "Containment — limiting an adversary’s expansion",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-03",
+      "time": {
+        "he": "1948",
+        "en": "1948"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "תוכנית מרשל",
+        "text": "ארצות הברית העניקה סיוע כלכלי לשיקום אירופה. הסיוע תרם להתאוששות מערב אירופה וחיזק את קשריה עם ארצות הברית.",
+        "glossary": "סיוע כלכלי — משאבים לשיקום ולפיתוח",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Marshall Plan",
+        "text": "The United States provided economic aid to rebuild Europe. It supported Western European recovery and strengthened transatlantic ties.",
+        "glossary": "Economic aid — resources for recovery and development",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-04",
+      "time": {
+        "he": "1948–1949",
+        "en": "1948–1949"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המצור על ברלין",
+        "text": "ברית המועצות חסמה את דרכי הגישה היבשתיות למערב ברלין. מעצמות המערב סיפקו לתושבים מזון ודלק באמצעות רכבת אווירית.",
+        "glossary": "רכבת אווירית — אספקה באמצעות מטוסים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Berlin blockade",
+        "text": "The Soviet Union blocked land access to West Berlin. Western powers supplied residents with food and fuel by air.",
+        "glossary": "Airlift — delivery of supplies by aircraft",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-05",
+      "time": {
+        "he": "1949–1955",
+        "en": "1949–1955"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "נאט״ו וברית ורשה",
+        "text": "נאט״ו נוסדה ב־1949 כברית הגנה מערבית. ב־1955 הוקמה ברית ורשה בהנהגת ברית המועצות.",
+        "glossary": "ברית הגנה — הסכם לשיתוף פעולה ביטחוני",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "NATO and the Warsaw Pact",
+        "text": "NATO was founded in 1949 as a Western defense alliance. The Soviet-led Warsaw Pact followed in 1955.",
+        "glossary": "Defense alliance — an agreement for security cooperation",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-06",
+      "time": {
+        "he": "1949",
+        "en": "1949"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המהפכה הקומוניסטית בסין",
+        "text": "הקומוניסטים בהנהגת מאו דזה־דונג ניצחו במלחמת האזרחים והקימו את הרפובליקה העממית של סין. הממשלה הלאומנית נסוגה לטייוואן.",
+        "glossary": "מלחמת אזרחים — מלחמה בין קבוצות בתוך מדינה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Communist revolution in China",
+        "text": "Communists led by Mao Zedong won the civil war and founded the People’s Republic of China. The Nationalist government withdrew to Taiwan.",
+        "glossary": "Civil war — war between groups within a country",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-07",
+      "time": {
+        "he": "1950–1953",
+        "en": "1950–1953"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "מלחמת קוריאה",
+        "text": "קוריאה הצפונית והדרומית נלחמו זו בזו, תוך מעורבות של כוחות זרים. הסכם שביתת הנשק הותיר את חצי האי מחולק.",
+        "glossary": "שביתת נשק — הסכם להפסקת לחימה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Korean War",
+        "text": "North and South Korea fought with foreign military involvement. An armistice left the peninsula divided.",
+        "glossary": "Armistice — an agreement to stop fighting",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-08",
+      "time": {
+        "he": "1957–1969",
+        "en": "1957–1969"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "המרוץ לחלל",
+        "text": "ברית המועצות שיגרה את ספוטניק ב־1957 ואת האדם הראשון לחלל ב־1961. ב־1969 נחתו אסטרונאוטים אמריקאים על הירח.",
+        "glossary": "לוויין — גוף המקיף גוף אחר בחלל",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Space race",
+        "text": "The Soviet Union launched Sputnik in 1957 and the first human into space in 1961. American astronauts landed on the Moon in 1969.",
+        "glossary": "Satellite — an object orbiting another body in space",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-09",
+      "time": {
+        "he": "1961",
+        "en": "1961"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "הקמת חומת ברלין",
+        "text": "מזרח גרמניה הקימה חומה כדי לעצור את המעבר למערב ברלין. החומה הפרידה משפחות והפכה לסמל של חלוקת אירופה.",
+        "glossary": "מסך הברזל — כינוי לחלוקה בין מזרח אירופה למערבה",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Berlin Wall",
+        "text": "East Germany built a wall to stop movement into West Berlin. It separated families and became a symbol of Europe’s division.",
+        "glossary": "Iron Curtain — a term for the division between Eastern and Western Europe",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-10",
+      "time": {
+        "he": "1962",
+        "en": "1962"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "משבר הטילים בקובה",
+        "text": "הצבת טילים סובייטיים בקובה יצרה עימות חריף בין המעצמות. המשבר הסתיים בהסכמות דיפלומטיות ומנע הידרדרות למלחמה גרעינית.",
+        "glossary": "דיפלומטיה — ניהול יחסים באמצעות משא ומתן",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Cuban Missile Crisis",
+        "text": "Soviet missile deployment in Cuba triggered a severe confrontation. Diplomatic agreements ended the crisis and averted escalation into nuclear war.",
+        "glossary": "Diplomacy — managing relations through negotiation",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-11",
+      "time": {
+        "he": "1955–1975",
+        "en": "1955–1975"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "מלחמת וייטנאם",
+        "text": "המאבק בין צפון וייטנאם הקומוניסטית לדרום התרחב עם מעורבות אמריקאית. ב־1975 ניצח הצפון, וב־1976 אוחדה המדינה רשמית.",
+        "glossary": "מלחמת שליחים — עימות שבו מעצמות תומכות בצדדים יריבים",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Vietnam War",
+        "text": "The conflict between communist North Vietnam and the South expanded with American involvement. The North won in 1975, and the country formally reunited in 1976.",
+        "glossary": "Proxy war — conflict in which major powers support opposing sides",
+        "imageAlt": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "coldwar-12",
+      "time": {
+        "he": "1989–1991",
+        "en": "1989–1991"
+      },
+      "timeGroup": 44,
+      "he": {
+        "title": "נפילת החומה והתפרקות ברית המועצות",
+        "text": "מחאות ורפורמות ערערו את המשטרים הקומוניסטיים במזרח אירופה. חומת ברלין נפתחה ב־1989 וברית המועצות התפרקה ב־1991.",
+        "glossary": "רפורמה — שינוי במערכת קיימת",
+        "imageAlt": ""
+      },
+      "en": {
+        "title": "Fall of the Wall and dissolution of the Soviet Union",
+        "text": "Protests and reforms undermined communist regimes in Eastern Europe. The Berlin Wall opened in 1989 and the Soviet Union dissolved in 1991.",
+        "glossary": "Reform — change to an existing system",
+        "imageAlt": ""
+      },
+      "image": ""
     }
   ]
 }
