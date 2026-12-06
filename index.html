@@ -10174,6 +10174,7 @@ async function startTimeline() {
     gpt.href = "https://chatgpt.com/?q=" + encodeURIComponent(copy[language].gptPrompt(station, time));
     gpt.setAttribute("aria-label", copy[language].gpt);
     gpt.title = copy[language].gpt;
+    byId("appTitle").textContent = station.title;
     byId("stationTitle").textContent = station.title;
     renderStationText(station.text);
     byId("stationText").scrollTop = 0;
@@ -10211,7 +10212,6 @@ async function startTimeline() {
     document.documentElement.lang = language;
     document.documentElement.dir = language === "he" ? "rtl" : "ltr";
     document.title = labels.title;
-    byId("appTitle").textContent = labels.title;
     byId("menuLabel").textContent = labels.menu;
     byId("langBtn").textContent = language === "he" ? "🇬🇧" : "🇮🇱";
     byId("langBtn").setAttribute("aria-label", labels.language);
