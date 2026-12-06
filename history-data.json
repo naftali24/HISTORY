@@ -9695,15 +9695,15 @@
         "title": "ראשית התפרקות האימפריות",
         "text": "מלחמת העולם השנייה החלישה את המעצמות האירופיות וחיזקה תנועות עצמאות במושבות.",
         "glossary": "דה־קולוניזציה — סיום השלטון הקולוניאלי",
-        "imageAlt": "מפת היחלשות הקולוניאליזם משנת 1955"
+        "imageAlt": "איור סכמטי: ראשית התפרקות האימפריות"
       },
       "en": {
         "title": "The decline of empires",
         "text": "World War II weakened European powers and strengthened independence movements in their colonies.",
         "glossary": "Decolonization — the ending of colonial rule",
-        "imageAlt": "1955 map of declining colonialism"
+        "imageAlt": "Schematic illustration: The decline of empires"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_decline_of_Western_colonialism_and_the_expansion_of_communism%2C_1955.jpg?width=960"
+      "image": "images/decolon-01.svg"
     },
     {
       "id": "decolon-02",
@@ -9716,15 +9716,15 @@
         "title": "עצמאות הודו ופקיסטן",
         "text": "השלטון הבריטי הסתיים ותת־היבשת חולקה להודו ולפקיסטן. החלוקה לוותה באלימות ובהגירה המונית.",
         "glossary": "חלוקה — פיצול שטח לישויות מדיניות",
-        "imageAlt": "מנהיגים בדיונים על חלוקת הודו"
+        "imageAlt": "איור סכמטי: עצמאות הודו ופקיסטן"
       },
       "en": {
         "title": "Independence of India and Pakistan",
         "text": "British rule ended and the subcontinent was partitioned into India and Pakistan. Violence and mass migration accompanied partition.",
         "glossary": "Partition — division of territory into political entities",
-        "imageAlt": "Leaders discussing partition of India"
+        "imageAlt": "Schematic illustration: Independence of India and Pakistan"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord_Mountbatten_meets_Nehru%2C_Jinnah_and_other_Leaders_to_plan_Partition_of_India.jpg?width=960"
+      "image": "images/decolon-02.svg"
     },
     {
       "id": "decolon-03",
@@ -9737,15 +9737,15 @@
         "title": "עצמאות בורמה וציילון",
         "text": "בורמה וציילון קיבלו עצמאות מבריטניה. כיום הן נקראות מיאנמר וסרי לנקה.",
         "glossary": "ריבונות — סמכות של מדינה לנהל את ענייניה",
-        "imageAlt": "הכרזת העצמאות של בורמה"
+        "imageAlt": "איור סכמטי: עצמאות בורמה וציילון"
       },
       "en": {
         "title": "Independence of Burma and Ceylon",
         "text": "Burma and Ceylon gained independence from Britain. They are now known as Myanmar and Sri Lanka.",
         "glossary": "Sovereignty — a state's authority to govern itself",
-        "imageAlt": "Burma declaration of independence"
+        "imageAlt": "Schematic illustration: Independence of Burma and Ceylon"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Declaration_of_Independence_of_Burma.jpg?width=960"
+      "image": "images/decolon-03.svg"
     },
     {
       "id": "decolon-04",
@@ -9758,15 +9758,15 @@
         "title": "עצמאות אינדונזיה",
         "text": "אחרי הכרזת העצמאות ב־1945 ומאבק ממושך, הולנד העבירה את הריבונות לאינדונזיה ב־1949.",
         "glossary": "הכרה מדינית — קבלת מעמדה של מדינה",
-        "imageAlt": "חתימת העברת הריבונות באינדונזיה"
+        "imageAlt": "איור סכמטי: עצמאות אינדונזיה"
       },
       "en": {
         "title": "Indonesian independence",
         "text": "Following the 1945 declaration and a prolonged struggle, the Netherlands transferred sovereignty to Indonesia in 1949.",
         "glossary": "Recognition — acceptance of a state's political status",
-        "imageAlt": "Indonesian sovereignty transfer signing"
+        "imageAlt": "Schematic illustration: Indonesian independence"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RI_Transfer_Signing.jpg?width=960"
+      "image": "images/decolon-04.svg"
     },
     {
       "id": "decolon-05",
@@ -9779,15 +9779,15 @@
         "title": "סיום השלטון הצרפתי בהודו־סין",
         "text": "הסכמי ז׳נבה סיימו את המלחמה בין צרפת לכוחות העצמאות בווייטנאם וקבעו חלוקה זמנית של וייטנאם.",
         "glossary": "הסכם בין־לאומי — התחייבות מוסכמת בין צדדים",
-        "imageAlt": "ועידת ז׳נבה"
+        "imageAlt": "איור סכמטי: סיום השלטון הצרפתי בהודו־סין"
       },
       "en": {
         "title": "End of French rule in Indochina",
         "text": "The Geneva agreements ended the war between France and Vietnamese independence forces and established a temporary division of Vietnam.",
         "glossary": "International agreement — a negotiated commitment between parties",
-        "imageAlt": "Geneva Conference"
+        "imageAlt": "Schematic illustration: End of French rule in Indochina"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1954_Geneva_Conference.jpg?width=960"
+      "image": "images/decolon-05.svg"
     },
     {
       "id": "decolon-06",
@@ -9800,15 +9800,15 @@
         "title": "ועידת בנדונג",
         "text": "נציגי מדינות אסיה ואפריקה נפגשו באינדונזיה וקידמו שיתוף פעולה והתנגדות לקולוניאליזם.",
         "glossary": "אי־הזדהות — הימנעות מהצטרפות לגושי המעצמות",
-        "imageAlt": "ועידת בנדונג"
+        "imageAlt": "איור סכמטי: ועידת בנדונג"
       },
       "en": {
         "title": "Bandung Conference",
         "text": "Asian and African states met in Indonesia to promote cooperation and oppose colonialism.",
         "glossary": "Non-alignment — avoiding alignment with major power blocs",
-        "imageAlt": "Bandung Conference"
+        "imageAlt": "Schematic illustration: Bandung Conference"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg?width=960"
+      "image": "images/decolon-06.svg"
     },
     {
       "id": "decolon-07",
@@ -9821,15 +9821,15 @@
         "title": "משבר סואץ",
         "text": "מצרים הלאימה את תעלת סואץ. העימות הבין־לאומי שבא בעקבות זאת המחיש את היחלשות השפעתן של בריטניה וצרפת.",
         "glossary": "הלאמה — העברת נכס לבעלות המדינה",
-        "imageAlt": "עיתון המדווח על הלאמת תעלת סואץ"
+        "imageAlt": "איור סכמטי: משבר סואץ"
       },
       "en": {
         "title": "Suez Crisis",
         "text": "Egypt nationalized the Suez Canal. The ensuing international crisis demonstrated the declining influence of Britain and France.",
         "glossary": "Nationalization — transfer of an asset to state ownership",
-        "imageAlt": "Newspaper reporting Suez Canal nationalization"
+        "imageAlt": "Schematic illustration: Suez Crisis"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Ahram_Newspaper_Publish_Suez_Canal_Nationalization.jpg?width=960"
+      "image": "images/decolon-07.svg"
     },
     {
       "id": "decolon-08",
@@ -9842,15 +9842,15 @@
         "title": "עצמאות גאנה",
         "text": "גאנה קיבלה עצמאות מבריטניה בהנהגת קוואמה נקרומה והפכה לסמל לתנועות עצמאות באפריקה.",
         "glossary": "לאומיות — שאיפה להגדרה עצמית של עם",
-        "imageAlt": "בול עצמאות גאנה עם נקרומה, צילום Paasikivi, CC BY-SA 4.0"
+        "imageAlt": "איור סכמטי: עצמאות גאנה"
       },
       "en": {
         "title": "Ghanaian independence",
         "text": "Ghana gained independence from Britain under Kwame Nkrumah and became a symbol for African independence movements.",
         "glossary": "Nationalism — aspiration to national self-determination",
-        "imageAlt": "Ghana independence stamp, photo Paasikivi, CC BY-SA 4.0"
+        "imageAlt": "Schematic illustration: Ghanaian independence"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KwameNkrumahOnGhanianIndependenceDay6March1957PostageStamp.JPG?width=960"
+      "image": "images/decolon-08.svg"
     },
     {
       "id": "decolon-09",
@@ -9863,15 +9863,15 @@
         "title": "שנת אפריקה",
         "text": "17 מדינות אפריקאיות קיבלו עצמאות בשנה אחת. רבות ירשו גבולות ומוסדות שנקבעו בתקופה הקולוניאלית.",
         "glossary": "גבול קולוניאלי — גבול שנקבע בתקופת שלטון זר",
-        "imageAlt": "מפות העצמאות באפריקה, 1960"
+        "imageAlt": "איור סכמטי: שנת אפריקה"
       },
       "en": {
         "title": "Year of Africa",
         "text": "Seventeen African countries gained independence in one year. Many inherited borders and institutions established under colonial rule.",
         "glossary": "Colonial border — a boundary established under foreign rule",
-        "imageAlt": "Maps of African independence, 1960"
+        "imageAlt": "Schematic illustration: Year of Africa"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Africa's_strides_toward_freedom%2C_1960.jpg?width=960"
+      "image": "images/decolon-09.svg"
     },
     {
       "id": "decolon-10",
@@ -9884,15 +9884,15 @@
         "title": "עצמאות אלג׳יריה",
         "text": "לאחר מלחמה ממושכת והסכמי אוויאן קיבלה אלג׳יריה עצמאות מצרפת.",
         "glossary": "הגדרה עצמית — זכותו של עם לקבוע את מעמדו המדיני",
-        "imageAlt": "חגיגת עצמאות אלג׳יריה בארה״ב, Abouhouche, CC BY-SA 4.0"
+        "imageAlt": "איור סכמטי: עצמאות אלג׳יריה"
       },
       "en": {
         "title": "Algerian independence",
         "text": "After a prolonged war and the Évian Accords, Algeria gained independence from France.",
         "glossary": "Self-determination — a people's right to determine its political status",
-        "imageAlt": "Algerian independence celebration in the USA, Abouhouche, CC BY-SA 4.0"
+        "imageAlt": "Schematic illustration: Algerian independence"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Celeberating_the_first_day_of_the_independence_of_Algeria.jpg?width=960"
+      "image": "images/decolon-10.svg"
     },
     {
       "id": "decolon-11",
@@ -9905,15 +9905,15 @@
         "title": "התפרקות האימפריה הפורטוגלית באפריקה",
         "text": "אנגולה ומוזמביק קיבלו עצמאות לאחר שינוי המשטר בפורטוגל ומאבקים ממושכים. העצמאות לא הביאה מיד ליציבות.",
         "glossary": "מעבר שלטוני — החלפת מערכת השלטון",
-        "imageAlt": "סמורה משל בתקופת מאבק העצמאות במוזמביק"
+        "imageAlt": "איור סכמטי: התפרקות האימפריה הפורטוגלית באפריקה"
       },
       "en": {
         "title": "End of Portugal's African empire",
         "text": "Angola and Mozambique gained independence following regime change in Portugal and prolonged struggles. Independence did not immediately bring stability.",
         "glossary": "Political transition — a change in the system of government",
-        "imageAlt": "Samora Machel during Mozambique's independence struggle"
+        "imageAlt": "Schematic illustration: End of Portugal's African empire"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozambican_War_of_Independence.jpg?width=960"
+      "image": "images/decolon-11.svg"
     },
     {
       "id": "decolon-12",
@@ -9926,15 +9926,15 @@
         "title": "סיום האפרטהייד בדרום אפריקה",
         "text": "בבחירות הדמוקרטיות הראשונות שבהן השתתפו בני כל הקבוצות הגזעיות נבחר נלסון מנדלה לנשיא. זה היה סיום משטר האפרטהייד, ולא מועד עצמאותה של המדינה.",
         "glossary": "אפרטהייד — משטר של הפרדה ואפליה גזעית ממוסדת",
-        "imageAlt": "טקס השבעת נלסון מנדלה"
+        "imageAlt": "איור סכמטי: סיום האפרטהייד בדרום אפריקה"
       },
       "en": {
         "title": "End of apartheid in South Africa",
         "text": "Nelson Mandela became president following the first democratic elections open to all racial groups. This marked the end of apartheid, not the country's independence.",
         "glossary": "Apartheid — institutionalized racial segregation and discrimination",
-        "imageAlt": "Nelson Mandela inauguration"
+        "imageAlt": "Schematic illustration: End of apartheid in South Africa"
       },
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/V004496%2C_May_10%2C_1994_-_DPLA_-_a019e49dc7b1750bce1697877bcd9d1c.jpg?width=960"
+      "image": "images/decolon-12.svg"
     },
     {
       "id": "tech20-01",
