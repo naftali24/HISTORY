@@ -9451,7 +9451,7 @@
         "glossary": "Bloc — a group of states with shared interests",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-01.webp"
     },
     {
       "id": "coldwar-02",
@@ -9472,7 +9472,7 @@
         "glossary": "Containment — limiting an adversary’s expansion",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-02.webp"
     },
     {
       "id": "coldwar-03",
@@ -9493,7 +9493,7 @@
         "glossary": "Economic aid — resources for recovery and development",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-03.webp"
     },
     {
       "id": "coldwar-04",
@@ -9514,7 +9514,7 @@
         "glossary": "Airlift — delivery of supplies by aircraft",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-04.webp"
     },
     {
       "id": "coldwar-05",
@@ -9535,7 +9535,7 @@
         "glossary": "Defense alliance — an agreement for security cooperation",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-05.webp"
     },
     {
       "id": "coldwar-06",
@@ -9556,7 +9556,7 @@
         "glossary": "Civil war — war between groups within a country",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-06.webp"
     },
     {
       "id": "coldwar-07",
@@ -9577,7 +9577,7 @@
         "glossary": "Armistice — an agreement to stop fighting",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-07.webp"
     },
     {
       "id": "coldwar-08",
@@ -9598,7 +9598,7 @@
         "glossary": "Satellite — an object orbiting another body in space",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-08.webp"
     },
     {
       "id": "coldwar-09",
@@ -9619,7 +9619,7 @@
         "glossary": "Iron Curtain — a term for the division between Eastern and Western Europe",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-09.webp"
     },
     {
       "id": "coldwar-10",
@@ -9661,7 +9661,7 @@
         "glossary": "Proxy war — conflict in which major powers support opposing sides",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-11.webp"
     },
     {
       "id": "coldwar-12",
@@ -9682,7 +9682,7 @@
         "glossary": "Reform — change to an existing system",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/coldwar-12.webp"
     },
     {
       "id": "decolon-01",
@@ -9955,7 +9955,7 @@
         "glossary": "Quantum — a discrete unit of a physical quantity",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-01.webp"
     },
     {
       "id": "tech20-02",
@@ -9976,7 +9976,7 @@
         "glossary": "Lift — an aerodynamic force enabling flight",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-02.webp"
     },
     {
       "id": "tech20-03",
@@ -9997,7 +9997,7 @@
         "glossary": "Spacetime — a unified description of space and time",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-03.webp"
     },
     {
       "id": "tech20-04",
@@ -10018,7 +10018,7 @@
         "glossary": "Antibiotic — a medicine against bacteria",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-04.webp"
     },
     {
       "id": "tech20-05",
@@ -10039,7 +10039,7 @@
         "glossary": "Computer — a machine that processes information according to instructions",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-05.webp"
     },
     {
       "id": "tech20-06",
@@ -10060,7 +10060,7 @@
         "glossary": "Transistor — a component that switches or amplifies electrical signals",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-06.webp"
     },
     {
       "id": "tech20-07",
@@ -10081,7 +10081,7 @@
         "glossary": "DNA — a molecule carrying hereditary information",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-07.webp"
     },
     {
       "id": "tech20-08",
@@ -10102,7 +10102,7 @@
         "glossary": "Vaccine — a preparation that trains the immune system against disease",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-08.webp"
     },
     {
       "id": "tech20-09",
@@ -10123,7 +10123,7 @@
         "glossary": "Yield — the amount of agricultural produce",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-09.webp"
     },
     {
       "id": "tech20-10",
@@ -10144,7 +10144,7 @@
         "glossary": "Microprocessor — a processing unit on a chip",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-10.webp"
     },
     {
       "id": "tech20-11",
@@ -10165,7 +10165,7 @@
         "glossary": "Internet — a global network of computer networks",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-11.webp"
     },
     {
       "id": "tech20-12",
@@ -10186,7 +10186,7 @@
         "glossary": "Genome — an organism’s complete genetic information",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/tech20-12.webp"
     },
     {
       "id": "modern21-01",
@@ -10207,7 +10207,7 @@
         "glossary": "Globalization — expanding connections between countries",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-01.webp"
     },
     {
       "id": "modern21-02",
@@ -10228,7 +10228,7 @@
         "glossary": "Terrorism — violence intended to achieve political goals through intimidation",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-02.webp"
     },
     {
       "id": "modern21-03",
@@ -10249,7 +10249,7 @@
         "glossary": "Exports — goods and services sold abroad",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-03.webp"
     },
     {
       "id": "modern21-04",
@@ -10270,7 +10270,7 @@
         "glossary": "Social network — an online system connecting people",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-04.webp"
     },
     {
       "id": "modern21-05",
@@ -10291,7 +10291,7 @@
         "glossary": "Smartphone — a mobile device with computing capabilities",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-05.webp"
     },
     {
       "id": "modern21-06",
@@ -10312,7 +10312,7 @@
         "glossary": "Recession — a significant decline in economic activity",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-06.webp"
     },
     {
       "id": "modern21-07",
@@ -10333,7 +10333,7 @@
         "glossary": "Protest — public expression of opposition",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-07.webp"
     },
     {
       "id": "modern21-08",
@@ -10354,7 +10354,7 @@
         "glossary": "Gene editing — targeted modification of genetic material",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-08.webp"
     },
     {
       "id": "modern21-09",
@@ -10375,7 +10375,7 @@
         "glossary": "Greenhouse gas — a gas that traps heat in the atmosphere",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-09.webp"
     },
     {
       "id": "modern21-10",
@@ -10396,7 +10396,7 @@
         "glossary": "Pandemic — a disease outbreak across many countries",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-10.webp"
     },
     {
       "id": "modern21-11",
@@ -10417,7 +10417,7 @@
         "glossary": "Sovereignty — a state's authority over its affairs",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-11.webp"
     },
     {
       "id": "modern21-12",
@@ -10438,7 +10438,7 @@
         "glossary": "Generative AI — systems that generate new content",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/modern21-12.webp"
     },
     {
       "id": "future-01",
@@ -10459,7 +10459,7 @@
         "glossary": "General intelligence — ability to handle a wide range of tasks",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-01.webp"
     },
     {
       "id": "future-02",
@@ -10480,7 +10480,7 @@
         "glossary": "Robotics — development of machines that perform tasks",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-02.webp"
     },
     {
       "id": "future-03",
@@ -10501,7 +10501,7 @@
         "glossary": "Automation — performing tasks through automatic systems",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-03.webp"
     },
     {
       "id": "future-04",
@@ -10522,7 +10522,7 @@
         "glossary": "Life expectancy — average expected years of life",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-04.webp"
     },
     {
       "id": "future-05",
@@ -10543,7 +10543,7 @@
         "glossary": "Personalized medicine — treatment tailored to patient characteristics",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-05.webp"
     },
     {
       "id": "future-06",
@@ -10564,7 +10564,7 @@
         "glossary": "Qubit — a unit of quantum information",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-06.webp"
     },
     {
       "id": "future-07",
@@ -10585,7 +10585,7 @@
         "glossary": "Renewable energy — energy from naturally replenished sources",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-07.webp"
     },
     {
       "id": "future-08",
@@ -10606,7 +10606,7 @@
         "glossary": "Fusion — combining light atomic nuclei",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-08.webp"
     },
     {
       "id": "future-09",
@@ -10627,7 +10627,7 @@
         "glossary": "Adaptation — adjustment to changing conditions",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-09.webp"
     },
     {
       "id": "future-10",
@@ -10648,7 +10648,7 @@
         "glossary": "Desalination — removing salts from water",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-10.webp"
     },
     {
       "id": "future-11",
@@ -10669,7 +10669,7 @@
         "glossary": "Space settlement — human habitation beyond Earth",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-11.webp"
     },
     {
       "id": "future-12",
@@ -10690,7 +10690,7 @@
         "glossary": "Inequality — disparities in resources and opportunities",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/future-12.webp"
     },
     {
       "id": "cosmicfuture-01",
@@ -10711,7 +10711,7 @@
         "glossary": "Erosion — removal of surface material",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-01.webp"
     },
     {
       "id": "cosmicfuture-02",
@@ -10732,7 +10732,7 @@
         "glossary": "Plate tectonics — movement of Earth's tectonic plates",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-02.webp"
     },
     {
       "id": "cosmicfuture-03",
@@ -10753,7 +10753,7 @@
         "glossary": "Supercontinent — a landmass combining most continents",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-03.webp"
     },
     {
       "id": "cosmicfuture-04",
@@ -10774,7 +10774,7 @@
         "glossary": "Luminosity — energy emitted by a star per unit time",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-04.webp"
     },
     {
       "id": "cosmicfuture-05",
@@ -10795,7 +10795,7 @@
         "glossary": "Greenhouse effect — warming caused by atmospheric trapping of radiation",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-05.webp"
     },
     {
       "id": "cosmicfuture-06",
@@ -10816,7 +10816,7 @@
         "glossary": "Main sequence — stage of hydrogen fusion in a stellar core",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-06.webp"
     },
     {
       "id": "cosmicfuture-07",
@@ -10837,7 +10837,7 @@
         "glossary": "Red giant — an expanded star in a late evolutionary stage",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-07.webp"
     },
     {
       "id": "cosmicfuture-08",
@@ -10858,7 +10858,7 @@
         "glossary": "White dwarf — a dense stellar remnant",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-08.webp"
     },
     {
       "id": "cosmicfuture-09",
@@ -10879,7 +10879,7 @@
         "glossary": "Galaxy — a large system of stars and gas",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-09.webp"
     },
     {
       "id": "cosmicfuture-10",
@@ -10900,7 +10900,7 @@
         "glossary": "Stellar remnant — an object left after stellar evolution",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-10.webp"
     },
     {
       "id": "cosmicfuture-11",
@@ -10921,7 +10921,7 @@
         "glossary": "Hawking radiation — predicted radiation from black holes",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-11.webp"
     },
     {
       "id": "cosmicfuture-12",
@@ -10942,7 +10942,7 @@
         "glossary": "Heat death — a state with almost no usable energy gradients",
         "imageAlt": ""
       },
-      "image": ""
+      "image": "images/cosmicfuture-12.webp"
     }
   ]
 }
